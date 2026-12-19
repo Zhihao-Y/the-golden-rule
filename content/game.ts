@@ -1,0 +1,63 @@
+export const game = {
+  name: 'THE GOLDEN RULE',
+  width: 480,
+  height: 270,
+  pixel: 2,
+  colors: {
+    background: 0x19171d,
+    text: 0xe9dcc9,
+    apple: 0xc9a65e,
+    pink: 0xba7885,
+    ivory: 0xd5c8b7,
+    sage: 0x91a58f,
+    iris: 0x8e94b8,
+    ground: 0x526458,
+    border: 0x35453d,
+    path: 0x9e9286,
+    water: 0x769095,
+    flowerbed: 0x6b806d,
+  },
+  choices: [
+    { line: 'If it hurts you, it matters.', enabled: true },
+    { line: 'Some things are worth more than life.', enabled: false },
+    { line: 'We are all born under the same sun.', enabled: false },
+    { line: 'Give each their due.', enabled: false },
+  ],
+  garden: {
+    border: { x: 8, y: 8, w: 464, h: 254 },
+    ground: { x: 14, y: 14, w: 452, h: 242 },
+    paths: [{ x: 14, y: 92, w: 452, h: 86 }, { x: 184, y: 14, w: 112, h: 242 }],
+    beds: [
+      { x: 26, y: 24, w: 148, h: 60 }, { x: 306, y: 24, w: 148, h: 60 },
+      { x: 26, y: 186, w: 148, h: 60 }, { x: 306, y: 186, w: 148, h: 60 },
+    ],
+    fountain: { x: 214, y: 108, w: 52, h: 52 },
+    exit: { x: 450, y: 112, w: 16, h: 44 },
+    characters: [
+      { id: 'pink', color: 'pink', x: 180, y: 134 },
+      { id: 'white', color: 'ivory', x: 300, y: 134 },
+      { id: 'green', color: 'sage', x: 240, y: 66 },
+      { id: 'violet', color: 'iris', x: 240, y: 202 },
+    ],
+  },
+  forest: {
+    ground: { x: 14, y: 14, w: 452, h: 242 },
+    paths: [
+      { x: 18, y: 166, w: 224, h: 62 },
+      { x: 184, y: 62, w: 58, h: 166 },
+      { x: 184, y: 62, w: 254, h: 58 },
+    ],
+    groves: [
+      { x: 22, y: 22, w: 150, h: 132 },
+      { x: 254, y: 132, w: 188, h: 108 },
+      { x: 254, y: 22, w: 188, h: 30 },
+    ],
+    start: { x: 96, y: 196 },
+    return: { x: 348, y: 90 },
+    encounters: {
+      1: { x: 404, y: 90 },
+      2: { x: 446, y: 90 },
+      3: { x: 454, y: 120 },
+    },
+  },
+} as const

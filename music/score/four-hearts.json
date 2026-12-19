@@ -1,0 +1,6687 @@
+{
+  "id": "four-hearts",
+  "title": "Four Hearts",
+  "mode": "D Minor (Aeolian / harmonic dominant)",
+  "meter": "4/4",
+  "bpm": 144,
+  "tempoUnit": "quarter",
+  "beatsPerBar": 4,
+  "ticksPerBar": 16,
+  "durationSeconds": 26.666666666666668,
+  "sections": [
+    {
+      "name": "A",
+      "startBar": 1
+    },
+    {
+      "name": "A′",
+      "startBar": 5
+    },
+    {
+      "name": "B",
+      "startBar": 9
+    },
+    {
+      "name": "C",
+      "startBar": 13
+    }
+  ],
+  "harmony": [
+    {
+      "bar": 1,
+      "symbol": "Dm",
+      "bass": "D2",
+      "voicings": {
+        "arp": [
+          "D4",
+          "F4",
+          "A4",
+          "D5"
+        ],
+        "bassFifth": "A2"
+      }
+    },
+    {
+      "bar": 2,
+      "symbol": "Bb",
+      "bass": "Bb1",
+      "voicings": {
+        "arp": [
+          "Bb3",
+          "D4",
+          "F4",
+          "Bb4"
+        ],
+        "bassFifth": "F2"
+      }
+    },
+    {
+      "bar": 3,
+      "symbol": "Gm",
+      "bass": "G2",
+      "voicings": {
+        "arp": [
+          "G3",
+          "D4",
+          "G4",
+          "Bb4"
+        ],
+        "bassFifth": "D3"
+      }
+    },
+    {
+      "bar": 4,
+      "symbol": "A",
+      "bass": "A1",
+      "voicings": {
+        "arp": [
+          "A3",
+          "C#4",
+          "E4",
+          "A4"
+        ],
+        "bassFifth": "E2"
+      }
+    },
+    {
+      "bar": 5,
+      "symbol": "Dm",
+      "bass": "D2",
+      "voicings": {
+        "arp": [
+          "D4",
+          "F4",
+          "A4",
+          "D5"
+        ],
+        "bassFifth": "A2"
+      }
+    },
+    {
+      "bar": 6,
+      "symbol": "Bb",
+      "bass": "Bb1",
+      "voicings": {
+        "arp": [
+          "Bb3",
+          "D4",
+          "F4",
+          "Bb4"
+        ],
+        "bassFifth": "F2"
+      }
+    },
+    {
+      "bar": 7,
+      "symbol": "C",
+      "bass": "C2",
+      "voicings": {
+        "arp": [
+          "C4",
+          "E4",
+          "G4",
+          "C5"
+        ],
+        "bassFifth": "G2"
+      }
+    },
+    {
+      "bar": 8,
+      "symbol": "A",
+      "bass": "A1",
+      "voicings": {
+        "arp": [
+          "A3",
+          "E4",
+          "A4",
+          "C#5"
+        ],
+        "bassFifth": "E2"
+      }
+    },
+    {
+      "bar": 9,
+      "symbol": "Gm",
+      "bass": "G2",
+      "voicings": {
+        "arp": [
+          "G3",
+          "Bb3",
+          "D4",
+          "G4"
+        ],
+        "bassFifth": "D3"
+      }
+    },
+    {
+      "bar": 10,
+      "symbol": "Dm/F",
+      "bass": "F2",
+      "voicings": {
+        "arp": [
+          "A3",
+          "D4",
+          "F4",
+          "A4"
+        ],
+        "bassFifth": "A2"
+      }
+    },
+    {
+      "bar": 11,
+      "symbol": "Bb",
+      "bass": "Bb1",
+      "voicings": {
+        "arp": [
+          "Bb3",
+          "D4",
+          "F4",
+          "Bb4"
+        ],
+        "bassFifth": "F2"
+      }
+    },
+    {
+      "bar": 12,
+      "symbol": "A",
+      "bass": "A1",
+      "voicings": {
+        "arp": [
+          "A3",
+          "C#4",
+          "E4",
+          "A4"
+        ],
+        "bassFifth": "E2"
+      }
+    },
+    {
+      "bar": 13,
+      "symbol": "Dm",
+      "bass": "D2",
+      "voicings": {
+        "arp": [
+          "D4",
+          "F4",
+          "A4",
+          "D5"
+        ],
+        "bassFifth": "A2"
+      }
+    },
+    {
+      "bar": 14,
+      "symbol": "C",
+      "bass": "C2",
+      "voicings": {
+        "arp": [
+          "C4",
+          "E4",
+          "G4",
+          "C5"
+        ],
+        "bassFifth": "G2"
+      }
+    },
+    {
+      "bar": 15,
+      "symbol": "Bb",
+      "bass": "Bb1",
+      "voicings": {
+        "arp": [
+          "Bb3",
+          "D4",
+          "F4",
+          "Bb4"
+        ],
+        "bassFifth": "F2"
+      }
+    },
+    {
+      "bar": 16,
+      "symbol": "A",
+      "bass": "A1",
+      "voicings": {
+        "arp": [
+          "A3",
+          "E4",
+          "A4",
+          "C#5"
+        ],
+        "bassFifth": "E2"
+      }
+    }
+  ],
+  "events": [
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 0.0,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 1,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 0.0,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 1,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 0.0,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 1,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 0.0,
+      "duration": 0.2375,
+      "velocity": 84,
+      "bar": 1,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 0.10416666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 1,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 0.20833333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 1,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 0.20833333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 1,
+      "tick": 2
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 0.3125,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 1,
+      "tick": 3
+    },
+    {
+      "instrument": "reed",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 0.3125,
+      "duration": 0.15833333333333335,
+      "velocity": 78,
+      "bar": 1,
+      "tick": 3.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 0.4166666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 1,
+      "tick": 4
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 0.4166666666666667,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 1,
+      "tick": 4
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 0.4166666666666667,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 1,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 0.5208333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 1,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 0.625,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 1,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 0.625,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 1,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 0.625,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 1,
+      "tick": 6
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 0.625,
+      "duration": 0.15833333333333335,
+      "velocity": 77,
+      "bar": 1,
+      "tick": 6.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 0.7291666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 1,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 0.8333333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 1,
+      "tick": 8
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 0.8333333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 1,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 0.8333333333333334,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 1,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 0.8333333333333334,
+      "duration": 0.15833333333333335,
+      "velocity": 80,
+      "bar": 1,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 0.9375,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 1,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 1.0416666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 1,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 1.0416666666666667,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 1,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 1.0416666666666667,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 1,
+      "tick": 10
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 1.0416666666666667,
+      "duration": 0.15833333333333335,
+      "velocity": 84,
+      "bar": 1,
+      "tick": 10.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 1.1458333333333335,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 1,
+      "tick": 11
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 1.25,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 1,
+      "tick": 12
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 1.25,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 1,
+      "tick": 12
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 1.25,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 1,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 1.3541666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 1,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 1.4583333333333335,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 1,
+      "tick": 14
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 1.4583333333333335,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 1,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 1.4583333333333335,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 1,
+      "tick": 14
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 1.4583333333333335,
+      "duration": 0.15833333333333335,
+      "velocity": 81,
+      "bar": 1,
+      "tick": 14.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 1.5625,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 1,
+      "tick": 15
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 1.6666666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 2,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 1.6666666666666667,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 2,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 1.6666666666666667,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 2,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 1.6666666666666667,
+      "duration": 0.2375,
+      "velocity": 84,
+      "bar": 2,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 1.7708333333333335,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 2,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 1.875,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 2,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 1.875,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 2,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 1.875,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 2,
+      "tick": 2
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 1.9791666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 2,
+      "tick": 3
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 1.9791666666666667,
+      "duration": 0.07916666666666668,
+      "velocity": 78,
+      "bar": 2,
+      "tick": 3.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 2.0833333333333335,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 2,
+      "tick": 4
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 2.0833333333333335,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 2,
+      "tick": 4
+    },
+    {
+      "instrument": "reed",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 2.0833333333333335,
+      "duration": 0.15833333333333335,
+      "velocity": 81,
+      "bar": 2,
+      "tick": 4.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 2.0833333333333335,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 2,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 2.1875,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 2,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 2.291666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 2,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 2.291666666666667,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 2,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 2.291666666666667,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 2,
+      "tick": 6
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 2.3958333333333335,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 2,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 2.5,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 2,
+      "tick": 8
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 2.5,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 2,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 2.5,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 2,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 2.5,
+      "duration": 0.15833333333333335,
+      "velocity": 80,
+      "bar": 2,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 2.604166666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 2,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 2.7083333333333335,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 2,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 2.7083333333333335,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 2,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 2.7083333333333335,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 2,
+      "tick": 10
+    },
+    {
+      "instrument": "reed",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 2.7083333333333335,
+      "duration": 0.15833333333333335,
+      "velocity": 84,
+      "bar": 2,
+      "tick": 10.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 2.8125,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 2,
+      "tick": 11
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 2.916666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 2,
+      "tick": 12
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 2.916666666666667,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 2,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 2.916666666666667,
+      "duration": 0.15833333333333335,
+      "velocity": 78,
+      "bar": 2,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 2.916666666666667,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 2,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 3.0208333333333335,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 2,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 3.125,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 2,
+      "tick": 14
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 3.125,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 2,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 3.125,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 2,
+      "tick": 14
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 3.125,
+      "duration": 0.15833333333333335,
+      "velocity": 81,
+      "bar": 2,
+      "tick": 14.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 3.229166666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 2,
+      "tick": 15
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 3.3333333333333335,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 3,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 3.3333333333333335,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 3,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 3.3333333333333335,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 3,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 3.3333333333333335,
+      "duration": 0.2375,
+      "velocity": 84,
+      "bar": 3,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G3",
+      "midi": 55,
+      "onset": 3.4375,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 3,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 3.541666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 3,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 3.541666666666667,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 3,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 3.541666666666667,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 3,
+      "tick": 2
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 3.6458333333333335,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 3,
+      "tick": 3
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 3.6458333333333335,
+      "duration": 0.15833333333333335,
+      "velocity": 78,
+      "bar": 3,
+      "tick": 3.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 3.75,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 3,
+      "tick": 4
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 3.75,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 3,
+      "tick": 4
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 3.75,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 3,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 3.854166666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 3,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 3.9583333333333335,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 3,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 3.9583333333333335,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 3,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 3.9583333333333335,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 3,
+      "tick": 6
+    },
+    {
+      "instrument": "reed",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 3.9583333333333335,
+      "duration": 0.15833333333333335,
+      "velocity": 77,
+      "bar": 3,
+      "tick": 6.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 4.0625,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 3,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G3",
+      "midi": 55,
+      "onset": 4.166666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 3,
+      "tick": 8
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 4.166666666666667,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 3,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 4.166666666666667,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 3,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "Bb5",
+      "midi": 82,
+      "onset": 4.166666666666667,
+      "duration": 0.15833333333333335,
+      "velocity": 80,
+      "bar": 3,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 4.270833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 3,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 4.375,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 3,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 4.375,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 3,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 4.375,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 3,
+      "tick": 10
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 4.375,
+      "duration": 0.15833333333333335,
+      "velocity": 84,
+      "bar": 3,
+      "tick": 10.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 4.479166666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 3,
+      "tick": 11
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G3",
+      "midi": 55,
+      "onset": 4.583333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 3,
+      "tick": 12
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 4.583333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 3,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 4.583333333333334,
+      "duration": 0.15833333333333335,
+      "velocity": 78,
+      "bar": 3,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 4.583333333333334,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 3,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 4.6875,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 3,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 4.791666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 3,
+      "tick": 14
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 4.791666666666667,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 3,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 4.791666666666667,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 3,
+      "tick": 14
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 4.791666666666667,
+      "duration": 0.15833333333333335,
+      "velocity": 81,
+      "bar": 3,
+      "tick": 14.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 4.895833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 3,
+      "tick": 15
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 5.0,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 4,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 5.0,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 4,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 5.0,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 4,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 5.0,
+      "duration": 0.2375,
+      "velocity": 84,
+      "bar": 4,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 5.104166666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 4,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C#4",
+      "midi": 61,
+      "onset": 5.208333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 4,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 5.208333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 4,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 5.208333333333334,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 4,
+      "tick": 2
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 5.3125,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 4,
+      "tick": 3
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 5.3125,
+      "duration": 0.2375,
+      "velocity": 78,
+      "bar": 4,
+      "tick": 3.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 5.416666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 4,
+      "tick": 4
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 5.416666666666667,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 4,
+      "tick": 4
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 5.416666666666667,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 4,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C#4",
+      "midi": 61,
+      "onset": 5.520833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 4,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 5.625,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 4,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "E2",
+      "midi": 40,
+      "onset": 5.625,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 4,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 5.625,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 4,
+      "tick": 6
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C#6",
+      "midi": 85,
+      "onset": 5.625,
+      "duration": 0.15833333333333335,
+      "velocity": 81,
+      "bar": 4,
+      "tick": 6.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 5.729166666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 4,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 5.833333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 4,
+      "tick": 8
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 5.833333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 4,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 5.833333333333334,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 4,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "B5",
+      "midi": 83,
+      "onset": 5.833333333333334,
+      "duration": 0.15833333333333335,
+      "velocity": 77,
+      "bar": 4,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 5.9375,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 4,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C#4",
+      "midi": 61,
+      "onset": 6.041666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 4,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 6.041666666666667,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 4,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 6.041666666666667,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 4,
+      "tick": 10
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 6.041666666666667,
+      "duration": 0.15833333333333335,
+      "velocity": 80,
+      "bar": 4,
+      "tick": 10.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 6.145833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 4,
+      "tick": 11
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 6.145833333333334,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 4,
+      "tick": 11
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 6.25,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 4,
+      "tick": 12
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "E2",
+      "midi": 40,
+      "onset": 6.25,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 4,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 6.25,
+      "duration": 0.07916666666666668,
+      "velocity": 84,
+      "bar": 4,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 6.25,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 4,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C#4",
+      "midi": 61,
+      "onset": 6.354166666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 4,
+      "tick": 13
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 6.354166666666667,
+      "duration": 0.06041666666666667,
+      "velocity": 45,
+      "bar": 4,
+      "tick": 13
+    },
+    {
+      "instrument": "reed",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 6.354166666666667,
+      "duration": 0.07916666666666668,
+      "velocity": 78,
+      "bar": 4,
+      "tick": 13.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 6.458333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 4,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 6.458333333333334,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 4,
+      "tick": 14
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C#5",
+      "midi": 73,
+      "onset": 6.458333333333334,
+      "duration": 0.15833333333333335,
+      "velocity": 81,
+      "bar": 4,
+      "tick": 14.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 6.5625,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 4,
+      "tick": 15
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 6.5625,
+      "duration": 0.06041666666666667,
+      "velocity": 45,
+      "bar": 4,
+      "tick": 15
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 6.666666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 5,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 6.666666666666667,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 5,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 6.666666666666667,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 5,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 6.666666666666667,
+      "duration": 0.15833333333333335,
+      "velocity": 84,
+      "bar": 5,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 6.770833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 5,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 6.875,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 5,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 6.875,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 5,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 6.875,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 5,
+      "tick": 2
+    },
+    {
+      "instrument": "reed",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 6.875,
+      "duration": 0.07916666666666668,
+      "velocity": 78,
+      "bar": 5,
+      "tick": 2.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 6.979166666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 5,
+      "tick": 3
+    },
+    {
+      "instrument": "reed",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 6.979166666666667,
+      "duration": 0.15833333333333335,
+      "velocity": 81,
+      "bar": 5,
+      "tick": 3.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 7.083333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 5,
+      "tick": 4
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 7.083333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 5,
+      "tick": 4
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 7.083333333333334,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 5,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 7.1875,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 5,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 7.291666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 5,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 7.291666666666667,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 5,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 7.291666666666667,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 5,
+      "tick": 6
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 7.291666666666667,
+      "duration": 0.15833333333333335,
+      "velocity": 80,
+      "bar": 5,
+      "tick": 6.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 7.395833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 5,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 7.5,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 5,
+      "tick": 8
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 7.5,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 5,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 7.5,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 5,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 7.5,
+      "duration": 0.15833333333333335,
+      "velocity": 84,
+      "bar": 5,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 7.604166666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 5,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 7.708333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 5,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 7.708333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 5,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 7.708333333333334,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 5,
+      "tick": 10
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 7.708333333333334,
+      "duration": 0.15833333333333335,
+      "velocity": 78,
+      "bar": 5,
+      "tick": 10.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 7.8125,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 5,
+      "tick": 11
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 7.916666666666667,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 5,
+      "tick": 12
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 7.916666666666667,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 5,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 7.916666666666667,
+      "duration": 0.15833333333333335,
+      "velocity": 81,
+      "bar": 5,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 7.916666666666667,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 5,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 8.020833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 5,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 8.125,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 5,
+      "tick": 14
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 8.125,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 5,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 8.125,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 5,
+      "tick": 14
+    },
+    {
+      "instrument": "reed",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 8.125,
+      "duration": 0.15833333333333335,
+      "velocity": 77,
+      "bar": 5,
+      "tick": 14.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 8.229166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 5,
+      "tick": 15
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 8.333333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 6,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 8.333333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 6,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 8.333333333333334,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 6,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "Bb5",
+      "midi": 82,
+      "onset": 8.333333333333334,
+      "duration": 0.2375,
+      "velocity": 84,
+      "bar": 6,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 8.4375,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 6,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 8.541666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 6,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 8.541666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 6,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 8.541666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 6,
+      "tick": 2
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 8.645833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 6,
+      "tick": 3
+    },
+    {
+      "instrument": "reed",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 8.645833333333334,
+      "duration": 0.15833333333333335,
+      "velocity": 78,
+      "bar": 6,
+      "tick": 3.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 8.75,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 6,
+      "tick": 4
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 8.75,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 6,
+      "tick": 4
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 8.75,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 6,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 8.854166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 6,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 8.958333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 6,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 8.958333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 6,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 8.958333333333334,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 6,
+      "tick": 6
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 8.958333333333334,
+      "duration": 0.15833333333333335,
+      "velocity": 77,
+      "bar": 6,
+      "tick": 6.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 9.0625,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 6,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 9.166666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 6,
+      "tick": 8
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 9.166666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 6,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 9.166666666666668,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 6,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 9.166666666666668,
+      "duration": 0.15833333333333335,
+      "velocity": 80,
+      "bar": 6,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 9.270833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 6,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 9.375,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 6,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 9.375,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 6,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 9.375,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 6,
+      "tick": 10
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 9.375,
+      "duration": 0.15833333333333335,
+      "velocity": 84,
+      "bar": 6,
+      "tick": 10.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 9.479166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 6,
+      "tick": 11
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 9.583333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 6,
+      "tick": 12
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 9.583333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 6,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 9.583333333333334,
+      "duration": 0.15833333333333335,
+      "velocity": 78,
+      "bar": 6,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 9.583333333333334,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 6,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 9.6875,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 6,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 9.791666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 6,
+      "tick": 14
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 9.791666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 6,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 9.791666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 6,
+      "tick": 14
+    },
+    {
+      "instrument": "reed",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 9.791666666666668,
+      "duration": 0.15833333333333335,
+      "velocity": 81,
+      "bar": 6,
+      "tick": 14.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 9.895833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 6,
+      "tick": 15
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 10.0,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 7,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 10.0,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 7,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 10.0,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 7,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 10.0,
+      "duration": 0.2375,
+      "velocity": 84,
+      "bar": 7,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 10.104166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 7,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 10.208333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 7,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 10.208333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 7,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 10.208333333333334,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 7,
+      "tick": 2
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 10.3125,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 7,
+      "tick": 3
+    },
+    {
+      "instrument": "reed",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 10.3125,
+      "duration": 0.2375,
+      "velocity": 78,
+      "bar": 7,
+      "tick": 3.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 10.416666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 7,
+      "tick": 4
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 10.416666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 7,
+      "tick": 4
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 10.416666666666668,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 7,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 10.520833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 7,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 10.625,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 7,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 10.625,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 7,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 10.625,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 7,
+      "tick": 6
+    },
+    {
+      "instrument": "reed",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 10.625,
+      "duration": 0.15833333333333335,
+      "velocity": 81,
+      "bar": 7,
+      "tick": 6.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 10.729166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 7,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 10.833333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 7,
+      "tick": 8
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 10.833333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 7,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 10.833333333333334,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 7,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 10.833333333333334,
+      "duration": 0.15833333333333335,
+      "velocity": 77,
+      "bar": 7,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 10.9375,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 7,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 11.041666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 7,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 11.041666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 7,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 11.041666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 7,
+      "tick": 10
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 11.041666666666668,
+      "duration": 0.15833333333333335,
+      "velocity": 80,
+      "bar": 7,
+      "tick": 10.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 11.145833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 7,
+      "tick": 11
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 11.25,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 7,
+      "tick": 12
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 11.25,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 7,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 11.25,
+      "duration": 0.15833333333333335,
+      "velocity": 84,
+      "bar": 7,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 11.25,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 7,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 11.354166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 7,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 11.458333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 7,
+      "tick": 14
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 11.458333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 7,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 11.458333333333334,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 7,
+      "tick": 14
+    },
+    {
+      "instrument": "reed",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 11.458333333333334,
+      "duration": 0.15833333333333335,
+      "velocity": 78,
+      "bar": 7,
+      "tick": 14.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 11.5625,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 7,
+      "tick": 15
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 11.666666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 8,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 11.666666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 8,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 11.666666666666668,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 8,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 11.666666666666668,
+      "duration": 0.2375,
+      "velocity": 84,
+      "bar": 8,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 11.770833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 8,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 11.875,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 8,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 11.875,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 8,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 11.875,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 8,
+      "tick": 2
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 11.979166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 8,
+      "tick": 3
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 11.979166666666668,
+      "duration": 0.15833333333333335,
+      "velocity": 78,
+      "bar": 8,
+      "tick": 3.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C#5",
+      "midi": 73,
+      "onset": 12.083333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 8,
+      "tick": 4
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 12.083333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 8,
+      "tick": 4
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 12.083333333333334,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 8,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 12.1875,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 8,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 12.291666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 8,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "E2",
+      "midi": 40,
+      "onset": 12.291666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 8,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 12.291666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 8,
+      "tick": 6
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C#6",
+      "midi": 85,
+      "onset": 12.291666666666668,
+      "duration": 0.15833333333333335,
+      "velocity": 77,
+      "bar": 8,
+      "tick": 6.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 12.395833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 8,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C#5",
+      "midi": 73,
+      "onset": 12.5,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 8,
+      "tick": 8
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 12.5,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 8,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 12.5,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 8,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 12.5,
+      "duration": 0.3166666666666667,
+      "velocity": 80,
+      "bar": 8,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 12.604166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 8,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 12.708333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 8,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 12.708333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 8,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 12.708333333333334,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 8,
+      "tick": 10
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 12.8125,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 8,
+      "tick": 11
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 12.8125,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 8,
+      "tick": 11
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "E2",
+      "midi": 40,
+      "onset": 12.916666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 8,
+      "tick": 12
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 12.916666666666668,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 8,
+      "tick": 12
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 13.125,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 8,
+      "tick": 14
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 13.125,
+      "duration": 0.11458333333333334,
+      "velocity": 59,
+      "bar": 8,
+      "tick": 14
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G3",
+      "midi": 55,
+      "onset": 13.333333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 9,
+      "tick": 0
+    },
+    {
+      "instrument": "counter",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 13.333333333333334,
+      "duration": 0.3625,
+      "velocity": 61,
+      "bar": 9,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 13.333333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 9,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 13.333333333333334,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 9,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 13.333333333333334,
+      "duration": 0.38333333333333336,
+      "velocity": 91,
+      "bar": 9,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 13.4375,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 9,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 13.541666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 9,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 13.541666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 9,
+      "tick": 2
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 13.75,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 9,
+      "tick": 4
+    },
+    {
+      "instrument": "counter",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 13.75,
+      "duration": 0.3625,
+      "velocity": 55,
+      "bar": 9,
+      "tick": 4.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 13.75,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 9,
+      "tick": 4
+    },
+    {
+      "instrument": "reed",
+      "pitch": "Bb5",
+      "midi": 82,
+      "onset": 13.75,
+      "duration": 0.19166666666666668,
+      "velocity": 85,
+      "bar": 9,
+      "tick": 4.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 13.75,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 9,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 13.854166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 9,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G3",
+      "midi": 55,
+      "onset": 13.958333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 9,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 13.958333333333334,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 9,
+      "tick": 6
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 13.958333333333334,
+      "duration": 0.19166666666666668,
+      "velocity": 88,
+      "bar": 9,
+      "tick": 6.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G3",
+      "midi": 55,
+      "onset": 14.166666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 9,
+      "tick": 8
+    },
+    {
+      "instrument": "counter",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 14.166666666666668,
+      "duration": 0.3625,
+      "velocity": 58,
+      "bar": 9,
+      "tick": 8.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 14.166666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 9,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 14.166666666666668,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 9,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 14.166666666666668,
+      "duration": 0.28750000000000003,
+      "velocity": 84,
+      "bar": 9,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 14.270833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 9,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 14.375,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 9,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 14.375,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 9,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 14.375,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 9,
+      "tick": 10
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 14.479166666666668,
+      "duration": 0.09583333333333334,
+      "velocity": 87,
+      "bar": 9,
+      "tick": 11.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 14.583333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 9,
+      "tick": 12
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 14.583333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 9,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 14.583333333333334,
+      "duration": 0.38333333333333336,
+      "velocity": 91,
+      "bar": 9,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 14.583333333333334,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 9,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G3",
+      "midi": 55,
+      "onset": 14.6875,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 9,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 14.791666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 9,
+      "tick": 14
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 14.791666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 9,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 14.791666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 9,
+      "tick": 14
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 15.0,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 10,
+      "tick": 0
+    },
+    {
+      "instrument": "counter",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 15.0,
+      "duration": 0.3625,
+      "velocity": 61,
+      "bar": 10,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 15.0,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 10,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 15.0,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 10,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 15.0,
+      "duration": 0.38333333333333336,
+      "velocity": 91,
+      "bar": 10,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 15.104166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 10,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 15.208333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 10,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 15.208333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 10,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 15.208333333333334,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 10,
+      "tick": 2
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 15.3125,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 10,
+      "tick": 3
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 15.416666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 10,
+      "tick": 4
+    },
+    {
+      "instrument": "counter",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 15.416666666666668,
+      "duration": 0.3625,
+      "velocity": 55,
+      "bar": 10,
+      "tick": 4.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 15.416666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 10,
+      "tick": 4
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 15.416666666666668,
+      "duration": 0.19166666666666668,
+      "velocity": 85,
+      "bar": 10,
+      "tick": 4.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 15.416666666666668,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 10,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 15.520833333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 10,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 15.625,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 10,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 15.625,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 10,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 15.625,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 10,
+      "tick": 6
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 15.625,
+      "duration": 0.19166666666666668,
+      "velocity": 88,
+      "bar": 10,
+      "tick": 6.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 15.729166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 10,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 15.833333333333334,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 10,
+      "tick": 8
+    },
+    {
+      "instrument": "counter",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 15.833333333333334,
+      "duration": 0.3625,
+      "velocity": 58,
+      "bar": 10,
+      "tick": 8.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 15.833333333333334,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 10,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 15.833333333333334,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 10,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 15.833333333333334,
+      "duration": 0.19166666666666668,
+      "velocity": 84,
+      "bar": 10,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 15.9375,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 10,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 16.041666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 10,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 16.041666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 10,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 16.041666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 10,
+      "tick": 10
+    },
+    {
+      "instrument": "reed",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 16.041666666666668,
+      "duration": 0.19166666666666668,
+      "velocity": 87,
+      "bar": 10,
+      "tick": 10.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 16.145833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 10,
+      "tick": 11
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 16.25,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 10,
+      "tick": 12
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 16.25,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 10,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 16.25,
+      "duration": 0.38333333333333336,
+      "velocity": 91,
+      "bar": 10,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 16.25,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 10,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 16.354166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 10,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 16.458333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 10,
+      "tick": 14
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 16.458333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 10,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 16.458333333333336,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 10,
+      "tick": 14
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 16.5625,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 10,
+      "tick": 15
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 16.666666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 11,
+      "tick": 0
+    },
+    {
+      "instrument": "counter",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 16.666666666666668,
+      "duration": 0.54375,
+      "velocity": 61,
+      "bar": 11,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 16.666666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 11,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 16.666666666666668,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 11,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 16.666666666666668,
+      "duration": 0.38333333333333336,
+      "velocity": 91,
+      "bar": 11,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 16.770833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 11,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 16.875,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 11,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 16.875,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 11,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 16.875,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 11,
+      "tick": 2
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 16.979166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 11,
+      "tick": 3
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 17.083333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 11,
+      "tick": 4
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 17.083333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 11,
+      "tick": 4
+    },
+    {
+      "instrument": "reed",
+      "pitch": "Bb5",
+      "midi": 82,
+      "onset": 17.083333333333336,
+      "duration": 0.19166666666666668,
+      "velocity": 85,
+      "bar": 11,
+      "tick": 4.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 17.083333333333336,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 11,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 17.1875,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 11,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 17.291666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 11,
+      "tick": 6
+    },
+    {
+      "instrument": "counter",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 17.291666666666668,
+      "duration": 0.3625,
+      "velocity": 55,
+      "bar": 11,
+      "tick": 6.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 17.291666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 11,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 17.291666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 11,
+      "tick": 6
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 17.291666666666668,
+      "duration": 0.19166666666666668,
+      "velocity": 88,
+      "bar": 11,
+      "tick": 6.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 17.395833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 11,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 17.5,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 11,
+      "tick": 8
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 17.5,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 11,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 17.5,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 11,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 17.5,
+      "duration": 0.38333333333333336,
+      "velocity": 84,
+      "bar": 11,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 17.604166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 11,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 17.708333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 11,
+      "tick": 10
+    },
+    {
+      "instrument": "counter",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 17.708333333333336,
+      "duration": 0.3625,
+      "velocity": 58,
+      "bar": 11,
+      "tick": 10.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 17.708333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 11,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 17.708333333333336,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 11,
+      "tick": 10
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 17.8125,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 11,
+      "tick": 11
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 17.916666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 11,
+      "tick": 12
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 17.916666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 11,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 17.916666666666668,
+      "duration": 0.19166666666666668,
+      "velocity": 87,
+      "bar": 11,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 17.916666666666668,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 11,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 18.020833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 11,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 18.125,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 11,
+      "tick": 14
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 18.125,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 11,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 18.125,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 11,
+      "tick": 14
+    },
+    {
+      "instrument": "reed",
+      "pitch": "Bb5",
+      "midi": 82,
+      "onset": 18.125,
+      "duration": 0.19166666666666668,
+      "velocity": 91,
+      "bar": 11,
+      "tick": 14.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 18.229166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 11,
+      "tick": 15
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 18.333333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 12,
+      "tick": 0
+    },
+    {
+      "instrument": "counter",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 18.333333333333336,
+      "duration": 0.3625,
+      "velocity": 61,
+      "bar": 12,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 18.333333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 12,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 18.333333333333336,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 12,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 18.333333333333336,
+      "duration": 0.2375,
+      "velocity": 91,
+      "bar": 12,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 18.4375,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 12,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C#4",
+      "midi": 61,
+      "onset": 18.541666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 12,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 18.541666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 12,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 18.541666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 12,
+      "tick": 2
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 18.645833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 12,
+      "tick": 3
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C#6",
+      "midi": 85,
+      "onset": 18.645833333333336,
+      "duration": 0.07916666666666668,
+      "velocity": 85,
+      "bar": 12,
+      "tick": 3.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 18.75,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 12,
+      "tick": 4
+    },
+    {
+      "instrument": "counter",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 18.75,
+      "duration": 0.3625,
+      "velocity": 55,
+      "bar": 12,
+      "tick": 4.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 18.75,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 12,
+      "tick": 4
+    },
+    {
+      "instrument": "reed",
+      "pitch": "E6",
+      "midi": 88,
+      "onset": 18.75,
+      "duration": 0.2375,
+      "velocity": 88,
+      "bar": 12,
+      "tick": 4.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 18.75,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 12,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C#4",
+      "midi": 61,
+      "onset": 18.854166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 12,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 18.958333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 12,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "E2",
+      "midi": 40,
+      "onset": 18.958333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 12,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 18.958333333333336,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 12,
+      "tick": 6
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 19.0625,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 12,
+      "tick": 7
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 19.0625,
+      "duration": 0.07916666666666668,
+      "velocity": 84,
+      "bar": 12,
+      "tick": 7.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 19.166666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 12,
+      "tick": 8
+    },
+    {
+      "instrument": "counter",
+      "pitch": "C#5",
+      "midi": 73,
+      "onset": 19.166666666666668,
+      "duration": 0.3625,
+      "velocity": 58,
+      "bar": 12,
+      "tick": 8.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 19.166666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 12,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 19.166666666666668,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 12,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C#6",
+      "midi": 85,
+      "onset": 19.166666666666668,
+      "duration": 0.15833333333333335,
+      "velocity": 87,
+      "bar": 12,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 19.270833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 12,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C#4",
+      "midi": 61,
+      "onset": 19.375,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 12,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 19.375,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 12,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 19.375,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 12,
+      "tick": 10
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 19.375,
+      "duration": 0.15833333333333335,
+      "velocity": 91,
+      "bar": 12,
+      "tick": 10.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 19.479166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 12,
+      "tick": 11
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 19.583333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 64,
+      "bar": 12,
+      "tick": 12
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "E2",
+      "midi": 40,
+      "onset": 19.583333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 12,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 19.583333333333336,
+      "duration": 0.15833333333333335,
+      "velocity": 85,
+      "bar": 12,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 19.583333333333336,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 12,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C#4",
+      "midi": 61,
+      "onset": 19.6875,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 12,
+      "tick": 13
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 19.6875,
+      "duration": 0.06041666666666667,
+      "velocity": 45,
+      "bar": 12,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 19.791666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 57,
+      "bar": 12,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 19.791666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 12,
+      "tick": 14
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C#5",
+      "midi": 73,
+      "onset": 19.791666666666668,
+      "duration": 0.15833333333333335,
+      "velocity": 88,
+      "bar": 12,
+      "tick": 14.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 19.791666666666668,
+      "duration": 0.11458333333333334,
+      "velocity": 59,
+      "bar": 12,
+      "tick": 14
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 19.895833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 48,
+      "bar": 12,
+      "tick": 15
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 19.895833333333336,
+      "duration": 0.06041666666666667,
+      "velocity": 45,
+      "bar": 12,
+      "tick": 15
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 20.0,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 13,
+      "tick": 0
+    },
+    {
+      "instrument": "counter",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 20.0,
+      "duration": 0.3625,
+      "velocity": 61,
+      "bar": 13,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 20.0,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 13,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 20.0,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 13,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 20.0,
+      "duration": 0.15833333333333335,
+      "velocity": 91,
+      "bar": 13,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 20.104166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 13,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 20.208333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 13,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 20.208333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 13,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 20.208333333333336,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 13,
+      "tick": 2
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 20.208333333333336,
+      "duration": 0.07916666666666668,
+      "velocity": 85,
+      "bar": 13,
+      "tick": 2.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 20.3125,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 13,
+      "tick": 3
+    },
+    {
+      "instrument": "reed",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 20.3125,
+      "duration": 0.15833333333333335,
+      "velocity": 88,
+      "bar": 13,
+      "tick": 3.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 20.416666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 13,
+      "tick": 4
+    },
+    {
+      "instrument": "counter",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 20.416666666666668,
+      "duration": 0.3625,
+      "velocity": 55,
+      "bar": 13,
+      "tick": 4.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 20.416666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 13,
+      "tick": 4
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 20.416666666666668,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 13,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 20.520833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 13,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 20.625,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 13,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 20.625,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 13,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 20.625,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 13,
+      "tick": 6
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 20.625,
+      "duration": 0.15833333333333335,
+      "velocity": 87,
+      "bar": 13,
+      "tick": 6.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 20.729166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 13,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 20.833333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 13,
+      "tick": 8
+    },
+    {
+      "instrument": "counter",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 20.833333333333336,
+      "duration": 0.3625,
+      "velocity": 58,
+      "bar": 13,
+      "tick": 8.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 20.833333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 13,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 20.833333333333336,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 13,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 20.833333333333336,
+      "duration": 0.15833333333333335,
+      "velocity": 91,
+      "bar": 13,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 20.9375,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 13,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 21.041666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 13,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 21.041666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 13,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 21.041666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 13,
+      "tick": 10
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 21.041666666666668,
+      "duration": 0.15833333333333335,
+      "velocity": 85,
+      "bar": 13,
+      "tick": 10.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 21.145833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 13,
+      "tick": 11
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 21.145833333333336,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 13,
+      "tick": 11
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 21.25,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 13,
+      "tick": 12
+    },
+    {
+      "instrument": "counter",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 21.25,
+      "duration": 0.3625,
+      "velocity": 54,
+      "bar": 13,
+      "tick": 12.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 21.25,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 13,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 21.25,
+      "duration": 0.3166666666666667,
+      "velocity": 88,
+      "bar": 13,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 21.25,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 13,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 21.354166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 13,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 21.458333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 13,
+      "tick": 14
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 21.458333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 13,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 21.458333333333336,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 13,
+      "tick": 14
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 21.5625,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 13,
+      "tick": 15
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 21.666666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 14,
+      "tick": 0
+    },
+    {
+      "instrument": "counter",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 21.666666666666668,
+      "duration": 0.3625,
+      "velocity": 61,
+      "bar": 14,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 21.666666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 14,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 21.666666666666668,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 14,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 21.666666666666668,
+      "duration": 0.2375,
+      "velocity": 91,
+      "bar": 14,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 21.770833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 14,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 21.875,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 14,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 21.875,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 14,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 21.875,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 14,
+      "tick": 2
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 21.979166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 14,
+      "tick": 3
+    },
+    {
+      "instrument": "reed",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 21.979166666666668,
+      "duration": 0.07916666666666668,
+      "velocity": 85,
+      "bar": 14,
+      "tick": 3.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 22.083333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 14,
+      "tick": 4
+    },
+    {
+      "instrument": "counter",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 22.083333333333336,
+      "duration": 0.3625,
+      "velocity": 55,
+      "bar": 14,
+      "tick": 4.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 22.083333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 14,
+      "tick": 4
+    },
+    {
+      "instrument": "reed",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 22.083333333333336,
+      "duration": 0.15833333333333335,
+      "velocity": 88,
+      "bar": 14,
+      "tick": 4.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 22.083333333333336,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 14,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 22.1875,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 14,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 22.291666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 14,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 22.291666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 14,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 22.291666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 14,
+      "tick": 6
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 22.395833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 14,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 22.5,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 14,
+      "tick": 8
+    },
+    {
+      "instrument": "counter",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 22.5,
+      "duration": 0.3625,
+      "velocity": 58,
+      "bar": 14,
+      "tick": 8.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 22.5,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 14,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 22.5,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 14,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 22.5,
+      "duration": 0.2375,
+      "velocity": 87,
+      "bar": 14,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 22.604166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 14,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 22.708333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 14,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 22.708333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 14,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 22.708333333333336,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 14,
+      "tick": 10
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 22.8125,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 14,
+      "tick": 11
+    },
+    {
+      "instrument": "reed",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 22.8125,
+      "duration": 0.07916666666666668,
+      "velocity": 91,
+      "bar": 14,
+      "tick": 11.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 22.916666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 14,
+      "tick": 12
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 22.916666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 14,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 22.916666666666668,
+      "duration": 0.15833333333333335,
+      "velocity": 85,
+      "bar": 14,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 22.916666666666668,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 14,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 23.020833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 14,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 23.125,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 14,
+      "tick": 14
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 23.125,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 14,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 23.125,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 14,
+      "tick": 14
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 23.125,
+      "duration": 0.15833333333333335,
+      "velocity": 88,
+      "bar": 14,
+      "tick": 14.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 23.229166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 14,
+      "tick": 15
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 23.333333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 15,
+      "tick": 0
+    },
+    {
+      "instrument": "counter",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 23.333333333333336,
+      "duration": 0.3625,
+      "velocity": 61,
+      "bar": 15,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 23.333333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 15,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 23.333333333333336,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 15,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 23.333333333333336,
+      "duration": 0.2375,
+      "velocity": 91,
+      "bar": 15,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 23.4375,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 15,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 23.541666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 15,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 23.541666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 15,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 23.541666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 15,
+      "tick": 2
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 23.645833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 15,
+      "tick": 3
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 23.645833333333336,
+      "duration": 0.07916666666666668,
+      "velocity": 85,
+      "bar": 15,
+      "tick": 3.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 23.75,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 15,
+      "tick": 4
+    },
+    {
+      "instrument": "counter",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 23.75,
+      "duration": 0.3625,
+      "velocity": 55,
+      "bar": 15,
+      "tick": 4.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 23.75,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 15,
+      "tick": 4
+    },
+    {
+      "instrument": "reed",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 23.75,
+      "duration": 0.15833333333333335,
+      "velocity": 88,
+      "bar": 15,
+      "tick": 4.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 23.75,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 15,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 23.854166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 15,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 23.958333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 15,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 23.958333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 15,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 23.958333333333336,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 15,
+      "tick": 6
+    },
+    {
+      "instrument": "reed",
+      "pitch": "Bb5",
+      "midi": 82,
+      "onset": 23.958333333333336,
+      "duration": 0.15833333333333335,
+      "velocity": 84,
+      "bar": 15,
+      "tick": 6.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 24.0625,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 15,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 24.166666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 15,
+      "tick": 8
+    },
+    {
+      "instrument": "counter",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 24.166666666666668,
+      "duration": 0.3625,
+      "velocity": 58,
+      "bar": 15,
+      "tick": 8.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 24.166666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 15,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 24.166666666666668,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 15,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 24.166666666666668,
+      "duration": 0.15833333333333335,
+      "velocity": 87,
+      "bar": 15,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 24.270833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 15,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 24.375,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 15,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 24.375,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 15,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 24.375,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 15,
+      "tick": 10
+    },
+    {
+      "instrument": "reed",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 24.375,
+      "duration": 0.15833333333333335,
+      "velocity": 91,
+      "bar": 15,
+      "tick": 10.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 24.479166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 15,
+      "tick": 11
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 24.583333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 15,
+      "tick": 12
+    },
+    {
+      "instrument": "counter",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 24.583333333333336,
+      "duration": 0.3625,
+      "velocity": 54,
+      "bar": 15,
+      "tick": 12.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "F2",
+      "midi": 41,
+      "onset": 24.583333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 15,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 24.583333333333336,
+      "duration": 0.15833333333333335,
+      "velocity": 85,
+      "bar": 15,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 24.583333333333336,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 15,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 24.6875,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 15,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 24.791666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 15,
+      "tick": 14
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "Bb1",
+      "midi": 34,
+      "onset": 24.791666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 15,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 24.791666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 15,
+      "tick": 14
+    },
+    {
+      "instrument": "reed",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 24.791666666666668,
+      "duration": 0.15833333333333335,
+      "velocity": 88,
+      "bar": 15,
+      "tick": 14.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 24.895833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 15,
+      "tick": 15
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 25.0,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 16,
+      "tick": 0
+    },
+    {
+      "instrument": "counter",
+      "pitch": "C#5",
+      "midi": 73,
+      "onset": 25.0,
+      "duration": 0.3625,
+      "velocity": 61,
+      "bar": 16,
+      "tick": 0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 25.0,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 16,
+      "tick": 0
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 25.0,
+      "duration": 0.14583333333333334,
+      "velocity": 95,
+      "bar": 16,
+      "tick": 0
+    },
+    {
+      "instrument": "reed",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 25.0,
+      "duration": 0.15833333333333335,
+      "velocity": 91,
+      "bar": 16,
+      "tick": 0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 25.104166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 16,
+      "tick": 1
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 25.208333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 16,
+      "tick": 2
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 25.208333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 16,
+      "tick": 2
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 25.208333333333336,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 16,
+      "tick": 2
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 25.208333333333336,
+      "duration": 0.15833333333333335,
+      "velocity": 85,
+      "bar": 16,
+      "tick": 2.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 25.3125,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 16,
+      "tick": 3
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C#5",
+      "midi": 73,
+      "onset": 25.416666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 16,
+      "tick": 4
+    },
+    {
+      "instrument": "counter",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 25.416666666666668,
+      "duration": 0.3625,
+      "velocity": 55,
+      "bar": 16,
+      "tick": 4.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 25.416666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 16,
+      "tick": 4
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C#6",
+      "midi": 85,
+      "onset": 25.416666666666668,
+      "duration": 0.3166666666666667,
+      "velocity": 88,
+      "bar": 16,
+      "tick": 4.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 25.416666666666668,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 16,
+      "tick": 4
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 25.520833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 16,
+      "tick": 5
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 25.625,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 16,
+      "tick": 6
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "E2",
+      "midi": 40,
+      "onset": 25.625,
+      "duration": 0.16145833333333334,
+      "velocity": 71,
+      "bar": 16,
+      "tick": 6
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 25.625,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 16,
+      "tick": 6
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 25.729166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 16,
+      "tick": 7
+    },
+    {
+      "instrument": "arp",
+      "pitch": "C#5",
+      "midi": 73,
+      "onset": 25.833333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 16,
+      "tick": 8
+    },
+    {
+      "instrument": "counter",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 25.833333333333336,
+      "duration": 0.54375,
+      "velocity": 58,
+      "bar": 16,
+      "tick": 8.0
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 25.833333333333336,
+      "duration": 0.16145833333333334,
+      "velocity": 89,
+      "bar": 16,
+      "tick": 8
+    },
+    {
+      "instrument": "kick",
+      "pitch": "C2",
+      "midi": 36,
+      "onset": 25.833333333333336,
+      "duration": 0.14583333333333334,
+      "velocity": 83,
+      "bar": 16,
+      "tick": 8
+    },
+    {
+      "instrument": "reed",
+      "pitch": "B5",
+      "midi": 83,
+      "onset": 25.833333333333336,
+      "duration": 0.15833333333333335,
+      "velocity": 84,
+      "bar": 16,
+      "tick": 8.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 25.9375,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 16,
+      "tick": 9
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 26.041666666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 16,
+      "tick": 10
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "A1",
+      "midi": 33,
+      "onset": 26.041666666666668,
+      "duration": 0.16145833333333334,
+      "velocity": 69,
+      "bar": 16,
+      "tick": 10
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 26.041666666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 16,
+      "tick": 10
+    },
+    {
+      "instrument": "reed",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 26.041666666666668,
+      "duration": 0.15833333333333335,
+      "velocity": 87,
+      "bar": 16,
+      "tick": 10.0
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 26.145833333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 16,
+      "tick": 11
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 26.25,
+      "duration": 0.08958333333333333,
+      "velocity": 69,
+      "bar": 16,
+      "tick": 12
+    },
+    {
+      "instrument": "drive-bass",
+      "pitch": "E2",
+      "midi": 40,
+      "onset": 26.25,
+      "duration": 0.16145833333333334,
+      "velocity": 77,
+      "bar": 16,
+      "tick": 12
+    },
+    {
+      "instrument": "reed",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 26.25,
+      "duration": 0.15833333333333335,
+      "velocity": 91,
+      "bar": 16,
+      "tick": 12.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 26.25,
+      "duration": 0.11458333333333334,
+      "velocity": 82,
+      "bar": 16,
+      "tick": 12
+    },
+    {
+      "instrument": "arp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 26.354166666666668,
+      "duration": 0.08958333333333333,
+      "velocity": 53,
+      "bar": 16,
+      "tick": 13
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 26.354166666666668,
+      "duration": 0.06041666666666667,
+      "velocity": 45,
+      "bar": 16,
+      "tick": 13
+    },
+    {
+      "instrument": "arp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 26.458333333333336,
+      "duration": 0.08958333333333333,
+      "velocity": 62,
+      "bar": 16,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 26.458333333333336,
+      "duration": 0.06041666666666667,
+      "velocity": 58,
+      "bar": 16,
+      "tick": 14
+    },
+    {
+      "instrument": "reed",
+      "pitch": "C#5",
+      "midi": 73,
+      "onset": 26.458333333333336,
+      "duration": 0.15833333333333335,
+      "velocity": 85,
+      "bar": 16,
+      "tick": 14.0
+    },
+    {
+      "instrument": "snare",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 26.458333333333336,
+      "duration": 0.11458333333333334,
+      "velocity": 59,
+      "bar": 16,
+      "tick": 14
+    },
+    {
+      "instrument": "hat",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 26.5625,
+      "duration": 0.06041666666666667,
+      "velocity": 45,
+      "bar": 16,
+      "tick": 15
+    }
+  ]
+}

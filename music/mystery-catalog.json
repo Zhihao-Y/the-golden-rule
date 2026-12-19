@@ -1,0 +1,16 @@
+{
+  "id": "golden-tree-mystery",
+  "title": "The Golden Tree — V3C (Mystery)",
+  "mode": "D Lydian Dominant",
+  "meter": "6/8",
+  "bpm": 58,
+  "tempoUnit": "dotted quarter",
+  "durationSeconds": 33.10344827586207,
+  "stems": [
+    "harp",
+    "book-lead",
+    "organ",
+    "pedal",
+    "chimes"
+  ]
+}

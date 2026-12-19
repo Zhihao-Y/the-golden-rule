@@ -1,0 +1,51 @@
+[
+  {
+    "id": "golden-apple",
+    "title": "The Golden Apple",
+    "mode": "D Lydian Dominant",
+    "meter": "6/8",
+    "bpm": 72,
+    "tempoUnit": "dotted quarter",
+    "durationSeconds": 26.666666666666668,
+    "stems": [
+      "bell",
+      "organ",
+      "strings",
+      "pedal",
+      "chimes"
+    ]
+  },
+  {
+    "id": "self",
+    "title": "Self (Pink’s Theme)",
+    "mode": "F Major",
+    "meter": "3/4",
+    "bpm": 96,
+    "tempoUnit": "quarter",
+    "durationSeconds": 30.0,
+    "stems": [
+      "celesta",
+      "flute",
+      "keys",
+      "pluck-bass"
+    ]
+  },
+  {
+    "id": "four-hearts",
+    "title": "Four Hearts",
+    "mode": "D Minor (Aeolian / harmonic dominant)",
+    "meter": "4/4",
+    "bpm": 144,
+    "tempoUnit": "quarter",
+    "durationSeconds": 26.666666666666668,
+    "stems": [
+      "reed",
+      "arp",
+      "drive-bass",
+      "kick",
+      "snare",
+      "hat",
+      "counter"
+    ]
+  }
+]

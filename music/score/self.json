@@ -1,0 +1,2169 @@
+{
+  "id": "self",
+  "title": "Self (Pink’s Theme)",
+  "mode": "F Major",
+  "meter": "3/4",
+  "bpm": 96,
+  "tempoUnit": "quarter",
+  "beatsPerBar": 3,
+  "ticksPerBar": 12,
+  "durationSeconds": 30.0,
+  "sections": [
+    {
+      "name": "A",
+      "startBar": 1
+    },
+    {
+      "name": "A′",
+      "startBar": 5
+    },
+    {
+      "name": "B",
+      "startBar": 9
+    },
+    {
+      "name": "A″",
+      "startBar": 13
+    }
+  ],
+  "harmony": [
+    {
+      "bar": 1,
+      "symbol": "F",
+      "bass": "F3",
+      "voicings": {
+        "keys": [
+          "A3",
+          "C4",
+          "F4"
+        ],
+        "keysClosing": [
+          "A3",
+          "C4"
+        ]
+      }
+    },
+    {
+      "bar": 2,
+      "symbol": "C/E",
+      "bass": "E3",
+      "voicings": {
+        "keys": [
+          "G3",
+          "C4",
+          "E4"
+        ],
+        "keysClosing": [
+          "G3",
+          "C4"
+        ]
+      }
+    },
+    {
+      "bar": 3,
+      "symbol": "Dm",
+      "bass": "D3",
+      "voicings": {
+        "keys": [
+          "A3",
+          "D4",
+          "F4"
+        ],
+        "keysClosing": [
+          "A3",
+          "F4"
+        ]
+      }
+    },
+    {
+      "bar": 4,
+      "symbol": "Am/C",
+      "bass": "C3",
+      "voicings": {
+        "keys": [
+          "A3",
+          "C4",
+          "E4"
+        ],
+        "keysClosing": [
+          "A3",
+          "E4"
+        ]
+      }
+    },
+    {
+      "bar": 5,
+      "symbol": "Bb",
+      "bass": "Bb2",
+      "voicings": {
+        "keys": [
+          "Bb3",
+          "D4",
+          "F4"
+        ],
+        "keysClosing": [
+          "D4",
+          "F4"
+        ]
+      }
+    },
+    {
+      "bar": 6,
+      "symbol": "F/A",
+      "bass": "A2",
+      "voicings": {
+        "keys": [
+          "A3",
+          "C4",
+          "F4"
+        ],
+        "keysClosing": [
+          "C4",
+          "F4"
+        ]
+      }
+    },
+    {
+      "bar": 7,
+      "symbol": "Gm7",
+      "bass": "G2",
+      "voicings": {
+        "keys": [
+          "Bb3",
+          "D4",
+          "F4"
+        ],
+        "keysClosing": [
+          "G3",
+          "F4"
+        ]
+      }
+    },
+    {
+      "bar": 8,
+      "symbol": "C7",
+      "bass": "C3",
+      "voicings": {
+        "keys": [
+          "Bb3",
+          "C4",
+          "E4"
+        ],
+        "keysClosing": [
+          "G3",
+          "E4"
+        ]
+      }
+    },
+    {
+      "bar": 9,
+      "symbol": "Dm",
+      "bass": "D3",
+      "voicings": {
+        "keys": [
+          "A3",
+          "D4",
+          "F4"
+        ],
+        "keysClosing": [
+          "D4",
+          "F4"
+        ]
+      }
+    },
+    {
+      "bar": 10,
+      "symbol": "Am",
+      "bass": "A2",
+      "voicings": {
+        "keys": [
+          "A3",
+          "C4",
+          "E4"
+        ],
+        "keysClosing": [
+          "A3",
+          "E4"
+        ]
+      }
+    },
+    {
+      "bar": 11,
+      "symbol": "Bb",
+      "bass": "Bb2",
+      "voicings": {
+        "keys": [
+          "Bb3",
+          "D4",
+          "F4"
+        ],
+        "keysClosing": [
+          "Bb3",
+          "F4"
+        ]
+      }
+    },
+    {
+      "bar": 12,
+      "symbol": "F/A",
+      "bass": "A2",
+      "voicings": {
+        "keys": [
+          "A3",
+          "C4",
+          "F4"
+        ],
+        "keysClosing": [
+          "A3",
+          "C4"
+        ]
+      }
+    },
+    {
+      "bar": 13,
+      "symbol": "Gm7",
+      "bass": "G2",
+      "voicings": {
+        "keys": [
+          "Bb3",
+          "D4",
+          "F4"
+        ],
+        "keysClosing": [
+          "G3",
+          "F4"
+        ]
+      }
+    },
+    {
+      "bar": 14,
+      "symbol": "C7",
+      "bass": "C3",
+      "voicings": {
+        "keys": [
+          "Bb3",
+          "C4",
+          "E4"
+        ],
+        "keysClosing": [
+          "G3",
+          "E4"
+        ]
+      }
+    },
+    {
+      "bar": 15,
+      "symbol": "F",
+      "bass": "F3",
+      "voicings": {
+        "keys": [
+          "A3",
+          "C4",
+          "F4"
+        ],
+        "keysClosing": [
+          "C4",
+          "F4"
+        ]
+      }
+    },
+    {
+      "bar": 16,
+      "symbol": "F",
+      "bass": "F3",
+      "voicings": {
+        "keys": [
+          "A3",
+          "C4",
+          "F4"
+        ],
+        "keysClosing": [
+          "C4",
+          "A3"
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "instrument": "celesta",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 0.0,
+      "duration": 0.6,
+      "velocity": 87,
+      "bar": 1,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "F3",
+      "midi": 53,
+      "onset": 0.0,
+      "duration": 0.734375,
+      "velocity": 69,
+      "bar": 1,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "Bb5",
+      "midi": 82,
+      "onset": 0.625,
+      "duration": 0.3,
+      "velocity": 81,
+      "bar": 1,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 0.625,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 1,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 0.65,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 1,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 0.675,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 1,
+      "tick": 4.32
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 0.9375,
+      "duration": 0.3,
+      "velocity": 84,
+      "bar": 1,
+      "tick": 6.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 1.25,
+      "duration": 0.6,
+      "velocity": 80,
+      "bar": 1,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 1.25,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 1,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 1.2828125000000001,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 1,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 1.875,
+      "duration": 0.6,
+      "velocity": 81,
+      "bar": 2,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "E3",
+      "midi": 52,
+      "onset": 1.875,
+      "duration": 0.734375,
+      "velocity": 69,
+      "bar": 2,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 2.5,
+      "duration": 0.3,
+      "velocity": 75,
+      "bar": 2,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "G3",
+      "midi": 55,
+      "onset": 2.5,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 2,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 2.525,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 2,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 2.55,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 2,
+      "tick": 4.32
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 2.8125,
+      "duration": 0.3,
+      "velocity": 78,
+      "bar": 2,
+      "tick": 6.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 3.125,
+      "duration": 0.6,
+      "velocity": 74,
+      "bar": 2,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "G3",
+      "midi": 55,
+      "onset": 3.125,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 2,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 3.1578125000000004,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 2,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 3.75,
+      "duration": 0.6,
+      "velocity": 84,
+      "bar": 3,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 3.75,
+      "duration": 0.8999999999999999,
+      "velocity": 55,
+      "bar": 3,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 3.75,
+      "duration": 0.734375,
+      "velocity": 69,
+      "bar": 3,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 4.375,
+      "duration": 0.3,
+      "velocity": 78,
+      "bar": 3,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 4.375,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 3,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 4.4,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 3,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 4.425,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 3,
+      "tick": 4.32
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 4.6875,
+      "duration": 0.3,
+      "velocity": 81,
+      "bar": 3,
+      "tick": 6.0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 4.6875,
+      "duration": 0.6,
+      "velocity": 49,
+      "bar": 3,
+      "tick": 6.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 5.0,
+      "duration": 0.6,
+      "velocity": 77,
+      "bar": 3,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 5.0,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 3,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 5.0328125,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 3,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 5.625,
+      "duration": 0.8999999999999999,
+      "velocity": 77,
+      "bar": 4,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 5.625,
+      "duration": 1.05,
+      "velocity": 55,
+      "bar": 4,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "C3",
+      "midi": 48,
+      "onset": 5.625,
+      "duration": 0.734375,
+      "velocity": 69,
+      "bar": 4,
+      "tick": 0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 6.25,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 4,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 6.2749999999999995,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 4,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 6.3,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 4,
+      "tick": 4.32
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 6.5625,
+      "duration": 0.6,
+      "velocity": 71,
+      "bar": 4,
+      "tick": 6.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 6.875,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 4,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 6.9078125,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 4,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 7.5,
+      "duration": 0.3,
+      "velocity": 89,
+      "bar": 5,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 7.5,
+      "duration": 0.8999999999999999,
+      "velocity": 55,
+      "bar": 5,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "Bb2",
+      "midi": 46,
+      "onset": 7.5,
+      "duration": 0.734375,
+      "velocity": 69,
+      "bar": 5,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 7.8125,
+      "duration": 0.3,
+      "velocity": 83,
+      "bar": 5,
+      "tick": 2.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "Bb5",
+      "midi": 82,
+      "onset": 8.125,
+      "duration": 0.3,
+      "velocity": 86,
+      "bar": 5,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 8.125,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 5,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 8.149999999999999,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 5,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 8.175,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 5,
+      "tick": 4.32
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 8.4375,
+      "duration": 0.3,
+      "velocity": 82,
+      "bar": 5,
+      "tick": 6.0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 8.4375,
+      "duration": 0.75,
+      "velocity": 49,
+      "bar": 5,
+      "tick": 6.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 8.75,
+      "duration": 0.6,
+      "velocity": 85,
+      "bar": 5,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 8.75,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 5,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 8.7828125,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 5,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 9.375,
+      "duration": 0.44999999999999996,
+      "velocity": 87,
+      "bar": 6,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 9.375,
+      "duration": 0.6,
+      "velocity": 55,
+      "bar": 6,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 9.375,
+      "duration": 0.734375,
+      "velocity": 69,
+      "bar": 6,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 9.84375,
+      "duration": 0.15,
+      "velocity": 81,
+      "bar": 6,
+      "tick": 3.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 10.0,
+      "duration": 0.3,
+      "velocity": 84,
+      "bar": 6,
+      "tick": 4.0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 10.0,
+      "duration": 0.44999999999999996,
+      "velocity": 49,
+      "bar": 6,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 10.0,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 6,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 10.024999999999999,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 6,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 10.049999999999999,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 6,
+      "tick": 4.32
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 10.3125,
+      "duration": 0.3,
+      "velocity": 80,
+      "bar": 6,
+      "tick": 6.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 10.625,
+      "duration": 0.6,
+      "velocity": 83,
+      "bar": 6,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 10.625,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 6,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 10.657812500000002,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 6,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 11.25,
+      "duration": 0.6,
+      "velocity": 85,
+      "bar": 7,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 11.25,
+      "duration": 0.8999999999999999,
+      "velocity": 55,
+      "bar": 7,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 11.25,
+      "duration": 0.734375,
+      "velocity": 69,
+      "bar": 7,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "Bb5",
+      "midi": 82,
+      "onset": 11.875,
+      "duration": 0.3,
+      "velocity": 79,
+      "bar": 7,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 11.875,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 7,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 11.899999999999999,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 7,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 11.924999999999999,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 7,
+      "tick": 4.32
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 12.1875,
+      "duration": 0.3,
+      "velocity": 82,
+      "bar": 7,
+      "tick": 6.0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 12.1875,
+      "duration": 0.6,
+      "velocity": 49,
+      "bar": 7,
+      "tick": 6.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 12.5,
+      "duration": 0.3,
+      "velocity": 78,
+      "bar": 7,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "G3",
+      "midi": 55,
+      "onset": 12.5,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 7,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 12.532812500000002,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 7,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 12.8125,
+      "duration": 0.3,
+      "velocity": 81,
+      "bar": 7,
+      "tick": 10.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 13.125,
+      "duration": 0.44999999999999996,
+      "velocity": 82,
+      "bar": 8,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 13.125,
+      "duration": 0.6,
+      "velocity": 55,
+      "bar": 8,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "C3",
+      "midi": 48,
+      "onset": 13.125,
+      "duration": 0.734375,
+      "velocity": 69,
+      "bar": 8,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 13.59375,
+      "duration": 0.15,
+      "velocity": 76,
+      "bar": 8,
+      "tick": 3.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 13.75,
+      "duration": 0.6,
+      "velocity": 79,
+      "bar": 8,
+      "tick": 4.0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 13.75,
+      "duration": 0.8999999999999999,
+      "velocity": 49,
+      "bar": 8,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 13.75,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 8,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 13.774999999999999,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 8,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 13.799999999999999,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 8,
+      "tick": 4.32
+    },
+    {
+      "instrument": "keys",
+      "pitch": "G3",
+      "midi": 55,
+      "onset": 14.375,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 8,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 14.407812500000002,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 8,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 14.6875,
+      "duration": 0.3,
+      "velocity": 78,
+      "bar": 8,
+      "tick": 10.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 15.0,
+      "duration": 0.6,
+      "velocity": 85,
+      "bar": 9,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 15.0,
+      "duration": 0.8999999999999999,
+      "velocity": 61,
+      "bar": 9,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 15.0,
+      "duration": 0.734375,
+      "velocity": 69,
+      "bar": 9,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 15.625,
+      "duration": 0.3,
+      "velocity": 79,
+      "bar": 9,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 15.625,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 9,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 15.649999999999999,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 9,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 15.674999999999999,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 9,
+      "tick": 4.32
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 15.9375,
+      "duration": 0.3,
+      "velocity": 82,
+      "bar": 9,
+      "tick": 6.0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 15.9375,
+      "duration": 0.3,
+      "velocity": 55,
+      "bar": 9,
+      "tick": 6.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 16.25,
+      "duration": 0.6,
+      "velocity": 78,
+      "bar": 9,
+      "tick": 8.0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 16.25,
+      "duration": 0.6,
+      "velocity": 58,
+      "bar": 9,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 16.25,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 9,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 16.282812500000002,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 9,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 16.875,
+      "duration": 0.6,
+      "velocity": 78,
+      "bar": 10,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 16.875,
+      "duration": 0.8999999999999999,
+      "velocity": 61,
+      "bar": 10,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 16.875,
+      "duration": 0.734375,
+      "velocity": 69,
+      "bar": 10,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 17.5,
+      "duration": 0.3,
+      "velocity": 72,
+      "bar": 10,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 17.5,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 10,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 17.525,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 10,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 17.549999999999997,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 10,
+      "tick": 4.32
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 17.8125,
+      "duration": 0.3,
+      "velocity": 75,
+      "bar": 10,
+      "tick": 6.0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 17.8125,
+      "duration": 0.6,
+      "velocity": 55,
+      "bar": 10,
+      "tick": 6.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 18.125,
+      "duration": 0.6,
+      "velocity": 71,
+      "bar": 10,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 18.125,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 10,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 18.157812500000002,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 10,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 18.75,
+      "duration": 0.3,
+      "velocity": 77,
+      "bar": 11,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 18.75,
+      "duration": 1.2,
+      "velocity": 61,
+      "bar": 11,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "Bb2",
+      "midi": 46,
+      "onset": 18.75,
+      "duration": 0.734375,
+      "velocity": 69,
+      "bar": 11,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 19.0625,
+      "duration": 0.3,
+      "velocity": 71,
+      "bar": 11,
+      "tick": 2.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 19.375,
+      "duration": 0.6,
+      "velocity": 74,
+      "bar": 11,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 19.375,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 11,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 19.4,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 11,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 19.424999999999997,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 11,
+      "tick": 4.32
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 20.0,
+      "duration": 0.3,
+      "velocity": 70,
+      "bar": 11,
+      "tick": 8.0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 20.0,
+      "duration": 0.6,
+      "velocity": 55,
+      "bar": 11,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 20.0,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 11,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 20.032812500000002,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 11,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 20.3125,
+      "duration": 0.3,
+      "velocity": 73,
+      "bar": 11,
+      "tick": 10.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 20.625,
+      "duration": 0.6,
+      "velocity": 82,
+      "bar": 12,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 20.625,
+      "duration": 0.8999999999999999,
+      "velocity": 61,
+      "bar": 12,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 20.625,
+      "duration": 0.734375,
+      "velocity": 69,
+      "bar": 12,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 21.25,
+      "duration": 0.3,
+      "velocity": 76,
+      "bar": 12,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 21.25,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 12,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 21.275,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 12,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 21.299999999999997,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 12,
+      "tick": 4.32
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 21.5625,
+      "duration": 0.3,
+      "velocity": 79,
+      "bar": 12,
+      "tick": 6.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 21.875,
+      "duration": 0.3,
+      "velocity": 75,
+      "bar": 12,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 21.875,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 12,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 21.907812500000002,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 12,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 22.5,
+      "duration": 0.3,
+      "velocity": 86,
+      "bar": 13,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 22.5,
+      "duration": 0.8999999999999999,
+      "velocity": 55,
+      "bar": 13,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "G2",
+      "midi": 43,
+      "onset": 22.5,
+      "duration": 0.734375,
+      "velocity": 64,
+      "bar": 13,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 22.8125,
+      "duration": 0.3,
+      "velocity": 80,
+      "bar": 13,
+      "tick": 2.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "Bb5",
+      "midi": 82,
+      "onset": 23.125,
+      "duration": 0.6,
+      "velocity": 83,
+      "bar": 13,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 23.125,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 13,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 23.15,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 13,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 23.174999999999997,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 13,
+      "tick": 4.32
+    },
+    {
+      "instrument": "flute",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 23.4375,
+      "duration": 0.6,
+      "velocity": 49,
+      "bar": 13,
+      "tick": 6.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 23.75,
+      "duration": 0.3,
+      "velocity": 79,
+      "bar": 13,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "G3",
+      "midi": 55,
+      "onset": 23.75,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 13,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 23.782812500000002,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 13,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "Bb5",
+      "midi": 82,
+      "onset": 24.0625,
+      "duration": 0.3,
+      "velocity": 82,
+      "bar": 13,
+      "tick": 10.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 24.375,
+      "duration": 0.6,
+      "velocity": 89,
+      "bar": 14,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 24.375,
+      "duration": 0.6,
+      "velocity": 55,
+      "bar": 14,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "C3",
+      "midi": 48,
+      "onset": 24.375,
+      "duration": 0.734375,
+      "velocity": 64,
+      "bar": 14,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "Bb5",
+      "midi": 82,
+      "onset": 25.0,
+      "duration": 0.3,
+      "velocity": 83,
+      "bar": 14,
+      "tick": 4.0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "Bb4",
+      "midi": 70,
+      "onset": 25.0,
+      "duration": 0.6,
+      "velocity": 49,
+      "bar": 14,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "Bb3",
+      "midi": 58,
+      "onset": 25.0,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 14,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 25.025,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 14,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 25.049999999999997,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 14,
+      "tick": 4.32
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 25.3125,
+      "duration": 0.3,
+      "velocity": 86,
+      "bar": 14,
+      "tick": 6.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 25.625,
+      "duration": 0.44999999999999996,
+      "velocity": 82,
+      "bar": 14,
+      "tick": 8.0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "G4",
+      "midi": 67,
+      "onset": 25.625,
+      "duration": 0.6,
+      "velocity": 52,
+      "bar": 14,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "G3",
+      "midi": 55,
+      "onset": 25.625,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 14,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 25.657812500000002,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 14,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 26.25,
+      "duration": 0.6,
+      "velocity": 81,
+      "bar": 15,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 26.25,
+      "duration": 0.8999999999999999,
+      "velocity": 55,
+      "bar": 15,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "F3",
+      "midi": 53,
+      "onset": 26.25,
+      "duration": 0.734375,
+      "velocity": 64,
+      "bar": 15,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 26.875,
+      "duration": 0.3,
+      "velocity": 75,
+      "bar": 15,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 26.875,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 15,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 26.9,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 15,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 26.924999999999997,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 15,
+      "tick": 4.32
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "G5",
+      "midi": 79,
+      "onset": 27.1875,
+      "duration": 0.3,
+      "velocity": 78,
+      "bar": 15,
+      "tick": 6.0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 27.1875,
+      "duration": 0.6,
+      "velocity": 49,
+      "bar": 15,
+      "tick": 6.0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 27.5,
+      "duration": 0.6,
+      "velocity": 74,
+      "bar": 15,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 27.5,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 15,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 27.532812500000002,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 15,
+      "tick": 8.21
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 28.125,
+      "duration": 0.6,
+      "velocity": 71,
+      "bar": 16,
+      "tick": 0
+    },
+    {
+      "instrument": "flute",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 28.125,
+      "duration": 0.6,
+      "velocity": 55,
+      "bar": 16,
+      "tick": 0
+    },
+    {
+      "instrument": "pluck-bass",
+      "pitch": "F3",
+      "midi": 53,
+      "onset": 28.125,
+      "duration": 0.984375,
+      "velocity": 64,
+      "bar": 16,
+      "tick": 0
+    },
+    {
+      "instrument": "celesta",
+      "pitch": "F5",
+      "midi": 77,
+      "onset": 28.75,
+      "duration": 0.6,
+      "velocity": 65,
+      "bar": 16,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 28.75,
+      "duration": 0.421875,
+      "velocity": 54,
+      "bar": 16,
+      "tick": 4.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 28.775,
+      "duration": 0.421875,
+      "velocity": 51,
+      "bar": 16,
+      "tick": 4.16
+    },
+    {
+      "instrument": "keys",
+      "pitch": "F4",
+      "midi": 65,
+      "onset": 28.799999999999997,
+      "duration": 0.421875,
+      "velocity": 48,
+      "bar": 16,
+      "tick": 4.32
+    },
+    {
+      "instrument": "keys",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 29.375,
+      "duration": 0.3828125,
+      "velocity": 49,
+      "bar": 16,
+      "tick": 8.0
+    },
+    {
+      "instrument": "keys",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 29.407812500000002,
+      "duration": 0.3828125,
+      "velocity": 46,
+      "bar": 16,
+      "tick": 8.21
+    }
+  ]
+}

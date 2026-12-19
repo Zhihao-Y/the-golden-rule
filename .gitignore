@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+
+# Local downloads and duplicate audio exports in the project root.
+/library-read-*/
+/*.wav
+
+# Local environment and credential files.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+__pycache__/
+*.py[cod]

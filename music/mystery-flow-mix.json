@@ -1,0 +1,8 @@
+{
+  "track": {"gain": 0.75, "programs": {"harp": 46, "strings-lead": 50, "strings-bed": 48}},
+  "instruments": {
+    "harp": {"voice":"harp","gain":0.26,"pan":-0.13,"attack":0.005,"release":0.42,"decay":1.8,"cutoff":6200,"room":0.14,"pluckPosition":0.34,"damping":0.54},
+    "strings-lead": {"voice":"strings","gain":0.205,"pan":0.12,"attack":0.086,"release":0.145,"decay":0.17,"cutoff":3600,"room":0.24,"vibrato":0.0025},
+    "strings-bed": {"voice":"strings","gain":0.063,"pan":0.23,"attack":0.29,"release":0.26,"decay":0.11,"cutoff":3200,"room":0.17,"vibrato":0.0016}
+  }
+}

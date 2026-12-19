@@ -1,0 +1,32 @@
+{
+  "sampleRate": 44100,
+  "sampleBits": 16,
+  "tracks": {
+    "golden-apple": {"gain": 1.0, "programs": {"bell": 14, "organ": 19, "strings": 49, "pedal": 38, "chimes": 9}},
+    "self": {"gain": 1.0, "programs": {"celesta": 8, "flute": 73, "keys": 4, "pluck-bass": 33}},
+    "four-hearts": {"gain": 1.0, "programs": {"reed": 80, "arp": 81, "drive-bass": 38, "kick": 0, "snare": 0, "hat": 0, "counter": 80}}
+  },
+  "instruments": {
+    "bell":       {"voice":"bell","gain":0.27,"pan":-0.08,"attack":0.008,"release":0.67,"decay":3.25,"cutoff":6900,"room":0.31,"delay":[0.212,0.11]},
+    "organ":      {"voice":"organ","gain":0.086,"pan":-0.18,"attack":0.24,"release":0.42,"decay":0.11,"cutoff":3900,"room":0.23,"drawbars":[[0.5,0.16],[1,0.86],[2,0.31],[3,0.14],[4,0.084],[6,0.048],[8,0.022]]},
+    "strings":    {"voice":"strings","gain":0.108,"pan":0.26,"attack":0.37,"release":0.69,"decay":0.05,"cutoff":4300,"room":0.28,"vibrato":0.0027},
+    "pedal":      {"voice":"pedal","gain":0.205,"pan":0,"attack":0.055,"release":0.26,"decay":0.24,"cutoff":1050,"room":0.04},
+    "chimes":     {"voice":"chime","gain":0.097,"pan":0.32,"attack":0.01,"release":0.69,"decay":3.8,"cutoff":8100,"room":0.4,"delay":[0.212,0.13]},
+    "celesta":    {"voice":"celesta","gain":0.275,"pan":-0.08,"attack":0.006,"release":0.23,"decay":2.0,"cutoff":6500,"room":0.16},
+    "flute":      {"voice":"flute","gain":0.125,"pan":0.23,"attack":0.13,"release":0.21,"decay":0.1,"cutoff":4700,"room":0.17,"vibrato":0.0022},
+    "keys":       {"voice":"keys","gain":0.115,"pan":-0.24,"attack":0.012,"release":0.22,"decay":2.65,"cutoff":3700,"room":0.12},
+    "pluck-bass": {"voice":"pedal","gain":0.193,"pan":0,"attack":0.011,"release":0.145,"decay":3.1,"cutoff":1300,"room":0.02},
+    "reed":       {"voice":"reed","gain":0.165,"pan":-0.08,"attack":0.008,"release":0.036,"decay":1.2,"cutoff":5300,"room":0.06,"width":0.28,"delay":[0.15625,0.065]},
+    "arp":        {"voice":"arp","gain":0.094,"pan":0.30,"attack":0.004,"release":0.041,"decay":8.8,"cutoff":5700,"room":0.07},
+    "drive-bass": {"voice":"drive","gain":0.219,"pan":0,"attack":0.009,"release":0.052,"decay":4.6,"cutoff":2200,"room":0.015},
+    "kick":       {"voice":"kick","gain":0.24,"pan":0,"attack":0.004,"release":0.07,"decay":15.5,"cutoff":2300,"room":0.01},
+    "snare":      {"voice":"snare","gain":0.153,"pan":-0.15,"attack":0.003,"release":0.059,"decay":16.4,"cutoff":6600,"room":0.10},
+    "hat":        {"voice":"hat","gain":0.088,"pan":0.23,"attack":0.002,"release":0.031,"decay":31.0,"cutoff":7900,"room":0.06},
+    "counter":    {"voice":"reed","gain":0.115,"pan":0.33,"attack":0.017,"release":0.08,"decay":0.9,"cutoff":3600,"room":0.12,"width":0.38}
+  },
+  "room": {
+    "left": [[0.027,0.24],[0.057,-0.16],[0.104,0.13],[0.149,0.10],[0.241,-0.082],[0.349,0.055],[0.467,0.028]],
+    "right": [[0.031,0.24],[0.071,-0.16],[0.111,0.13],[0.178,0.10],[0.225,-0.082],[0.382,0.055],[0.482,0.028]],
+    "dampingHz": 3900
+  }
+}

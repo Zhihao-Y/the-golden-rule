@@ -1,0 +1,2390 @@
+{
+  "id": "golden-tree-prophecy",
+  "title": "The Golden Tree — V2B (Prophecy)",
+  "mode": "D Lydian Dominant",
+  "meter": "6/8",
+  "bpm": 72,
+  "tempoUnit": "dotted quarter",
+  "beatsPerBar": 2,
+  "ticksPerBar": 12,
+  "durationSeconds": 26.666666666666668,
+  "sections": [
+    {
+      "name": "The Legend",
+      "startBar": 1
+    },
+    {
+      "name": "The Awakening",
+      "startBar": 5
+    },
+    {
+      "name": "The Prophecy",
+      "startBar": 9
+    },
+    {
+      "name": "The Return",
+      "startBar": 13
+    }
+  ],
+  "harmony": [
+    {
+      "bar": 1,
+      "symbol": "D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "A3",
+          "D4",
+          "F#4"
+        ],
+        "strings": [
+          "A4"
+        ]
+      }
+    },
+    {
+      "bar": 2,
+      "symbol": "E/D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "B3",
+          "E4",
+          "G#4"
+        ],
+        "strings": [
+          "B4"
+        ]
+      }
+    },
+    {
+      "bar": 3,
+      "symbol": "D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "A3",
+          "D4",
+          "F#4"
+        ],
+        "strings": [
+          "A4"
+        ]
+      }
+    },
+    {
+      "bar": 4,
+      "symbol": "Caug/D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "C4",
+          "E4",
+          "G#4"
+        ],
+        "strings": [
+          "C5"
+        ]
+      }
+    },
+    {
+      "bar": 5,
+      "symbol": "D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "A3",
+          "D4",
+          "F#4",
+          "A4"
+        ],
+        "strings": [
+          "F#4",
+          "A4"
+        ]
+      }
+    },
+    {
+      "bar": 6,
+      "symbol": "Bm/D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "B3",
+          "D4",
+          "F#4",
+          "B4"
+        ],
+        "strings": [
+          "F#4",
+          "D5"
+        ]
+      }
+    },
+    {
+      "bar": 7,
+      "symbol": "E/D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "B3",
+          "E4",
+          "G#4",
+          "B4"
+        ],
+        "strings": [
+          "G#4",
+          "E5"
+        ]
+      }
+    },
+    {
+      "bar": 8,
+      "symbol": "D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "A3",
+          "D4",
+          "F#4",
+          "A4"
+        ],
+        "strings": [
+          "A4",
+          "F#5"
+        ]
+      }
+    },
+    {
+      "bar": 9,
+      "symbol": "Bm",
+      "bass": "B2",
+      "voicings": {
+        "organ": [
+          "F#3",
+          "B3",
+          "D4",
+          "F#4"
+        ],
+        "strings": [
+          "B4",
+          "D5"
+        ]
+      }
+    },
+    {
+      "bar": 10,
+      "symbol": "E",
+      "bass": "E2",
+      "voicings": {
+        "organ": [
+          "B3",
+          "E4",
+          "G#4",
+          "B4"
+        ],
+        "strings": [
+          "G#4",
+          "E5"
+        ]
+      }
+    },
+    {
+      "bar": 11,
+      "symbol": "D/F#",
+      "bass": "F#2",
+      "voicings": {
+        "organ": [
+          "A3",
+          "D4",
+          "F#4",
+          "A4"
+        ],
+        "strings": [
+          "A4",
+          "F#5"
+        ]
+      }
+    },
+    {
+      "bar": 12,
+      "symbol": "E/G#",
+      "bass": "G#2",
+      "voicings": {
+        "organ": [
+          "B3",
+          "E4",
+          "G#4",
+          "B4"
+        ],
+        "strings": [
+          "B4",
+          "E5"
+        ]
+      }
+    },
+    {
+      "bar": 13,
+      "symbol": "D/A",
+      "bass": "A2",
+      "voicings": {
+        "organ": [
+          "A3",
+          "D4",
+          "F#4"
+        ],
+        "strings": [
+          "A4",
+          "D5"
+        ]
+      }
+    },
+    {
+      "bar": 14,
+      "symbol": "Caug/D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "C4",
+          "E4",
+          "G#4"
+        ],
+        "strings": [
+          "G#4",
+          "C5"
+        ]
+      }
+    },
+    {
+      "bar": 15,
+      "symbol": "E/D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "B3",
+          "E4",
+          "G#4"
+        ],
+        "strings": [
+          "E4",
+          "B4"
+        ]
+      }
+    },
+    {
+      "bar": 16,
+      "symbol": "D5",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "A3",
+          "D4",
+          "A4"
+        ],
+        "strings": [
+          "D4",
+          "A4"
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "instrument": "bell",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 0.0,
+      "duration": 0.37083333333333335,
+      "velocity": 75,
+      "bar": 1,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 0.0,
+      "duration": 1.638888888888889,
+      "velocity": 62,
+      "bar": 1,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 0.19444444444444445,
+      "duration": 1.4444444444444446,
+      "velocity": 59,
+      "bar": 1,
+      "tick": 1.4
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 0.21805555555555553,
+      "duration": 1.4208333333333334,
+      "velocity": 57,
+      "bar": 1,
+      "tick": 1.5699999999999998
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 0.24166666666666667,
+      "duration": 1.3972222222222224,
+      "velocity": 55,
+      "bar": 1,
+      "tick": 1.74
+    },
+    {
+      "instrument": "bell",
+      "pitch": "G#5",
+      "midi": 80,
+      "onset": 0.4166666666666667,
+      "duration": 0.24722222222222223,
+      "velocity": 69,
+      "bar": 1,
+      "tick": 3.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 0.6944444444444444,
+      "duration": 0.37083333333333335,
+      "velocity": 72,
+      "bar": 1,
+      "tick": 5.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "F#5",
+      "midi": 78,
+      "onset": 1.1111111111111112,
+      "duration": 0.24722222222222223,
+      "velocity": 68,
+      "bar": 1,
+      "tick": 8.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 1.6666666666666667,
+      "duration": 0.49444444444444446,
+      "velocity": 66,
+      "bar": 2,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 1.6666666666666667,
+      "duration": 1.638888888888889,
+      "velocity": 62,
+      "bar": 2,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 1.7083333333333335,
+      "duration": 1.5972222222222223,
+      "velocity": 50,
+      "bar": 2,
+      "tick": 0.3
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 1.7319444444444445,
+      "duration": 0.7194444444444446,
+      "velocity": 44,
+      "bar": 2,
+      "tick": 0.47
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 1.7555555555555558,
+      "duration": 1.55,
+      "velocity": 46,
+      "bar": 2,
+      "tick": 0.64
+    },
+    {
+      "instrument": "bell",
+      "pitch": "B5",
+      "midi": 83,
+      "onset": 2.2222222222222223,
+      "duration": 0.24722222222222223,
+      "velocity": 60,
+      "bar": 2,
+      "tick": 4.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "G#5",
+      "midi": 80,
+      "onset": 2.5,
+      "duration": 0.49444444444444446,
+      "velocity": 63,
+      "bar": 2,
+      "tick": 6.0
+    },
+    {
+      "instrument": "chimes",
+      "pitch": "E7",
+      "midi": 100,
+      "onset": 2.5,
+      "duration": 0.4166666666666667,
+      "velocity": 45,
+      "bar": 2,
+      "tick": 6
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 2.5,
+      "duration": 0.7708333333333334,
+      "velocity": 39,
+      "bar": 2,
+      "tick": 6
+    },
+    {
+      "instrument": "bell",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 3.3333333333333335,
+      "duration": 0.37083333333333335,
+      "velocity": 69,
+      "bar": 3,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 3.3333333333333335,
+      "duration": 1.638888888888889,
+      "velocity": 62,
+      "bar": 3,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 3.3750000000000004,
+      "duration": 1.5972222222222223,
+      "velocity": 53,
+      "bar": 3,
+      "tick": 0.3
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 3.3986111111111112,
+      "duration": 1.5736111111111113,
+      "velocity": 51,
+      "bar": 3,
+      "tick": 0.47
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 3.4222222222222225,
+      "duration": 1.55,
+      "velocity": 49,
+      "bar": 3,
+      "tick": 0.64
+    },
+    {
+      "instrument": "bell",
+      "pitch": "F#5",
+      "midi": 78,
+      "onset": 3.75,
+      "duration": 0.37083333333333335,
+      "velocity": 63,
+      "bar": 3,
+      "tick": 3.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 4.166666666666667,
+      "duration": 0.24722222222222223,
+      "velocity": 66,
+      "bar": 3,
+      "tick": 6.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 4.444444444444445,
+      "duration": 0.24722222222222223,
+      "velocity": 62,
+      "bar": 3,
+      "tick": 8.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 5.0,
+      "duration": 0.49444444444444446,
+      "velocity": 68,
+      "bar": 4,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 5.0,
+      "duration": 1.638888888888889,
+      "velocity": 62,
+      "bar": 4,
+      "tick": 0
+    },
+    {
+      "instrument": "strings",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 5.076388888888888,
+      "duration": 1.5069444444444444,
+      "velocity": 56,
+      "bar": 4,
+      "tick": 0.55
+    },
+    {
+      "instrument": "organ",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 5.194444444444445,
+      "duration": 1.4444444444444446,
+      "velocity": 52,
+      "bar": 4,
+      "tick": 1.4
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 5.218055555555556,
+      "duration": 0.5666666666666667,
+      "velocity": 46,
+      "bar": 4,
+      "tick": 1.5699999999999998
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 5.241666666666667,
+      "duration": 1.3972222222222224,
+      "velocity": 48,
+      "bar": 4,
+      "tick": 1.74
+    },
+    {
+      "instrument": "bell",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 5.555555555555555,
+      "duration": 0.24722222222222223,
+      "velocity": 62,
+      "bar": 4,
+      "tick": 4.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "G#5",
+      "midi": 80,
+      "onset": 5.833333333333334,
+      "duration": 0.37083333333333335,
+      "velocity": 65,
+      "bar": 4,
+      "tick": 6.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 5.833333333333334,
+      "duration": 0.7708333333333334,
+      "velocity": 41,
+      "bar": 4,
+      "tick": 6
+    },
+    {
+      "instrument": "bell",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 6.25,
+      "duration": 0.12361111111111112,
+      "velocity": 61,
+      "bar": 4,
+      "tick": 9.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 6.666666666666667,
+      "duration": 0.24722222222222223,
+      "velocity": 82,
+      "bar": 5,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 6.666666666666667,
+      "duration": 0.763888888888889,
+      "velocity": 63,
+      "bar": 5,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 6.708333333333333,
+      "duration": 1.5972222222222223,
+      "velocity": 64,
+      "bar": 5,
+      "tick": 0.3
+    },
+    {
+      "instrument": "strings",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 6.743055555555555,
+      "duration": 1.5069444444444444,
+      "velocity": 68,
+      "bar": 5,
+      "tick": 0.55
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 6.779166666666668,
+      "duration": 1.526388888888889,
+      "velocity": 58,
+      "bar": 5,
+      "tick": 0.81
+    },
+    {
+      "instrument": "strings",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 6.8125,
+      "duration": 1.4375,
+      "velocity": 68,
+      "bar": 5,
+      "tick": 1.05
+    },
+    {
+      "instrument": "bell",
+      "pitch": "F#5",
+      "midi": 78,
+      "onset": 6.944444444444445,
+      "duration": 0.24722222222222223,
+      "velocity": 74,
+      "bar": 5,
+      "tick": 2.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 7.083333333333334,
+      "duration": 0.3472222222222222,
+      "velocity": 64,
+      "bar": 5,
+      "tick": 3.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 7.113888888888889,
+      "duration": 0.3472222222222222,
+      "velocity": 62,
+      "bar": 5,
+      "tick": 3.22
+    },
+    {
+      "instrument": "bell",
+      "pitch": "G#5",
+      "midi": 80,
+      "onset": 7.222222222222222,
+      "duration": 0.12361111111111112,
+      "velocity": 77,
+      "bar": 5,
+      "tick": 4.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 7.361111111111112,
+      "duration": 0.49444444444444446,
+      "velocity": 73,
+      "bar": 5,
+      "tick": 5.0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 7.5,
+      "duration": 0.7430555555555556,
+      "velocity": 50,
+      "bar": 5,
+      "tick": 6
+    },
+    {
+      "instrument": "bell",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 7.916666666666667,
+      "duration": 0.24722222222222223,
+      "velocity": 76,
+      "bar": 5,
+      "tick": 9.0
+    },
+    {
+      "instrument": "chimes",
+      "pitch": "A6",
+      "midi": 93,
+      "onset": 7.916666666666667,
+      "duration": 0.4166666666666667,
+      "velocity": 44,
+      "bar": 5,
+      "tick": 9
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 7.916666666666667,
+      "duration": 0.2569444444444445,
+      "velocity": 57,
+      "bar": 5,
+      "tick": 9.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 7.9430555555555555,
+      "duration": 0.2569444444444445,
+      "velocity": 55,
+      "bar": 5,
+      "tick": 9.19
+    },
+    {
+      "instrument": "bell",
+      "pitch": "B5",
+      "midi": 83,
+      "onset": 8.333333333333334,
+      "duration": 0.49444444444444446,
+      "velocity": 75,
+      "bar": 6,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 8.333333333333334,
+      "duration": 0.763888888888889,
+      "velocity": 65,
+      "bar": 6,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 8.375,
+      "duration": 1.5972222222222223,
+      "velocity": 59,
+      "bar": 6,
+      "tick": 0.3
+    },
+    {
+      "instrument": "strings",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 8.409722222222221,
+      "duration": 1.5069444444444444,
+      "velocity": 63,
+      "bar": 6,
+      "tick": 0.55
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 8.445833333333335,
+      "duration": 1.526388888888889,
+      "velocity": 53,
+      "bar": 6,
+      "tick": 0.81
+    },
+    {
+      "instrument": "strings",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 8.479166666666666,
+      "duration": 1.4375,
+      "velocity": 63,
+      "bar": 6,
+      "tick": 1.05
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 8.722222222222221,
+      "duration": 0.3472222222222222,
+      "velocity": 59,
+      "bar": 6,
+      "tick": 2.8
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 8.752777777777778,
+      "duration": 0.3472222222222222,
+      "velocity": 57,
+      "bar": 6,
+      "tick": 3.02
+    },
+    {
+      "instrument": "bell",
+      "pitch": "F#5",
+      "midi": 78,
+      "onset": 8.88888888888889,
+      "duration": 0.24722222222222223,
+      "velocity": 69,
+      "bar": 6,
+      "tick": 4.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 9.166666666666668,
+      "duration": 0.49444444444444446,
+      "velocity": 72,
+      "bar": 6,
+      "tick": 6.0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 9.166666666666668,
+      "duration": 0.7430555555555556,
+      "velocity": 48,
+      "bar": 6,
+      "tick": 6
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 9.583333333333334,
+      "duration": 0.2569444444444445,
+      "velocity": 52,
+      "bar": 6,
+      "tick": 9.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 9.609722222222222,
+      "duration": 0.2569444444444445,
+      "velocity": 50,
+      "bar": 6,
+      "tick": 9.19
+    },
+    {
+      "instrument": "bell",
+      "pitch": "F#5",
+      "midi": 78,
+      "onset": 9.722222222222223,
+      "duration": 0.24722222222222223,
+      "velocity": 68,
+      "bar": 6,
+      "tick": 10.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 10.0,
+      "duration": 0.24722222222222223,
+      "velocity": 81,
+      "bar": 7,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 10.0,
+      "duration": 0.763888888888889,
+      "velocity": 66,
+      "bar": 7,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 10.041666666666666,
+      "duration": 1.5972222222222223,
+      "velocity": 63,
+      "bar": 7,
+      "tick": 0.3
+    },
+    {
+      "instrument": "strings",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 10.07638888888889,
+      "duration": 1.5069444444444444,
+      "velocity": 67,
+      "bar": 7,
+      "tick": 0.55
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 10.1125,
+      "duration": 1.526388888888889,
+      "velocity": 57,
+      "bar": 7,
+      "tick": 0.81
+    },
+    {
+      "instrument": "strings",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 10.145833333333334,
+      "duration": 1.4375,
+      "velocity": 67,
+      "bar": 7,
+      "tick": 1.05
+    },
+    {
+      "instrument": "bell",
+      "pitch": "G#5",
+      "midi": 80,
+      "onset": 10.277777777777779,
+      "duration": 0.24722222222222223,
+      "velocity": 73,
+      "bar": 7,
+      "tick": 2.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 10.416666666666668,
+      "duration": 0.3472222222222222,
+      "velocity": 63,
+      "bar": 7,
+      "tick": 3.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 10.447222222222223,
+      "duration": 0.3472222222222222,
+      "velocity": 61,
+      "bar": 7,
+      "tick": 3.22
+    },
+    {
+      "instrument": "bell",
+      "pitch": "B5",
+      "midi": 83,
+      "onset": 10.555555555555555,
+      "duration": 0.37083333333333335,
+      "velocity": 76,
+      "bar": 7,
+      "tick": 4.0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 10.833333333333334,
+      "duration": 0.7430555555555556,
+      "velocity": 56,
+      "bar": 7,
+      "tick": 6
+    },
+    {
+      "instrument": "bell",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 10.972222222222223,
+      "duration": 0.12361111111111112,
+      "velocity": 72,
+      "bar": 7,
+      "tick": 7.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "B5",
+      "midi": 83,
+      "onset": 11.11111111111111,
+      "duration": 0.24722222222222223,
+      "velocity": 75,
+      "bar": 7,
+      "tick": 8.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 11.180555555555555,
+      "duration": 0.2569444444444445,
+      "velocity": 56,
+      "bar": 7,
+      "tick": 8.5
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 11.206944444444444,
+      "duration": 0.2569444444444445,
+      "velocity": 54,
+      "bar": 7,
+      "tick": 8.69
+    },
+    {
+      "instrument": "bell",
+      "pitch": "G#5",
+      "midi": 80,
+      "onset": 11.38888888888889,
+      "duration": 0.24722222222222223,
+      "velocity": 79,
+      "bar": 7,
+      "tick": 10.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 11.666666666666668,
+      "duration": 0.37083333333333335,
+      "velocity": 76,
+      "bar": 8,
+      "tick": 0
+    },
+    {
+      "instrument": "chimes",
+      "pitch": "D7",
+      "midi": 98,
+      "onset": 11.666666666666668,
+      "duration": 0.4166666666666667,
+      "velocity": 50,
+      "bar": 8,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 11.666666666666668,
+      "duration": 0.763888888888889,
+      "velocity": 63,
+      "bar": 8,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 11.708333333333334,
+      "duration": 1.5972222222222223,
+      "velocity": 58,
+      "bar": 8,
+      "tick": 0.3
+    },
+    {
+      "instrument": "strings",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 11.743055555555555,
+      "duration": 1.5069444444444444,
+      "velocity": 62,
+      "bar": 8,
+      "tick": 0.55
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 11.779166666666667,
+      "duration": 1.526388888888889,
+      "velocity": 52,
+      "bar": 8,
+      "tick": 0.81
+    },
+    {
+      "instrument": "strings",
+      "pitch": "F#5",
+      "midi": 78,
+      "onset": 11.8125,
+      "duration": 1.4375,
+      "velocity": 62,
+      "bar": 8,
+      "tick": 1.05
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 12.01388888888889,
+      "duration": 0.3472222222222222,
+      "velocity": 58,
+      "bar": 8,
+      "tick": 2.5
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 12.044444444444444,
+      "duration": 0.3472222222222222,
+      "velocity": 56,
+      "bar": 8,
+      "tick": 2.72
+    },
+    {
+      "instrument": "bell",
+      "pitch": "F#5",
+      "midi": 78,
+      "onset": 12.083333333333334,
+      "duration": 0.37083333333333335,
+      "velocity": 68,
+      "bar": 8,
+      "tick": 3.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 12.5,
+      "duration": 0.49444444444444446,
+      "velocity": 71,
+      "bar": 8,
+      "tick": 6.0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 12.5,
+      "duration": 0.7430555555555556,
+      "velocity": 48,
+      "bar": 8,
+      "tick": 6
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 12.986111111111112,
+      "duration": 0.2569444444444445,
+      "velocity": 51,
+      "bar": 8,
+      "tick": 9.5
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 13.012500000000001,
+      "duration": 0.2569444444444445,
+      "velocity": 49,
+      "bar": 8,
+      "tick": 9.69
+    },
+    {
+      "instrument": "bell",
+      "pitch": "B5",
+      "midi": 83,
+      "onset": 13.333333333333334,
+      "duration": 0.41111111111111115,
+      "velocity": 93,
+      "bar": 9,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 13.333333333333334,
+      "duration": 0.3777777777777778,
+      "velocity": 75,
+      "bar": 9,
+      "tick": 0.0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "B2",
+      "midi": 47,
+      "onset": 13.333333333333334,
+      "duration": 0.763888888888889,
+      "velocity": 79,
+      "bar": 9,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 13.350000000000001,
+      "duration": 0.3777777777777778,
+      "velocity": 73,
+      "bar": 9,
+      "tick": 0.12
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 13.366666666666667,
+      "duration": 0.3777777777777778,
+      "velocity": 71,
+      "bar": 9,
+      "tick": 0.24
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#3",
+      "midi": 54,
+      "onset": 13.375,
+      "duration": 1.5972222222222223,
+      "velocity": 74,
+      "bar": 9,
+      "tick": 0.3
+    },
+    {
+      "instrument": "strings",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 13.409722222222223,
+      "duration": 1.5625,
+      "velocity": 80,
+      "bar": 9,
+      "tick": 0.55
+    },
+    {
+      "instrument": "strings",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 13.479166666666666,
+      "duration": 1.4930555555555556,
+      "velocity": 80,
+      "bar": 9,
+      "tick": 1.05
+    },
+    {
+      "instrument": "bell",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 13.75,
+      "duration": 0.41111111111111115,
+      "velocity": 83,
+      "bar": 9,
+      "tick": 3.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 13.88888888888889,
+      "duration": 0.3777777777777778,
+      "velocity": 70,
+      "bar": 9,
+      "tick": 4.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 13.905555555555557,
+      "duration": 0.3777777777777778,
+      "velocity": 68,
+      "bar": 9,
+      "tick": 4.12
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 13.922222222222222,
+      "duration": 0.3777777777777778,
+      "velocity": 66,
+      "bar": 9,
+      "tick": 4.24
+    },
+    {
+      "instrument": "bell",
+      "pitch": "F#6",
+      "midi": 90,
+      "onset": 14.166666666666668,
+      "duration": 0.5402777777777779,
+      "velocity": 90,
+      "bar": 9,
+      "tick": 6.0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 14.166666666666668,
+      "duration": 0.7430555555555556,
+      "velocity": 62,
+      "bar": 9,
+      "tick": 6
+    },
+    {
+      "instrument": "chimes",
+      "pitch": "F#7",
+      "midi": 102,
+      "onset": 14.444444444444445,
+      "duration": 0.4166666666666667,
+      "velocity": 61,
+      "bar": 9,
+      "tick": 8
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 14.444444444444445,
+      "duration": 0.3777777777777778,
+      "velocity": 72,
+      "bar": 9,
+      "tick": 8.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 14.461111111111112,
+      "duration": 0.3777777777777778,
+      "velocity": 70,
+      "bar": 9,
+      "tick": 8.12
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 14.477777777777778,
+      "duration": 0.3777777777777778,
+      "velocity": 68,
+      "bar": 9,
+      "tick": 8.24
+    },
+    {
+      "instrument": "bell",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 14.722222222222223,
+      "duration": 0.24722222222222223,
+      "velocity": 82,
+      "bar": 9,
+      "tick": 10.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "E6",
+      "midi": 88,
+      "onset": 15.0,
+      "duration": 0.41111111111111115,
+      "velocity": 95,
+      "bar": 10,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 15.0,
+      "duration": 0.5069444444444444,
+      "velocity": 76,
+      "bar": 10,
+      "tick": 0.0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "E2",
+      "midi": 40,
+      "onset": 15.0,
+      "duration": 0.763888888888889,
+      "velocity": 81,
+      "bar": 10,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 15.029166666666667,
+      "duration": 0.5069444444444444,
+      "velocity": 74,
+      "bar": 10,
+      "tick": 0.21
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 15.041666666666666,
+      "duration": 1.5972222222222223,
+      "velocity": 76,
+      "bar": 10,
+      "tick": 0.3
+    },
+    {
+      "instrument": "strings",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 15.07638888888889,
+      "duration": 1.5625,
+      "velocity": 84,
+      "bar": 10,
+      "tick": 0.55
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 15.1125,
+      "duration": 1.526388888888889,
+      "velocity": 70,
+      "bar": 10,
+      "tick": 0.81
+    },
+    {
+      "instrument": "strings",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 15.145833333333334,
+      "duration": 1.4930555555555556,
+      "velocity": 84,
+      "bar": 10,
+      "tick": 1.05
+    },
+    {
+      "instrument": "bell",
+      "pitch": "G#6",
+      "midi": 92,
+      "onset": 15.416666666666668,
+      "duration": 0.41111111111111115,
+      "velocity": 85,
+      "bar": 10,
+      "tick": 3.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 15.576388888888891,
+      "duration": 0.17500000000000002,
+      "velocity": 65,
+      "bar": 10,
+      "tick": 4.15
+    },
+    {
+      "instrument": "bell",
+      "pitch": "E6",
+      "midi": 88,
+      "onset": 15.833333333333334,
+      "duration": 0.24722222222222223,
+      "velocity": 92,
+      "bar": 10,
+      "tick": 6.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 15.833333333333334,
+      "duration": 0.3472222222222222,
+      "velocity": 70,
+      "bar": 10,
+      "tick": 6.0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "E3",
+      "midi": 52,
+      "onset": 15.833333333333334,
+      "duration": 0.7430555555555556,
+      "velocity": 65,
+      "bar": 10,
+      "tick": 6
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 15.863888888888889,
+      "duration": 0.3472222222222222,
+      "velocity": 68,
+      "bar": 10,
+      "tick": 6.22
+    },
+    {
+      "instrument": "bell",
+      "pitch": "B5",
+      "midi": 83,
+      "onset": 16.11111111111111,
+      "duration": 0.5402777777777779,
+      "velocity": 84,
+      "bar": 10,
+      "tick": 8.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 16.25,
+      "duration": 0.2388888888888889,
+      "velocity": 66,
+      "bar": 10,
+      "tick": 9
+    },
+    {
+      "instrument": "bell",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 16.666666666666668,
+      "duration": 0.24722222222222223,
+      "velocity": 96,
+      "bar": 11,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 16.666666666666668,
+      "duration": 0.3777777777777778,
+      "velocity": 78,
+      "bar": 11,
+      "tick": 0.0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 16.666666666666668,
+      "duration": 0.763888888888889,
+      "velocity": 82,
+      "bar": 11,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 16.683333333333334,
+      "duration": 0.3777777777777778,
+      "velocity": 76,
+      "bar": 11,
+      "tick": 0.12
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 16.7,
+      "duration": 0.3777777777777778,
+      "velocity": 74,
+      "bar": 11,
+      "tick": 0.24
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 16.708333333333332,
+      "duration": 1.5972222222222223,
+      "velocity": 77,
+      "bar": 11,
+      "tick": 0.3
+    },
+    {
+      "instrument": "strings",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 16.743055555555557,
+      "duration": 1.5625,
+      "velocity": 87,
+      "bar": 11,
+      "tick": 0.55
+    },
+    {
+      "instrument": "strings",
+      "pitch": "F#5",
+      "midi": 78,
+      "onset": 16.8125,
+      "duration": 1.4930555555555556,
+      "velocity": 87,
+      "bar": 11,
+      "tick": 1.05
+    },
+    {
+      "instrument": "bell",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 16.944444444444446,
+      "duration": 0.24722222222222223,
+      "velocity": 86,
+      "bar": 11,
+      "tick": 2.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "F#6",
+      "midi": 90,
+      "onset": 17.22222222222222,
+      "duration": 0.41111111111111115,
+      "velocity": 93,
+      "bar": 11,
+      "tick": 4.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 17.22222222222222,
+      "duration": 0.3777777777777778,
+      "velocity": 73,
+      "bar": 11,
+      "tick": 4.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 17.23888888888889,
+      "duration": 0.3777777777777778,
+      "velocity": 71,
+      "bar": 11,
+      "tick": 4.12
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 17.255555555555556,
+      "duration": 0.3777777777777778,
+      "velocity": 69,
+      "bar": 11,
+      "tick": 4.24
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "F#3",
+      "midi": 54,
+      "onset": 17.5,
+      "duration": 0.7430555555555556,
+      "velocity": 66,
+      "bar": 11,
+      "tick": 6
+    },
+    {
+      "instrument": "bell",
+      "pitch": "E6",
+      "midi": 88,
+      "onset": 17.63888888888889,
+      "duration": 0.12361111111111112,
+      "velocity": 85,
+      "bar": 11,
+      "tick": 7.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 17.77777777777778,
+      "duration": 0.5402777777777779,
+      "velocity": 88,
+      "bar": 11,
+      "tick": 8.0
+    },
+    {
+      "instrument": "chimes",
+      "pitch": "A6",
+      "midi": 93,
+      "onset": 17.77777777777778,
+      "duration": 0.4166666666666667,
+      "velocity": 53,
+      "bar": 11,
+      "tick": 8
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 17.77777777777778,
+      "duration": 0.3777777777777778,
+      "velocity": 75,
+      "bar": 11,
+      "tick": 8.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 17.794444444444444,
+      "duration": 0.3777777777777778,
+      "velocity": 73,
+      "bar": 11,
+      "tick": 8.12
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 17.811111111111114,
+      "duration": 0.3777777777777778,
+      "velocity": 71,
+      "bar": 11,
+      "tick": 8.24
+    },
+    {
+      "instrument": "bell",
+      "pitch": "G#5",
+      "midi": 80,
+      "onset": 18.333333333333336,
+      "duration": 0.24722222222222223,
+      "velocity": 98,
+      "bar": 12,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 18.333333333333336,
+      "duration": 0.5069444444444444,
+      "velocity": 79,
+      "bar": 12,
+      "tick": 0.0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "G#2",
+      "midi": 44,
+      "onset": 18.333333333333336,
+      "duration": 0.763888888888889,
+      "velocity": 83,
+      "bar": 12,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 18.3625,
+      "duration": 0.5069444444444444,
+      "velocity": 77,
+      "bar": 12,
+      "tick": 0.21
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 18.375000000000004,
+      "duration": 1.5972222222222223,
+      "velocity": 79,
+      "bar": 12,
+      "tick": 0.3
+    },
+    {
+      "instrument": "strings",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 18.409722222222225,
+      "duration": 1.5625,
+      "velocity": 91,
+      "bar": 12,
+      "tick": 0.55
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 18.445833333333333,
+      "duration": 1.526388888888889,
+      "velocity": 73,
+      "bar": 12,
+      "tick": 0.81
+    },
+    {
+      "instrument": "strings",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 18.479166666666668,
+      "duration": 1.4930555555555556,
+      "velocity": 91,
+      "bar": 12,
+      "tick": 1.05
+    },
+    {
+      "instrument": "bell",
+      "pitch": "B5",
+      "midi": 83,
+      "onset": 18.61111111111111,
+      "duration": 0.24722222222222223,
+      "velocity": 88,
+      "bar": 12,
+      "tick": 2.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "E6",
+      "midi": 88,
+      "onset": 18.88888888888889,
+      "duration": 0.24722222222222223,
+      "velocity": 95,
+      "bar": 12,
+      "tick": 4.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 18.909722222222225,
+      "duration": 0.17500000000000002,
+      "velocity": 68,
+      "bar": 12,
+      "tick": 4.15
+    },
+    {
+      "instrument": "bell",
+      "pitch": "G#6",
+      "midi": 92,
+      "onset": 19.166666666666668,
+      "duration": 0.5402777777777779,
+      "velocity": 87,
+      "bar": 12,
+      "tick": 6.0
+    },
+    {
+      "instrument": "chimes",
+      "pitch": "E7",
+      "midi": 100,
+      "onset": 19.166666666666668,
+      "duration": 0.4166666666666667,
+      "velocity": 65,
+      "bar": 12,
+      "tick": 6
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 19.166666666666668,
+      "duration": 0.3472222222222222,
+      "velocity": 73,
+      "bar": 12,
+      "tick": 6.0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "G#3",
+      "midi": 56,
+      "onset": 19.166666666666668,
+      "duration": 0.7430555555555556,
+      "velocity": 67,
+      "bar": 12,
+      "tick": 6
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 19.197222222222223,
+      "duration": 0.3472222222222222,
+      "velocity": 71,
+      "bar": 12,
+      "tick": 6.22
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 19.583333333333336,
+      "duration": 0.2388888888888889,
+      "velocity": 69,
+      "bar": 12,
+      "tick": 9
+    },
+    {
+      "instrument": "bell",
+      "pitch": "F#6",
+      "midi": 90,
+      "onset": 20.0,
+      "duration": 0.37083333333333335,
+      "velocity": 80,
+      "bar": 13,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 20.0,
+      "duration": 0.8083333333333335,
+      "velocity": 69,
+      "bar": 13,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 20.041666666666668,
+      "duration": 1.5972222222222223,
+      "velocity": 64,
+      "bar": 13,
+      "tick": 0.3
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 20.06527777777778,
+      "duration": 0.7291666666666667,
+      "velocity": 62,
+      "bar": 13,
+      "tick": 0.47
+    },
+    {
+      "instrument": "strings",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 20.076388888888893,
+      "duration": 1.5069444444444444,
+      "velocity": 68,
+      "bar": 13,
+      "tick": 0.55
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 20.08888888888889,
+      "duration": 1.55,
+      "velocity": 60,
+      "bar": 13,
+      "tick": 0.64
+    },
+    {
+      "instrument": "strings",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 20.145833333333336,
+      "duration": 1.4375,
+      "velocity": 68,
+      "bar": 13,
+      "tick": 1.05
+    },
+    {
+      "instrument": "bell",
+      "pitch": "E6",
+      "midi": 88,
+      "onset": 20.416666666666668,
+      "duration": 0.12361111111111112,
+      "velocity": 74,
+      "bar": 13,
+      "tick": 3.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 20.555555555555557,
+      "duration": 0.49444444444444446,
+      "velocity": 77,
+      "bar": 13,
+      "tick": 4.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 20.833333333333336,
+      "duration": 0.7861111111111112,
+      "velocity": 51,
+      "bar": 13,
+      "tick": 6
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 20.833333333333336,
+      "duration": 0.8027777777777778,
+      "velocity": 50,
+      "bar": 13,
+      "tick": 6
+    },
+    {
+      "instrument": "bell",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 21.11111111111111,
+      "duration": 0.24722222222222223,
+      "velocity": 73,
+      "bar": 13,
+      "tick": 8.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "G#5",
+      "midi": 80,
+      "onset": 21.666666666666668,
+      "duration": 0.49444444444444446,
+      "velocity": 72,
+      "bar": 14,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 21.666666666666668,
+      "duration": 0.8083333333333335,
+      "velocity": 63,
+      "bar": 14,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 21.708333333333336,
+      "duration": 1.5972222222222223,
+      "velocity": 56,
+      "bar": 14,
+      "tick": 0.3
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 21.731944444444444,
+      "duration": 1.5736111111111113,
+      "velocity": 54,
+      "bar": 14,
+      "tick": 0.47
+    },
+    {
+      "instrument": "strings",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 21.743055555555557,
+      "duration": 1.5069444444444444,
+      "velocity": 60,
+      "bar": 14,
+      "tick": 0.55
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 21.755555555555553,
+      "duration": 1.55,
+      "velocity": 52,
+      "bar": 14,
+      "tick": 0.64
+    },
+    {
+      "instrument": "strings",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 21.812500000000004,
+      "duration": 1.4375,
+      "velocity": 60,
+      "bar": 14,
+      "tick": 1.05
+    },
+    {
+      "instrument": "bell",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 22.22222222222222,
+      "duration": 0.24722222222222223,
+      "velocity": 66,
+      "bar": 14,
+      "tick": 4.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 22.5,
+      "duration": 0.49444444444444446,
+      "velocity": 69,
+      "bar": 14,
+      "tick": 6.0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 22.5,
+      "duration": 0.8027777777777778,
+      "velocity": 45,
+      "bar": 14,
+      "tick": 6
+    },
+    {
+      "instrument": "bell",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 23.333333333333336,
+      "duration": 0.24722222222222223,
+      "velocity": 68,
+      "bar": 15,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 23.333333333333336,
+      "duration": 1.638888888888889,
+      "velocity": 62,
+      "bar": 15,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 23.375000000000004,
+      "duration": 1.5972222222222223,
+      "velocity": 52,
+      "bar": 15,
+      "tick": 0.3
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 23.398611111111112,
+      "duration": 1.5736111111111113,
+      "velocity": 50,
+      "bar": 15,
+      "tick": 0.47
+    },
+    {
+      "instrument": "strings",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 23.409722222222225,
+      "duration": 1.5069444444444444,
+      "velocity": 56,
+      "bar": 15,
+      "tick": 0.55
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 23.42222222222222,
+      "duration": 1.55,
+      "velocity": 48,
+      "bar": 15,
+      "tick": 0.64
+    },
+    {
+      "instrument": "strings",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 23.479166666666668,
+      "duration": 1.4375,
+      "velocity": 56,
+      "bar": 15,
+      "tick": 1.05
+    },
+    {
+      "instrument": "bell",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 23.61111111111111,
+      "duration": 0.24722222222222223,
+      "velocity": 62,
+      "bar": 15,
+      "tick": 2.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "G#5",
+      "midi": 80,
+      "onset": 23.88888888888889,
+      "duration": 0.49444444444444446,
+      "velocity": 65,
+      "bar": 15,
+      "tick": 4.0
+    },
+    {
+      "instrument": "chimes",
+      "pitch": "B6",
+      "midi": 95,
+      "onset": 24.166666666666668,
+      "duration": 0.4166666666666667,
+      "velocity": 40,
+      "bar": 15,
+      "tick": 6
+    },
+    {
+      "instrument": "bell",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 24.444444444444446,
+      "duration": 0.24722222222222223,
+      "velocity": 61,
+      "bar": 15,
+      "tick": 8.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 25.0,
+      "duration": 0.49444444444444446,
+      "velocity": 66,
+      "bar": 16,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 25.0,
+      "duration": 1.5625,
+      "velocity": 62,
+      "bar": 16,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 25.041666666666668,
+      "duration": 1.5972222222222223,
+      "velocity": 50,
+      "bar": 16,
+      "tick": 0.3
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 25.06527777777778,
+      "duration": 1.5736111111111113,
+      "velocity": 48,
+      "bar": 16,
+      "tick": 0.47
+    },
+    {
+      "instrument": "strings",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 25.076388888888893,
+      "duration": 1.5069444444444444,
+      "velocity": 54,
+      "bar": 16,
+      "tick": 0.55
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 25.08888888888889,
+      "duration": 1.55,
+      "velocity": 46,
+      "bar": 16,
+      "tick": 0.64
+    },
+    {
+      "instrument": "strings",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 25.145833333333336,
+      "duration": 1.4375,
+      "velocity": 54,
+      "bar": 16,
+      "tick": 1.05
+    },
+    {
+      "instrument": "bell",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 25.555555555555557,
+      "duration": 0.49444444444444446,
+      "velocity": 60,
+      "bar": 16,
+      "tick": 4.0
+    },
+    {
+      "instrument": "bell",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 26.11111111111111,
+      "duration": 0.12361111111111112,
+      "velocity": 63,
+      "bar": 16,
+      "tick": 8.0
+    }
+  ],
+  "markers": {
+    "climax": {
+      "startBar": 9,
+      "onsetSeconds": 13.333333333333334
+    }
+  },
+  "sourceScore": "golden-apple"
+}

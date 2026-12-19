@@ -1,0 +1,14 @@
+{
+  "id": "golden-tree-mystery-flow",
+  "title": "The Golden Tree — V3D (Mystery)",
+  "mode": "D Lydian Dominant",
+  "meter": "6/8",
+  "bpm": 66,
+  "tempoUnit": "dotted quarter",
+  "durationSeconds": 29.09090909090909,
+  "stems": [
+    "harp",
+    "strings-lead",
+    "strings-bed"
+  ]
+}

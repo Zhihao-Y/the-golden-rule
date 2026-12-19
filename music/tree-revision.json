@@ -1,0 +1,7 @@
+{
+  "source": "golden-apple",
+  "variants": {
+    "golden-tree-processional": {"title": "The Golden Tree — V2A (Processional)", "gain": 1.0},
+    "golden-tree-prophecy": {"title": "The Golden Tree — V2B (Prophecy)", "gain": 1.0}
+  }
+}

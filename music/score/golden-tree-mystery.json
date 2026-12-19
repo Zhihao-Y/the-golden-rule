@@ -1,0 +1,1861 @@
+{
+  "id": "golden-tree-mystery",
+  "title": "The Golden Tree — V3C (Mystery)",
+  "mode": "D Lydian Dominant",
+  "meter": "6/8",
+  "bpm": 58,
+  "tempoUnit": "dotted quarter",
+  "beatsPerBar": 2,
+  "ticksPerBar": 12,
+  "durationSeconds": 33.10344827586207,
+  "sections": [
+    {
+      "name": "The closed book",
+      "startBar": 1
+    },
+    {
+      "name": "The inscription",
+      "startBar": 5
+    },
+    {
+      "name": "The distant tree",
+      "startBar": 9
+    },
+    {
+      "name": "The closed book",
+      "startBar": 13
+    }
+  ],
+  "harmony": [
+    {
+      "bar": 1,
+      "symbol": "D5(add9)",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "A3",
+          "E4"
+        ],
+        "harp": "D3:3 A3:2 _:1 E4:3 _:3"
+      }
+    },
+    {
+      "bar": 2,
+      "symbol": "D7(#11,no3)",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "C4",
+          "G#4"
+        ],
+        "harp": "_:1 D4:2 G#4:2 _:1 C5:4 _:2"
+      }
+    },
+    {
+      "bar": 3,
+      "symbol": "Bm/D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "B3",
+          "F#4"
+        ],
+        "harp": "D3:4 F#4:2 B4:3 _:3"
+      }
+    },
+    {
+      "bar": 4,
+      "symbol": "E/D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "B3",
+          "G#4"
+        ],
+        "harp": "E4:3 _:3 B4:2 G#4:3 _:1"
+      }
+    },
+    {
+      "bar": 5,
+      "symbol": "Caug/D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "C4",
+          "G#4"
+        ],
+        "harp": "D3:2 C4:2 E4:2 G#4:4 _:2"
+      }
+    },
+    {
+      "bar": 6,
+      "symbol": "D7/A",
+      "bass": "A2",
+      "voicings": {
+        "organ": [
+          "C4",
+          "F#4"
+        ],
+        "harp": "A3:3 E4:2 _:1 C5:3 F#4:3"
+      }
+    },
+    {
+      "bar": 7,
+      "symbol": "E/B",
+      "bass": "B2",
+      "voicings": {
+        "organ": [
+          "E4",
+          "G#4"
+        ],
+        "harp": "B3:2 E4:2 _:2 B4:3 G#4:3"
+      }
+    },
+    {
+      "bar": 8,
+      "symbol": "D5(add9)",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "A3",
+          "E4"
+        ],
+        "harp": "D3:3 A3:3 E4:3 _:3"
+      }
+    },
+    {
+      "bar": 9,
+      "symbol": "D7(#11)",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "C4",
+          "F#4",
+          "G#4"
+        ],
+        "harp": "D3:2 A3:2 C4:2 F#4:2 G#4:2 C5:2"
+      }
+    },
+    {
+      "bar": 10,
+      "symbol": "Caug/D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "C4",
+          "E4",
+          "G#4"
+        ],
+        "harp": "D4:3 C5:3 G#4:2 E4:2 _:2"
+      }
+    },
+    {
+      "bar": 11,
+      "symbol": "Bm/A",
+      "bass": "A2",
+      "voicings": {
+        "organ": [
+          "B3",
+          "D4",
+          "F#4"
+        ],
+        "harp": "A3:2 B3:2 F#4:2 D5:4 _:2"
+      }
+    },
+    {
+      "bar": 12,
+      "symbol": "E/G#",
+      "bass": "G#2",
+      "voicings": {
+        "organ": [
+          "B3",
+          "E4",
+          "G#4"
+        ],
+        "harp": "G#3:3 E4:2 _:1 B4:2 E5:3 _:1"
+      }
+    },
+    {
+      "bar": 13,
+      "symbol": "D7/F#",
+      "bass": "F#2",
+      "voicings": {
+        "organ": [
+          "C4",
+          "D4",
+          "A4"
+        ],
+        "harp": "F#3:4 C4:2 A4:3 _:3"
+      }
+    },
+    {
+      "bar": 14,
+      "symbol": "E/D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "B3",
+          "G#4"
+        ],
+        "harp": "D3:4 B3:2 G#4:3 _:3"
+      }
+    },
+    {
+      "bar": 15,
+      "symbol": "Caug(add9)/D",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "C4",
+          "E4",
+          "G#4"
+        ],
+        "harp": "D3:4 C4:2 G#4:4 _:2"
+      }
+    },
+    {
+      "bar": 16,
+      "symbol": "D5",
+      "bass": "D2",
+      "voicings": {
+        "organ": [
+          "D4",
+          "A4"
+        ],
+        "harp": "D3:3 A3:3 D4:3 _:3"
+      }
+    }
+  ],
+  "events": [
+    {
+      "instrument": "chimes",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 0.0,
+      "duration": 0.36206896551724144,
+      "velocity": 42,
+      "bar": 1,
+      "tick": 0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 0.0,
+      "duration": 0.496551724137931,
+      "velocity": 67,
+      "bar": 1,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 0.0,
+      "duration": 1.9913793103448278,
+      "velocity": 54,
+      "bar": 1,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 0.19827586206896552,
+      "duration": 1.7241379310344829,
+      "velocity": 51,
+      "bar": 1,
+      "tick": 1.15
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 0.3017241379310345,
+      "duration": 1.620689655172414,
+      "velocity": 49,
+      "bar": 1,
+      "tick": 1.75
+    },
+    {
+      "instrument": "harp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 0.5172413793103449,
+      "duration": 0.3310344827586207,
+      "velocity": 61,
+      "bar": 1,
+      "tick": 3.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 0.6896551724137931,
+      "duration": 0.31724137931034485,
+      "velocity": 72,
+      "bar": 1,
+      "tick": 4.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 1.0344827586206897,
+      "duration": 0.31724137931034485,
+      "velocity": 75,
+      "bar": 1,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 1.0344827586206897,
+      "duration": 0.496551724137931,
+      "velocity": 60,
+      "bar": 1,
+      "tick": 6.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 1.3793103448275863,
+      "duration": 0.4758620689655173,
+      "velocity": 71,
+      "bar": 1,
+      "tick": 8.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 2.0689655172413794,
+      "duration": 0.6344827586206897,
+      "velocity": 76,
+      "bar": 2,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 2.0689655172413794,
+      "duration": 1.9913793103448278,
+      "velocity": 52,
+      "bar": 2,
+      "tick": 0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 2.241379310344828,
+      "duration": 0.3310344827586207,
+      "velocity": 59,
+      "bar": 2,
+      "tick": 1.0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 2.267241379310345,
+      "duration": 1.7241379310344829,
+      "velocity": 49,
+      "bar": 2,
+      "tick": 1.15
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 2.370689655172414,
+      "duration": 1.620689655172414,
+      "velocity": 47,
+      "bar": 2,
+      "tick": 1.75
+    },
+    {
+      "instrument": "harp",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 2.586206896551724,
+      "duration": 0.3310344827586207,
+      "velocity": 62,
+      "bar": 2,
+      "tick": 3.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 3.1034482758620694,
+      "duration": 0.31724137931034485,
+      "velocity": 73,
+      "bar": 2,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 3.1034482758620694,
+      "duration": 0.6620689655172414,
+      "velocity": 61,
+      "bar": 2,
+      "tick": 6.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 3.4482758620689657,
+      "duration": 0.6344827586206897,
+      "velocity": 69,
+      "bar": 2,
+      "tick": 8.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 4.137931034482759,
+      "duration": 0.6620689655172414,
+      "velocity": 67,
+      "bar": 3,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 4.137931034482759,
+      "duration": 1.9913793103448278,
+      "velocity": 54,
+      "bar": 3,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 4.336206896551724,
+      "duration": 1.7241379310344829,
+      "velocity": 51,
+      "bar": 3,
+      "tick": 1.15
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 4.439655172413794,
+      "duration": 1.620689655172414,
+      "velocity": 49,
+      "bar": 3,
+      "tick": 1.75
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "F#5",
+      "midi": 78,
+      "onset": 4.482758620689656,
+      "duration": 0.6344827586206897,
+      "velocity": 72,
+      "bar": 3,
+      "tick": 2.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 4.827586206896552,
+      "duration": 0.3310344827586207,
+      "velocity": 61,
+      "bar": 3,
+      "tick": 4.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 5.172413793103448,
+      "duration": 0.31724137931034485,
+      "velocity": 75,
+      "bar": 3,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 5.172413793103448,
+      "duration": 0.496551724137931,
+      "velocity": 64,
+      "bar": 3,
+      "tick": 6.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 5.517241379310345,
+      "duration": 0.6344827586206897,
+      "velocity": 71,
+      "bar": 3,
+      "tick": 8.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 6.206896551724139,
+      "duration": 0.4758620689655173,
+      "velocity": 72,
+      "bar": 4,
+      "tick": 0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 6.206896551724139,
+      "duration": 0.496551724137931,
+      "velocity": 61,
+      "bar": 4,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 6.206896551724139,
+      "duration": 1.9913793103448278,
+      "velocity": 48,
+      "bar": 4,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 6.405172413793103,
+      "duration": 1.7241379310344829,
+      "velocity": 45,
+      "bar": 4,
+      "tick": 1.15
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 6.508620689655173,
+      "duration": 1.620689655172414,
+      "velocity": 43,
+      "bar": 4,
+      "tick": 1.75
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 6.724137931034483,
+      "duration": 0.4758620689655173,
+      "velocity": 66,
+      "bar": 4,
+      "tick": 3.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 7.241379310344828,
+      "duration": 0.3310344827586207,
+      "velocity": 58,
+      "bar": 4,
+      "tick": 6.0
+    },
+    {
+      "instrument": "chimes",
+      "pitch": "B5",
+      "midi": 83,
+      "onset": 7.586206896551724,
+      "duration": 0.36206896551724144,
+      "velocity": 39,
+      "bar": 4,
+      "tick": 8
+    },
+    {
+      "instrument": "harp",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 7.586206896551724,
+      "duration": 0.496551724137931,
+      "velocity": 54,
+      "bar": 4,
+      "tick": 8.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 8.275862068965518,
+      "duration": 0.3310344827586207,
+      "velocity": 70,
+      "bar": 5,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 8.275862068965518,
+      "duration": 1.9913793103448278,
+      "velocity": 57,
+      "bar": 5,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 8.474137931034482,
+      "duration": 1.7241379310344829,
+      "velocity": 54,
+      "bar": 5,
+      "tick": 1.15
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 8.577586206896552,
+      "duration": 1.620689655172414,
+      "velocity": 52,
+      "bar": 5,
+      "tick": 1.75
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 8.620689655172415,
+      "duration": 0.31724137931034485,
+      "velocity": 75,
+      "bar": 5,
+      "tick": 2.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 8.620689655172415,
+      "duration": 0.3310344827586207,
+      "velocity": 64,
+      "bar": 5,
+      "tick": 2.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 8.965517241379311,
+      "duration": 0.31724137931034485,
+      "velocity": 78,
+      "bar": 5,
+      "tick": 4.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 8.965517241379311,
+      "duration": 0.3310344827586207,
+      "velocity": 67,
+      "bar": 5,
+      "tick": 4.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 9.310344827586208,
+      "duration": 0.6344827586206897,
+      "velocity": 74,
+      "bar": 5,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 9.310344827586208,
+      "duration": 0.6620689655172414,
+      "velocity": 63,
+      "bar": 5,
+      "tick": 6.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 10.344827586206897,
+      "duration": 0.7931034482758622,
+      "velocity": 79,
+      "bar": 6,
+      "tick": 0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 10.344827586206897,
+      "duration": 0.496551724137931,
+      "velocity": 68,
+      "bar": 6,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 10.344827586206897,
+      "duration": 1.9913793103448278,
+      "velocity": 55,
+      "bar": 6,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 10.543103448275863,
+      "duration": 1.7241379310344829,
+      "velocity": 52,
+      "bar": 6,
+      "tick": 1.15
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 10.646551724137932,
+      "duration": 1.620689655172414,
+      "velocity": 50,
+      "bar": 6,
+      "tick": 1.75
+    },
+    {
+      "instrument": "harp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 10.862068965517242,
+      "duration": 0.3310344827586207,
+      "velocity": 62,
+      "bar": 6,
+      "tick": 3.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 11.206896551724139,
+      "duration": 0.15862068965517243,
+      "velocity": 73,
+      "bar": 6,
+      "tick": 5.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 11.379310344827587,
+      "duration": 0.4758620689655173,
+      "velocity": 76,
+      "bar": 6,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 11.379310344827587,
+      "duration": 0.496551724137931,
+      "velocity": 61,
+      "bar": 6,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 11.896551724137932,
+      "duration": 0.496551724137931,
+      "velocity": 64,
+      "bar": 6,
+      "tick": 9.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 12.413793103448278,
+      "duration": 0.3310344827586207,
+      "velocity": 71,
+      "bar": 7,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "B2",
+      "midi": 47,
+      "onset": 12.413793103448278,
+      "duration": 1.9913793103448278,
+      "velocity": 58,
+      "bar": 7,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 12.612068965517244,
+      "duration": 1.7241379310344829,
+      "velocity": 55,
+      "bar": 7,
+      "tick": 1.15
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 12.715517241379311,
+      "duration": 1.620689655172414,
+      "velocity": 53,
+      "bar": 7,
+      "tick": 1.75
+    },
+    {
+      "instrument": "harp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 12.758620689655173,
+      "duration": 0.3310344827586207,
+      "velocity": 65,
+      "bar": 7,
+      "tick": 2.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "G#5",
+      "midi": 80,
+      "onset": 12.931034482758621,
+      "duration": 0.4758620689655173,
+      "velocity": 76,
+      "bar": 7,
+      "tick": 3.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 13.448275862068966,
+      "duration": 0.31724137931034485,
+      "velocity": 79,
+      "bar": 7,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 13.448275862068966,
+      "duration": 0.496551724137931,
+      "velocity": 64,
+      "bar": 7,
+      "tick": 6.0
+    },
+    {
+      "instrument": "chimes",
+      "pitch": "E6",
+      "midi": 88,
+      "onset": 13.620689655172415,
+      "duration": 0.36206896551724144,
+      "velocity": 44,
+      "bar": 7,
+      "tick": 7
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 13.793103448275863,
+      "duration": 0.6344827586206897,
+      "velocity": 75,
+      "bar": 7,
+      "tick": 8.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 13.965517241379311,
+      "duration": 0.496551724137931,
+      "velocity": 67,
+      "bar": 7,
+      "tick": 9.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 14.482758620689657,
+      "duration": 0.6344827586206897,
+      "velocity": 71,
+      "bar": 8,
+      "tick": 0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 14.482758620689657,
+      "duration": 0.496551724137931,
+      "velocity": 60,
+      "bar": 8,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 14.482758620689657,
+      "duration": 1.9913793103448278,
+      "velocity": 47,
+      "bar": 8,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 14.681034482758623,
+      "duration": 1.7241379310344829,
+      "velocity": 44,
+      "bar": 8,
+      "tick": 1.15
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 14.78448275862069,
+      "duration": 1.620689655172414,
+      "velocity": 42,
+      "bar": 8,
+      "tick": 1.75
+    },
+    {
+      "instrument": "harp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 15.000000000000002,
+      "duration": 0.496551724137931,
+      "velocity": 54,
+      "bar": 8,
+      "tick": 3.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 15.172413793103448,
+      "duration": 0.6344827586206897,
+      "velocity": 65,
+      "bar": 8,
+      "tick": 4.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 15.517241379310345,
+      "duration": 0.496551724137931,
+      "velocity": 57,
+      "bar": 8,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 16.551724137931036,
+      "duration": 0.3310344827586207,
+      "velocity": 77,
+      "bar": 9,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 16.551724137931036,
+      "duration": 1.9913793103448278,
+      "velocity": 64,
+      "bar": 9,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 16.629310344827587,
+      "duration": 1.8448275862068968,
+      "velocity": 61,
+      "bar": 9,
+      "tick": 0.45
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 16.69137931034483,
+      "duration": 1.7827586206896553,
+      "velocity": 59,
+      "bar": 9,
+      "tick": 0.81
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 16.75344827586207,
+      "duration": 1.720689655172414,
+      "velocity": 57,
+      "bar": 9,
+      "tick": 1.17
+    },
+    {
+      "instrument": "harp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 16.896551724137932,
+      "duration": 0.3310344827586207,
+      "velocity": 71,
+      "bar": 9,
+      "tick": 2.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 17.24137931034483,
+      "duration": 0.31724137931034485,
+      "velocity": 82,
+      "bar": 9,
+      "tick": 4.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 17.24137931034483,
+      "duration": 0.3310344827586207,
+      "velocity": 74,
+      "bar": 9,
+      "tick": 4.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 17.586206896551726,
+      "duration": 0.31724137931034485,
+      "velocity": 85,
+      "bar": 9,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 17.586206896551726,
+      "duration": 0.3310344827586207,
+      "velocity": 70,
+      "bar": 9,
+      "tick": 6.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 17.931034482758623,
+      "duration": 0.6344827586206897,
+      "velocity": 81,
+      "bar": 9,
+      "tick": 8.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 17.931034482758623,
+      "duration": 0.3310344827586207,
+      "velocity": 73,
+      "bar": 9,
+      "tick": 8.0
+    },
+    {
+      "instrument": "chimes",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 18.10344827586207,
+      "duration": 0.36206896551724144,
+      "velocity": 50,
+      "bar": 9,
+      "tick": 9
+    },
+    {
+      "instrument": "harp",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 18.27586206896552,
+      "duration": 0.3310344827586207,
+      "velocity": 77,
+      "bar": 9,
+      "tick": 10.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "B5",
+      "midi": 83,
+      "onset": 18.620689655172416,
+      "duration": 0.4758620689655173,
+      "velocity": 88,
+      "bar": 10,
+      "tick": 0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 18.620689655172416,
+      "duration": 0.496551724137931,
+      "velocity": 77,
+      "bar": 10,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 18.620689655172416,
+      "duration": 1.9913793103448278,
+      "velocity": 64,
+      "bar": 10,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 18.698275862068968,
+      "duration": 1.8448275862068968,
+      "velocity": 61,
+      "bar": 10,
+      "tick": 0.45
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 18.76034482758621,
+      "duration": 1.7827586206896553,
+      "velocity": 59,
+      "bar": 10,
+      "tick": 0.81
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 18.82241379310345,
+      "duration": 1.720689655172414,
+      "velocity": 57,
+      "bar": 10,
+      "tick": 1.17
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "G#5",
+      "midi": 80,
+      "onset": 19.13793103448276,
+      "duration": 0.4758620689655173,
+      "velocity": 82,
+      "bar": 10,
+      "tick": 3.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 19.13793103448276,
+      "duration": 0.496551724137931,
+      "velocity": 71,
+      "bar": 10,
+      "tick": 3.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 19.655172413793103,
+      "duration": 0.6344827586206897,
+      "velocity": 85,
+      "bar": 10,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 19.655172413793103,
+      "duration": 0.3310344827586207,
+      "velocity": 74,
+      "bar": 10,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 20.0,
+      "duration": 0.3310344827586207,
+      "velocity": 70,
+      "bar": 10,
+      "tick": 8.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "F#5",
+      "midi": 78,
+      "onset": 20.689655172413794,
+      "duration": 0.31724137931034485,
+      "velocity": 91,
+      "bar": 11,
+      "tick": 0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 20.689655172413794,
+      "duration": 0.3310344827586207,
+      "velocity": 80,
+      "bar": 11,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "A2",
+      "midi": 45,
+      "onset": 20.689655172413794,
+      "duration": 1.9913793103448278,
+      "velocity": 67,
+      "bar": 11,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 20.767241379310345,
+      "duration": 1.8448275862068968,
+      "velocity": 64,
+      "bar": 11,
+      "tick": 0.45
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 20.829310344827586,
+      "duration": 1.7827586206896553,
+      "velocity": 62,
+      "bar": 11,
+      "tick": 0.81
+    },
+    {
+      "instrument": "organ",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 20.891379310344828,
+      "duration": 1.720689655172414,
+      "velocity": 60,
+      "bar": 11,
+      "tick": 1.17
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "A5",
+      "midi": 81,
+      "onset": 21.03448275862069,
+      "duration": 0.31724137931034485,
+      "velocity": 85,
+      "bar": 11,
+      "tick": 2.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 21.03448275862069,
+      "duration": 0.3310344827586207,
+      "velocity": 74,
+      "bar": 11,
+      "tick": 2.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 21.379310344827587,
+      "duration": 0.7931034482758622,
+      "velocity": 88,
+      "bar": 11,
+      "tick": 4.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "F#4",
+      "midi": 66,
+      "onset": 21.379310344827587,
+      "duration": 0.3310344827586207,
+      "velocity": 77,
+      "bar": 11,
+      "tick": 4.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 21.724137931034484,
+      "duration": 0.6620689655172414,
+      "velocity": 73,
+      "bar": 11,
+      "tick": 6.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "C6",
+      "midi": 84,
+      "onset": 22.24137931034483,
+      "duration": 0.31724137931034485,
+      "velocity": 84,
+      "bar": 11,
+      "tick": 9.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "B5",
+      "midi": 83,
+      "onset": 22.758620689655174,
+      "duration": 0.31724137931034485,
+      "velocity": 85,
+      "bar": 12,
+      "tick": 0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "G#3",
+      "midi": 56,
+      "onset": 22.758620689655174,
+      "duration": 0.496551724137931,
+      "velocity": 74,
+      "bar": 12,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "G#2",
+      "midi": 44,
+      "onset": 22.758620689655174,
+      "duration": 1.9913793103448278,
+      "velocity": 61,
+      "bar": 12,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 22.836206896551722,
+      "duration": 1.8448275862068968,
+      "velocity": 58,
+      "bar": 12,
+      "tick": 0.45
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 22.898275862068967,
+      "duration": 1.7827586206896553,
+      "velocity": 56,
+      "bar": 12,
+      "tick": 0.81
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 22.960344827586205,
+      "duration": 1.720689655172414,
+      "velocity": 54,
+      "bar": 12,
+      "tick": 1.17
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "G#5",
+      "midi": 80,
+      "onset": 23.10344827586207,
+      "duration": 0.6344827586206897,
+      "velocity": 79,
+      "bar": 12,
+      "tick": 2.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 23.27586206896552,
+      "duration": 0.3310344827586207,
+      "velocity": 68,
+      "bar": 12,
+      "tick": 3.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 23.793103448275865,
+      "duration": 0.6344827586206897,
+      "velocity": 82,
+      "bar": 12,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 23.793103448275865,
+      "duration": 0.3310344827586207,
+      "velocity": 67,
+      "bar": 12,
+      "tick": 6.0
+    },
+    {
+      "instrument": "chimes",
+      "pitch": "E6",
+      "midi": 88,
+      "onset": 24.13793103448276,
+      "duration": 0.36206896551724144,
+      "velocity": 45,
+      "bar": 12,
+      "tick": 8
+    },
+    {
+      "instrument": "harp",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 24.13793103448276,
+      "duration": 0.496551724137931,
+      "velocity": 70,
+      "bar": 12,
+      "tick": 8.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "F#3",
+      "midi": 54,
+      "onset": 24.827586206896555,
+      "duration": 0.6620689655172414,
+      "velocity": 66,
+      "bar": 13,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "F#2",
+      "midi": 42,
+      "onset": 24.827586206896555,
+      "duration": 1.9913793103448278,
+      "velocity": 53,
+      "bar": 13,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 24.905172413793103,
+      "duration": 1.8448275862068968,
+      "velocity": 50,
+      "bar": 13,
+      "tick": 0.45
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 24.967241379310348,
+      "duration": 1.7827586206896553,
+      "velocity": 48,
+      "bar": 13,
+      "tick": 0.81
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 25.029310344827586,
+      "duration": 1.720689655172414,
+      "velocity": 46,
+      "bar": 13,
+      "tick": 1.17
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 25.517241379310345,
+      "duration": 0.31724137931034485,
+      "velocity": 71,
+      "bar": 13,
+      "tick": 4.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 25.517241379310345,
+      "duration": 0.3310344827586207,
+      "velocity": 60,
+      "bar": 13,
+      "tick": 4.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 25.862068965517242,
+      "duration": 0.31724137931034485,
+      "velocity": 74,
+      "bar": 13,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 25.862068965517242,
+      "duration": 0.496551724137931,
+      "velocity": 63,
+      "bar": 13,
+      "tick": 6.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 26.20689655172414,
+      "duration": 0.4758620689655173,
+      "velocity": 70,
+      "bar": 13,
+      "tick": 8.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "B4",
+      "midi": 71,
+      "onset": 26.896551724137932,
+      "duration": 0.6344827586206897,
+      "velocity": 70,
+      "bar": 14,
+      "tick": 0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 26.896551724137932,
+      "duration": 0.6620689655172414,
+      "velocity": 59,
+      "bar": 14,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 26.896551724137932,
+      "duration": 1.9913793103448278,
+      "velocity": 46,
+      "bar": 14,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 26.974137931034484,
+      "duration": 1.8448275862068968,
+      "velocity": 43,
+      "bar": 14,
+      "tick": 0.45
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 27.036206896551725,
+      "duration": 1.7827586206896553,
+      "velocity": 41,
+      "bar": 14,
+      "tick": 0.81
+    },
+    {
+      "instrument": "harp",
+      "pitch": "B3",
+      "midi": 59,
+      "onset": 27.586206896551726,
+      "duration": 0.3310344827586207,
+      "velocity": 53,
+      "bar": 14,
+      "tick": 4.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 27.931034482758623,
+      "duration": 0.31724137931034485,
+      "velocity": 67,
+      "bar": 14,
+      "tick": 6.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 27.931034482758623,
+      "duration": 0.496551724137931,
+      "velocity": 56,
+      "bar": 14,
+      "tick": 6.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 28.27586206896552,
+      "duration": 0.6344827586206897,
+      "velocity": 63,
+      "bar": 14,
+      "tick": 8.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 28.965517241379313,
+      "duration": 0.6620689655172414,
+      "velocity": 57,
+      "bar": 15,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 28.965517241379313,
+      "duration": 1.9913793103448278,
+      "velocity": 44,
+      "bar": 15,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 29.04310344827586,
+      "duration": 1.8448275862068968,
+      "velocity": 41,
+      "bar": 15,
+      "tick": 0.45
+    },
+    {
+      "instrument": "organ",
+      "pitch": "E4",
+      "midi": 64,
+      "onset": 29.105172413793106,
+      "duration": 1.7827586206896553,
+      "velocity": 39,
+      "bar": 15,
+      "tick": 0.81
+    },
+    {
+      "instrument": "organ",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 29.167241379310344,
+      "duration": 1.720689655172414,
+      "velocity": 37,
+      "bar": 15,
+      "tick": 1.17
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "E5",
+      "midi": 76,
+      "onset": 29.31034482758621,
+      "duration": 0.4758620689655173,
+      "velocity": 62,
+      "bar": 15,
+      "tick": 2.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "C4",
+      "midi": 60,
+      "onset": 29.655172413793107,
+      "duration": 0.3310344827586207,
+      "velocity": 51,
+      "bar": 15,
+      "tick": 4.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "C5",
+      "midi": 72,
+      "onset": 29.827586206896555,
+      "duration": 0.4758620689655173,
+      "velocity": 65,
+      "bar": 15,
+      "tick": 5.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "G#4",
+      "midi": 68,
+      "onset": 30.000000000000004,
+      "duration": 0.6620689655172414,
+      "velocity": 54,
+      "bar": 15,
+      "tick": 6.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 30.344827586206897,
+      "duration": 0.6344827586206897,
+      "velocity": 61,
+      "bar": 15,
+      "tick": 8.0
+    },
+    {
+      "instrument": "chimes",
+      "pitch": "D6",
+      "midi": 86,
+      "onset": 30.344827586206897,
+      "duration": 0.36206896551724144,
+      "velocity": 37,
+      "bar": 15,
+      "tick": 8
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 31.03448275862069,
+      "duration": 0.6344827586206897,
+      "velocity": 64,
+      "bar": 16,
+      "tick": 0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "D3",
+      "midi": 50,
+      "onset": 31.03448275862069,
+      "duration": 0.496551724137931,
+      "velocity": 53,
+      "bar": 16,
+      "tick": 0
+    },
+    {
+      "instrument": "pedal",
+      "pitch": "D2",
+      "midi": 38,
+      "onset": 31.03448275862069,
+      "duration": 1.6810344827586208,
+      "velocity": 40,
+      "bar": 16,
+      "tick": 0
+    },
+    {
+      "instrument": "organ",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 31.112068965517242,
+      "duration": 1.8448275862068968,
+      "velocity": 37,
+      "bar": 16,
+      "tick": 0.45
+    },
+    {
+      "instrument": "organ",
+      "pitch": "A4",
+      "midi": 69,
+      "onset": 31.174137931034487,
+      "duration": 1.7827586206896553,
+      "velocity": 35,
+      "bar": 16,
+      "tick": 0.81
+    },
+    {
+      "instrument": "harp",
+      "pitch": "A3",
+      "midi": 57,
+      "onset": 31.551724137931036,
+      "duration": 0.496551724137931,
+      "velocity": 47,
+      "bar": 16,
+      "tick": 3.0
+    },
+    {
+      "instrument": "book-lead",
+      "pitch": "D5",
+      "midi": 74,
+      "onset": 31.724137931034484,
+      "duration": 0.4758620689655173,
+      "velocity": 58,
+      "bar": 16,
+      "tick": 4.0
+    },
+    {
+      "instrument": "harp",
+      "pitch": "D4",
+      "midi": 62,
+      "onset": 32.06896551724138,
+      "duration": 0.496551724137931,
+      "velocity": 50,
+      "bar": 16,
+      "tick": 6.0
+    }
+  ]
+}

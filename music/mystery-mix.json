@@ -1,0 +1,7 @@
+{
+  "track": {"gain": 1.0, "programs": {"harp": 46, "book-lead": 10, "organ": 19, "pedal": 38, "chimes": 9}},
+  "instruments": {
+    "harp": {"voice":"harp","gain":0.23,"pan":-0.17,"attack":0.005,"release":0.66,"decay":1.7,"cutoff":6300,"room":0.23,"delay":[0.1724,0.07],"pluckPosition":0.34,"damping":0.62},
+    "book-lead": {"voice":"bell","gain":0.25,"pan":0.14,"attack":0.014,"release":0.79,"decay":2.36,"cutoff":4900,"room":0.33,"delay":[0.34483,0.13]}
+  }
+}
