@@ -22,6 +22,7 @@
 .combat-controls li { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .combat-controls input[type="number"] { width: 4.75em; }
 .combat-controls .control-actions { display: flex; flex-wrap: wrap; gap: 5px; }
+.combat-controls .control-actions[hidden] { display: none; }
 .combat-controls .heart-status { display: grid; gap: 5px; padding: 0; margin: 0; }
 .combat-controls a { color: #c9a65e; }
 .combat-controls output:empty { display: none; }
@@ -77,4 +78,8 @@
 .developer-portal { align-content: safe center; }
 @media (max-width: 780px) {
   .portal-buttons { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 900px) {
+  .story-checkpoints { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

@@ -14,7 +14,7 @@ export class DialogueBox {
   private reveal = new LineReveal()
   private hold = 0
 
-  constructor(private scene: Phaser.Scene, readonly conversation: Conversation) {
+  constructor(private scene: Phaser.Scene, readonly conversation: Conversation, private depth = 2) {
     this.startPage()
   }
 
@@ -92,6 +92,6 @@ export class DialogueBox {
       children.push(label(this.scene, option.text, 46, y))
       if (option.marker) children.push(label(this.scene, '>', 26, y, false, 2, colors.apple))
     })
-    this.view = this.scene.add.container(0, 0, children).setDepth(2)
+    this.view = this.scene.add.container(0, 0, children).setDepth(this.depth)
   }
 }

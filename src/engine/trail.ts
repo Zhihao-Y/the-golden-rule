@@ -7,9 +7,9 @@ const length = (a: Point, b: Point) => Math.hypot(a.x - b.x, a.y - b.y)
 export class Trail {
   private points: Point[]
 
-  constructor(start: Point) {
+  constructor(start: Point, initialSide: 'west' | 'east' = 'west') {
     this.points = Array.from({ length: 4 }, (_, index) => ({
-      x: start.x - index * spacing, y: start.y,
+      x: start.x + (initialSide === 'west' ? -1 : 1) * index * spacing, y: start.y,
     }))
   }
 

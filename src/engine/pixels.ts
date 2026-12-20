@@ -27,6 +27,7 @@ const glyphs: Record<string, string> = {
   '+':'0004041f040400', "'":'04040800000000',
   '!':'04040404040004', '’':'04040800000000', '…':'00000000000015',
   '>':'00100804081000', '.':'00000000000004', ',':'00000000000408', '?':'0e110204040004',
+  '[':'0e08080808080e', ']':'0e02020202020e', '<':'00010204020100',
   '/':'01010204081010', '—':'0000001f000000', '-':'0000000e000000', ':':'00040000040000',
 }
 
@@ -88,6 +89,16 @@ export function heart(scene: Phaser.Scene, x: number, y: number, color: number) 
   return sprite(scene, x, y, [
     '.##.##.', '#######', '#######', '.#####.', '..###..', '...#...',
   ], color)
+}
+
+export function exitArrow(scene: Phaser.Scene, x: number, y: number, direction: -1 | 1) {
+  const art = scene.add.graphics().fillStyle(colors.apple)
+  art.fillRect(x - 10, y - 2, 20, 4)
+  for (let offset = 0; offset < 4; offset++) {
+    const height = 14 - offset * 4
+    art.fillRect(x + (direction === 1 ? 2 + offset * 2 : -4 - offset * 2), y - height / 2, 2, height)
+  }
+  return art
 }
 
 export function monster(scene: Phaser.Scene, x: number, y: number) {

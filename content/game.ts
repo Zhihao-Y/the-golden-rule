@@ -40,24 +40,4 @@ export const game = {
       { id: 'violet', color: 'iris', x: 240, y: 202 },
     ],
   },
-  forest: {
-    ground: { x: 14, y: 14, w: 452, h: 242 },
-    paths: [
-      { x: 18, y: 166, w: 224, h: 62 },
-      { x: 184, y: 62, w: 58, h: 166 },
-      { x: 184, y: 62, w: 254, h: 58 },
-    ],
-    groves: [
-      { x: 22, y: 22, w: 150, h: 132 },
-      { x: 254, y: 132, w: 188, h: 108 },
-      { x: 254, y: 22, w: 188, h: 30 },
-    ],
-    start: { x: 96, y: 196 },
-    return: { x: 348, y: 90 },
-    encounters: {
-      1: { x: 404, y: 90 },
-      2: { x: 446, y: 90 },
-      3: { x: 454, y: 120 },
-    },
-  },
 } as const

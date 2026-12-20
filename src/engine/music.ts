@@ -4,7 +4,7 @@ import self from '../../music/exports/self/self.wav?url'
 import fourHearts from '../../music/exports/four-hearts/four-hearts.wav?url'
 
 const tracks: Record<string, string> = {
-  MainMenu: prophecy, Selection: prophecy, Prologue: prophecy,
+  MainMenu: prophecy, Selection: prophecy, Prologue: prophecy, ChapterEnding: prophecy,
   Garden: self, Forest: self,
   Battle: fourHearts, CombatSandbox: fourHearts,
 }
@@ -25,6 +25,7 @@ export function mountMusic(game: Phaser.Game, parent: HTMLElement) {
   let preview = false
   let current: string | undefined
   let pending = false
+  let endingFade: number | undefined
 
   function caption() {
     const verb = unlocked && !muted ? 'Mute' : 'Play'
@@ -51,8 +52,14 @@ export function mountMusic(game: Phaser.Game, parent: HTMLElement) {
     if (track !== current) {
       audio.pause()
       current = track || undefined
+      endingFade = key === 'ChapterEnding' ? performance.now() : undefined
+      audio.volume = endingFade === undefined ? .65 : 0
       if (current) audio.src = current
       else audio.removeAttribute('src')
+    }
+    if (endingFade !== undefined) {
+      audio.volume = .65 * Math.min(1, (performance.now() - endingFade) / 650)
+      if (audio.volume === .65) endingFade = undefined
     }
     if (muted || preview) audio.pause()
     else play()

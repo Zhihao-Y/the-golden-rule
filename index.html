@@ -18,7 +18,7 @@
         overflow: auto;
       }
 
-      .game-music-toggle {
+      .game-music-toggle, .game-hint-toggle {
         position: absolute;
         z-index: 3;
         bottom: 8px;
@@ -29,6 +29,13 @@
         padding: 4px 8px;
         font: 11px monospace;
         cursor: pointer;
+      }
+
+      .game-hint-toggle {
+        top: 8px;
+        right: 8px;
+        bottom: auto;
+        left: auto;
       }
 
       #game canvas {

@@ -141,7 +141,7 @@ export class TrialSession {
     }
   }
 
-  private pattern: Wave = (edge, index) => {
+  protected pattern: Wave = (edge, index) => {
     switch (this.trial?.id) {
       case 'B01':
         return [horizontal(edge) ? pick([72, 144, 92, 124], index) : pick([100, 180, 240, 360], index)]

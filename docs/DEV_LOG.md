@@ -118,3 +118,35 @@
 - 根目录的重复试听 WAV、临时下载、环境变量、凭据文件以及已有的 `node_modules/`、`dist/` 均由忽略规则覆盖，正式音频与工作流仍可纳入 Git。项目文件的常见凭据模式未发现匹配。
 - 独立目录的离线干净安装和项目的 `npm run build` 通过。工作流 YAML、依赖关系及部署权限通过静态检查。GitHub Actions 尚未运行。
 - 本地目录无 Git 仓库或 remote，`git init` 返回 `Operation not permitted`。仓库连接、Pages 启用和首次发布待完成，当前无可访问的游戏网址。
+
+## 2026-12-19 · Phase 08 — Life in Bramblewood
+
+- 以 `director/PINK_CHAPTER_SCRIPT_v1.md` 为新增剧本来源。M01 Camp 和 M02 Bramblewood 使用同一森林场景键与 Self 配乐，保留 480 × 270 分辨率、原角色图形及现有色板。双向出口与各自的落点分开。树干、物件、水面和地图边界有碰撞。
+- 实现 P01-S00、S01、S02、S03、S04、S05、S06、S07a/b/c/d、S08、S09、S10、S11、S12、S13。包括书籍三分支、三项采集的拾取和放弃、河流观察、食材不足提示、四段成长互动、B03 双结局和战后回营。英文对白与分支收录于 `content/pink-chapter.ts`。
+- 会话事件以剧情 ID 去重。三项 +2 与星空 +1 只增加 PINK 的最大 HP。B03 胜负采用原有战斗逻辑，失败可重试或回营并保留成长。B01–B03 参数、战斗引擎和 Portal 入口沿用现有版本。S14–S19 留待后续阶段。
+- Phaser 场景替身配合实际战斗逻辑验证 NEW GAME、庭院到双地图、出口往返、地图碰撞、采集与重复互动、书籍分支、B01–B03 胜负、B03 以 3 HP 进入及以 10 HP 实际挡弹、重试和回营保留 HP、两种战后对白，以及 NEW GAME 重置。另覆盖三项成长的六种顺序、银叶两条分支及跳过读书。Portal 替身通过七个入口、试炼调参与保存回归。音乐替身验证交互解锁、同曲跨场景连续播放、循环和静音。
+- `npm run build` 与 `git diff --check` 通过。生产包未检出 Developer Portal、Music Preview 或调试控件。开发服务器返回 `listen EPERM`，内置浏览器连接遭拒，视觉、正式浏览器流程及音频仍待实际试玩。Phase 08 未推送或发布。
+
+## 2026-12-19 · Phase 08 · R1 — Playtest Revision
+
+- 依据已保存的 Director 稿 `PHASE_08_R1_PLAYTEST.md`。`content/script.ts` 与 `GardenScene.ts` 加入 G00、G01a–c、G02 和亮色东出口。`content/exploration-hints.ts`、`main.ts` 与探索场景加入 HINT 按钮和 H 快捷键，状态改变后重新计算提示。
+- `BattleScene.ts` 将正式 B01 显示为 FIRST FIGHT，并改为 Enter 确认开战的不限时练习。通过共享战斗配置显示真实键位。试炼难度、音乐和 Developer Portal 采用既有设置。
+- `chapter-map.ts`、`content/bramblewood.ts`、`pixels.ts` 和角色像素数据调整营地火区、道具、出口、字形及 WHITE 的配色和轮廓。进一步通过近处交互呈现检查文本。
+- `content/pink-chapter.ts`、`ForestScene.ts` 与 `story.ts` 接通 B02 战后 WHITE 照护、分工、S08/S10/S11 Care 分支和补救。独立记录剧情与奖励，星空实际加 1，四项累计 10。B03 的普通和挡弹结局沿用 Phase 08。
+- 实际回归使用 Phaser 替身及原战斗逻辑，覆盖六种庭院见面顺序、Hint 状态与不打断文本、FIRST FIGHT 等待超过 20 秒无弹及 Enter 开战、四组 Care 选项、自然反馈和补救、带 3 HP 提早进入 B03、带 10 HP 实际挡弹、失败重试与回营、两种 B03 结局、重置。检查对白及选项的绘制范围。Portal 和音乐通过既有回归。
+- `npm run build` 与 `git diff --check` 通过，生产包未检出开发调试面板。Vite 本地监听仍返回 `EPERM`，真实浏览器输入、按钮点击、画面和音频待试玩。Phase 08 · R1 保留在本地工作区。
+
+## 2026-12-19 · Phase 09 — The Shield & WHITE Intervention
+
+- 按本轮最终指令保留 R1 四段 Care、奖励和 10 Max HP 上限。依据 Director 的 `PHASE_09_WHITE_INTERVENTION.md` 第 3 节及 `PHASE_10_LITTLE_MONSTER.md` 第 0 节接上 B03 桥接及 S14–S16。`pixels.ts` 与角色色板恢复 R1 前字体和 WHITE 样式，保留出口箭头及新增提示用标点。
+- `story-checkpoints.ts`、`mode.ts` 与本地 README 提供五个正式检查点、独立直达链接及跳过战斗。正式胜利共用结算，B04 前半场跳过会进入 1 HP 的真实挡弹测试，后半场可跳到胜利。检查点只设置当前会话状态。
+- `BattleScene.ts` 和 `story-trial.ts` 为 B03 提供 5 秒独立准备和 2 倍生成。B04 使用实际弹道与碰撞结算，前段加密、保持 WHITE 1 HP，检测确实将命中 1 HP PINK 的来弹后由 WHITE 实际拦截并短暂倒下。交还控制权时恢复预设血量，重试后半场保持已交还状态。Hint 随 B03 和 B04 胜利推进。
+- 场景替身及实际战斗引擎回归覆盖 R1 主线和奖励、五个检查点、B01–B04 跳过、Hint、B03 准备不计时与实际发射 36 弹。10 HP 摆阵样本由 PINK 承受 6 次，通关血量 4/3/3/3。B04 正常血量样本 10.81 秒录得 9 次 PINK 命中与 1 次 WHITE 挡弹，救援后血量 1/0/3/3。后半场 22 秒通关样本为 4/1/3/3。另覆盖 WHITE 被普通来弹击倒、前后半段重试、对白推进、自主闪避无手动覆盖和回营后的可选对话。
+- `npm run build`、生产包开发入口排除、`git diff --check`、原 Portal 与音乐回归通过。当前会话 Vite 监听端口返回 `EPERM`，浏览器画面、实际操作、链接和难度体感待本地试玩。未提交、推送或发布。
+
+## 2026-12-19 · Phase 10 — A Way Through
+
+- `pink-finale.ts`、`BattleScene.ts`、`ForestScene.ts` 和剧情状态接通实弹救援后回营、短疗伤群像、三位同伴的复访选择、B04 后半场准备和双控制选项。保留原挡弹动画、战斗物理，以及四段 Care 和 10 HP 上限。
+- B01–B04 加入小怪伏笔，B05 加入真实战败与存活均可推进的未解决遭遇、独立的 Fight / Talk 计数、第四次对话、9 秒友好弯弹和东侧出口。`ChapterEndingScene.ts` 复用金苹果像素元素，配乐淡入并展示两版宣言。`chapter-completion.ts` 保存正式 PINK 完成状态，开发检查点不写正式记录。
+- 通过 Phaser 场景替身和原战斗引擎验证 B01–B03 与 Care 回归、原弹实际击倒 WHITE、未凝聚的队伍无法开始 B04 后半段、三项回应复访、无计时练习、手控及自主真实胜利、失败重试、B05 实际失败与存活、Fight 不推进 Talk、Talk×4 和解、东侧通行、章末确认、回标题及本地完成标记。友好弹幕静止四心样本实际弯曲，距各心中心最近为 19.0、21.3、19.0、21.3 像素，未进入碰撞范围。
+- 回归开发版直达入口、跳过、音乐与既有 Portal。README 记录确切按钮名和链接。`npm run build`、生产包排除开发入口及 `git diff --check` 通过。Vite 本地监听返回 `EPERM`，浏览器画面、声画过渡和实际操作待复玩。未提交、推送或部署。

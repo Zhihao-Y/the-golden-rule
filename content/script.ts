@@ -1,5 +1,5 @@
 import type { Dialogue, Speaker } from '../src/engine/dialogue'
-import type { Companion, ForestAftermath, Character } from '../src/engine/story'
+import type { Character } from '../src/engine/story'
 
 export const prologue = [
   'Long ago, there was a tree\nthat bore a single golden apple.',
@@ -8,7 +8,7 @@ export const prologue = [
   'And so, four more began their journey.',
 ]
 
-function sequence(id: string, lines: readonly (readonly [Speaker | undefined, string, number?])[]): Dialogue {
+export function sequence(id: string, lines: readonly (readonly [Speaker | undefined, string, number?])[]): Dialogue {
   return {
     id,
     start: '1',
@@ -19,22 +19,30 @@ function sequence(id: string, lines: readonly (readonly [Speaker | undefined, st
   }
 }
 
-// Approved Phase 03 text. Explicit blank lines mark pauses within a single node.
+export const gardenIntroduction = sequence('G00', [
+  [undefined, 'Your journey begins here. Get to know your companions.'],
+  [undefined, 'Use the arrow keys to move. Walk up to a companion to talk.'],
+])
+
+export const gardenDeparture = sequence('G02', [[undefined, 'Your little party is ready. Head east to begin your journey.']])
+export const gardenReminder = sequence('garden-reminder', [['pink', "Come on. Let's head east."]])
+
 export const meetings = {
   white: [
     sequence('white', [
-      ['pink', 'What should I call you?'],
-      ['white', 'White.'],
+      ['pink', "Hello! I'm Pink."],
+      ['white', 'White. Nice to meet you.'],
+      ['pink', 'What are you reading?'],
+      ['white', 'A guide to the forest. We may need it.'],
       ['pink', 'Just White?'],
       ['white', 'Is that not enough?'],
-      ['pink', 'Oh! No, that’s fine.\n\nI’m Pink!'],
-      ['white', 'I can see that.'],
     ]),
   ],
   green: [
     sequence('green', [
-      ['green', 'Hello, stranger!'],
-      ['pink', 'Hello!'],
+      ['green', "Hi! I'm Green. Are you coming with us?"],
+      ['pink', "I am! I'm Pink."],
+      ['green', 'Nice to meet you. This is going to be fun!'],
       ['green', 'Would you like an apple?'],
       ['pink', 'An apple?!'],
       ['green', 'A normal one.\n\nSorry to disappoint you.'],
@@ -43,7 +51,10 @@ export const meetings = {
   ],
   violet: [
     sequence('violet', [
-      ['violet', 'Can you fight?'],
+      ['violet', "You're here for the golden apple too?"],
+      ['pink', "Yes. I'm Pink."],
+      ['violet', 'Violet. Good to meet you.'],
+      ['violet', 'So, can you fight?'],
       ['pink', 'What?'],
       ['violet', 'Can you cook?'],
       ['pink', 'Well…'],
@@ -68,45 +79,4 @@ export const partyAssembly: Dialogue = {
   conditions: { talkedToWhite: true, talkedToGreen: true, talkedToViolet: true, partyAssembled: false },
   flags: { partyAssembled: true },
   events: ['openGardenExit'],
-}
-
-export const forestAftermath: Record<ForestAftermath, Dialogue> = {
-  first: sequence('first-victory', [
-    ['green', 'We did it!'],
-    ['violet', 'Speak for yourself. I nearly lost my coat.'],
-    ['pink', 'Is everyone all right?'],
-    ['little monster', 'Stay out of my forest!'],
-  ]),
-  shield: sequence('shield-victory', [
-    ['pink', 'At least nobody got hurt.'],
-    ['white', 'Nobody?'],
-    ['pink', '...', 500],
-    ['white', 'I counted four of us. Did you?'],
-  ]),
-  victory: sequence('victory', [['pink', 'We made it through.']]),
-}
-
-export const forestCompanions: Record<Companion, Dialogue> = {
-  green: sequence('forest-green', [
-    ['green', 'I found some berries! Here, have some.'],
-    ['pink', 'Have you eaten any yourself?'],
-    ['green', 'Oh. I almost forgot!'],
-    ['pink', "Come on. Let's eat together."],
-  ]),
-  violet: sequence('forest-violet', [
-    ['pink', "You've been checking the map this whole time."],
-    ['violet', 'Someone has to.'],
-    ['pink', "I'm glad you're here. Thank you."],
-    ['violet', '...Anytime.'],
-  ]),
-  white: sequence('forest-white', [
-    ['pink', 'Do you want to talk?'],
-    ['white', 'Not particularly.'],
-    ['pink', 'Can I stay?'],
-    ['white', '...Of course.'],
-  ]),
-}
-
-export function bondNotice(amount: number): Dialogue {
-  return sequence('bond-notice', [[undefined, 'Your heart feels a little fuller.\nMAX HP +' + amount]])
 }

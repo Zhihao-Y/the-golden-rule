@@ -1,11 +1,12 @@
 import Phaser from 'phaser'
 import { game } from '../../content/game'
-import { meetings, partyAssembly } from '../../content/script'
-import { controls, dialogueInput, walk, type Keys } from '../engine/controls'
+import { gardenDeparture, gardenIntroduction, gardenReminder, meetings, partyAssembly, sequence } from '../../content/script'
+import { controls, dialogueInput, tapped, walk, type Keys } from '../engine/controls'
 import { Conversation, chooseDialogue, type Dialogue } from '../engine/dialogue'
 import { DialogueBox } from '../engine/dialogue-box'
-import { colors, figure, positionFigure } from '../engine/pixels'
+import { colors, exitArrow, figure, positionFigure } from '../engine/pixels'
 import { matches, meetingFlags, story, type StoryEvent } from '../engine/story'
+import { gardenHint } from '../../content/exploration-hints'
 import { canWalk, inside, type Point, type Rect } from '../engine/world'
 
 const { garden } = game
@@ -49,9 +50,11 @@ export class GardenScene extends Phaser.Scene {
     this.player = figure(this, player.x, player.y, player.id).setDepth(1)
     this.keys = controls(this)
     if (story.flags.gardenExitOpen) this.showExit()
+    if (!story.chapterEvents.has(gardenIntroduction.id) && !story.flags.gardenExitOpen) this.open(gardenIntroduction)
   }
 
   update(_time: number, delta: number) {
+    const hint = tapped(this.keys, 'H')
     const input = dialogueInput(this.keys)
     if (this.box) {
       const events = this.box.update(input, delta)
@@ -59,6 +62,7 @@ export class GardenScene extends Phaser.Scene {
       return
     }
 
+    if (hint) { this.requestHint(); return }
     const step = walk(this.keys, delta)
     if (!step.x && !step.y) return
     const next = { x: this.position.x + step.x, y: this.position.y + step.y }
@@ -75,7 +79,7 @@ export class GardenScene extends Phaser.Scene {
       if (dialogue) {
         const flag = meetingFlags[contact.id]
         this.contact = contact
-        this.open(story.flags[flag] ? dialogue : {
+        this.open(story.flags.gardenExitOpen ? gardenReminder : story.flags[flag] ? dialogue : {
           ...dialogue,
           flags: { ...dialogue.flags, [flag]: true },
           events: [...(dialogue.events ?? []), 'assembleParty'],
@@ -95,7 +99,9 @@ export class GardenScene extends Phaser.Scene {
   }
 
   private finish(events: readonly StoryEvent[]) {
+    const id = this.box?.conversation.dialogue.id
     this.box = undefined
+    if (id === gardenIntroduction.id) story.chapterEvents.add(id)
     if (this.contact) this.blocked.add(this.contact.id)
     this.contact = undefined
     for (const event of events) {
@@ -103,15 +109,18 @@ export class GardenScene extends Phaser.Scene {
       if (event === 'openGardenExit') {
         story.flags.gardenExitOpen = true
         this.showExit()
+        this.open(gardenDeparture)
       }
     }
   }
 
+  requestHint() {
+    if (!this.box) this.open(sequence('hint', [[undefined, gardenHint()]]))
+  }
+
   private showExit() {
-    const { x, y, h } = garden.exit
-    this.add.graphics().fillStyle(colors.apple)
-      .fillRect(x, y + h / 2 - 2, 10, 4)
-      .fillRect(x + 6, y + h / 2 - 4, 4, 8)
-      .fillRect(x + 10, y + h / 2 - 2, 2, 4)
+    const { y, h } = garden.exit
+    this.add.rectangle(garden.ground.x + garden.ground.w, y, 6, h, colors.path).setOrigin(0)
+    exitArrow(this, 432, y + h / 2, 1)
   }
 }

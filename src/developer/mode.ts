@@ -4,6 +4,8 @@ import { TrialSession, trials, type Trial, type TrialState } from '../combat/tri
 import { CombatEngine } from '../combat/engine'
 import { resetStory, story } from '../engine/story'
 import { characterColors } from '../engine/pixels'
+import { BattleScene } from '../scenes/BattleScene'
+import { checkpoints, isCheckpoint, prepareInterception, storyCheckpoint } from './story-checkpoints'
 import { CombatSandboxScene, sandboxKey } from '../scenes/CombatSandboxScene'
 import { mountMusicPreview } from './music-preview'
 import { savedState, saveSetup, restoreSetup } from './trial-settings'
@@ -19,7 +21,7 @@ const destinations = {
   Prologue: 'Prologue',
   Garden: 'Garden',
   Forest: 'Forest',
-  Battle: 'Encounter Placeholder',
+  Battle: 'Story battle',
 }
 
 function option(value: string, text: string) {
@@ -27,6 +29,7 @@ function option(value: string, text: string) {
 }
 
 export function mountDeveloperMode(game: Phaser.Game, parent: HTMLElement, resize: () => void, setPreview?: (open: boolean) => void) {
+  story.preview = true
   const combat = new CombatEngine(defaultConfig())
   const session = new TrialSession(combat)
   let freeConfig = combat.config
@@ -66,9 +69,16 @@ export function mountDeveloperMode(game: Phaser.Game, parent: HTMLElement, resiz
           partyAssembled: true, gardenExitOpen: true, firstEncounter: destination === 'Battle',
         })
       }
+      if (destination === 'Battle') {
+        for (const id of ['G00', 'P01-S00', 'P01-S01']) story.chapterEvents.add(id)
+      }
     }
+    start(destination)
+  }
+
+  function start(destination: string, data?: object) {
     for (const scene of game.scene.getScenes(true)) game.scene.stop(scene.sys.settings.key)
-    game.scene.start(destination)
+    game.scene.start(destination, data)
     portal.hidden = destination !== portalKey
     if (destination !== portalKey) focusGame()
   }
@@ -129,10 +139,38 @@ export function mountDeveloperMode(game: Phaser.Game, parent: HTMLElement, resiz
   button('FREE SANDBOX', () => openCombat(), portalButtons)
   button('MAIN MENU', () => jump('MainMenu'), portalButtons)
 
+  const storyButtons = document.createElement('div')
+  storyButtons.className = 'portal-buttons story-checkpoints'
+  const storyTitle = document.createElement('h3')
+  storyTitle.textContent = 'Story checkpoints'
+  portal.append(storyTitle, storyButtons)
+
+  function openCheckpoint(id: keyof typeof checkpoints) {
+    const { scene, data } = storyCheckpoint(id)
+    start(scene, data)
+  }
+  for (const [id, title] of Object.entries(checkpoints)) {
+    if (isCheckpoint(id)) button(title, () => openCheckpoint(id), storyButtons)
+  }
+
   const scenes = document.createElement('select')
   for (const [key, name] of Object.entries(destinations)) scenes.add(option(key, name))
   field('Jump to scene', scenes)
   scenes.addEventListener('change', () => scenes.value === sandboxKey ? openCombat() : jump(scenes.value))
+
+  const storyActions = row()
+  const skip = button('Skip Fight / 跳过战斗', () => {
+    const scene = game.scene.getScenes(true).find(active => active instanceof BattleScene)
+    if (!(scene instanceof BattleScene) || (scene.trialNumber === 5 && scene.session.state !== 'friendly')) return
+    if (scene.beforeRescue) {
+      if (!scene.storyTrial.rescued) start('Battle', { prepare: prepareInterception })
+    } else {
+      scene.session.result = 'Victory'
+      scene.completeVictory()
+    }
+    focusGame()
+  }, storyActions)
+  button('Return to Portal', () => jump(portalKey), storyActions)
 
   const battlePanel = document.createElement('div')
   battlePanel.className = 'battle-controls'
@@ -285,13 +323,19 @@ export function mountDeveloperMode(game: Phaser.Game, parent: HTMLElement, resiz
   exit.textContent = 'Exit Developer Mode'
   panel.append(exit)
   sync.forEach(refresh => refresh())
-  jump(portalKey)
+  const checkpoint = new URLSearchParams(location.search).get('checkpoint')
+  if (isCheckpoint(checkpoint)) openCheckpoint(checkpoint)
+  else jump(portalKey)
 
   const refresh = () => {
     const current = game.scene.getScenes(true)[0]?.sys.settings.key
     if (current && scenes.value !== current) scenes.value = current
     const active = current === sandboxKey
     battlePanel.hidden = !active
+    const formal = game.scene.getScenes(true).find(scene => scene instanceof BattleScene)
+    storyActions.hidden = !formal
+    skip.disabled = formal instanceof BattleScene && (formal.storyTrial.rescued ||
+      formal.trialNumber === 5 && formal.session.state !== 'friendly')
     pause.disabled = Boolean(session.result)
     const retryText = session.trial ? 'Retry' : 'Restart combat'
     if (restart.textContent !== retryText) restart.textContent = retryText

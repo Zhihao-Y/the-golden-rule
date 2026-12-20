@@ -34,7 +34,7 @@ export class CombatSandboxScene extends Phaser.Scene {
     this.messageText = ''
     this.keys = this.input.keyboard!.addKeys(party.flatMap(member => member.keys).join(',')) as typeof this.keys
     this.add.graphics().fillStyle(colors.border).fillRect(arena.x, arena.y, arena.w, arena.h)
-    label(this, (this.session.trial?.title ?? 'Free Sandbox').toUpperCase(), 240, 12, true)
+    label(this, this.battleTitle.toUpperCase(), 240, 12, true)
     if (this.session.trial?.id === 'B05') monster(this, 26, 108)
     this.ink = this.add.graphics().setDepth(2)
     this.figures = party.map(({ id }) => heart(this, 0, 0, characterColors[id]))
@@ -56,11 +56,15 @@ export class CombatSandboxScene extends Phaser.Scene {
       this.stepCombat(.01, moves)
       this.timeLeft -= 10
     }
-    if (this.session.result === 'Victory' && result !== 'Victory') this.playEffect('combat-victory')
+    if (this.session.result === 'Victory' && result !== 'Victory' && this.announceVictory) this.playEffect('combat-victory')
     else if (combat.hearts.filter(heart => heart.hp > 0).length < alive) this.playEffect('combat-death')
     else if (combat.hits > hits) this.playEffect('combat-hit')
     this.renderArena()
   }
+
+  protected get announceVictory() { return true }
+
+  protected get battleTitle(): string { return this.session.trial?.title ?? 'Free Sandbox' }
 
   protected stepCombat(seconds: number, moves: Moves) {
     this.session.step(seconds, moves)
@@ -100,7 +104,8 @@ export class CombatSandboxScene extends Phaser.Scene {
       }
     }
 
-    const status = this.session.result?.toUpperCase() ?? (combat.paused ? 'PAUSED' : '')
+    const status = this.session.result === 'Victory' && !this.announceVictory ? 'PATH STILL BLOCKED' :
+      this.session.result?.toUpperCase() ?? (combat.paused ? 'PAUSED' : '')
     if (status !== this.messageText) {
       this.message?.destroy()
       this.message = status ? label(this, status, 240, 245, true).setDepth(3) : undefined

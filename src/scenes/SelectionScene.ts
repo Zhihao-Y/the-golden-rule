@@ -1,5 +1,7 @@
 import Phaser from 'phaser'
 import { game } from '../../content/game'
+import { finalDeclaration } from '../../content/pink-finale'
+import { pinkComplete } from '../engine/chapter-completion'
 import { story } from '../engine/story'
 import { apple, colors, label } from '../engine/pixels'
 
@@ -16,7 +18,7 @@ export class SelectionScene extends Phaser.Scene {
     }
     game.choices.forEach((choice, index) => {
       const y = 90 + index * 38
-      label(this, choice.line, 24, y, false, 2)
+      label(this, index === 0 && pinkComplete() ? finalDeclaration : choice.line, 24, y, false, 2)
       if (!choice.enabled) return
 
       const arrow = this.add.graphics().fillStyle(colors.apple)

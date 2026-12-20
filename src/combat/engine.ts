@@ -3,9 +3,9 @@ import type { Point } from '../engine/world'
 import { arena, bulletHalf, directions, heartHalf, defaultHealth, party, type CombatConfig, type Edge } from './config'
 
 type Heart = Point & { id: Character; hp: number }
-type Bullet = Point & { dx: number; dy: number; friendly?: boolean; trail?: Point[] }
+export type Bullet = Point & { dx: number; dy: number; friendly?: boolean; trail?: Point[] }
 export type Wave = (edge: Edge, index: number) => readonly number[] | undefined
-type StepOptions = { spawn?: boolean; wave?: Wave; override?: Moves; friendly?: boolean }
+type StepOptions = { spawn?: boolean; wave?: Wave; override?: Moves; friendly?: boolean; activeShot?: Bullet | false }
 
 export type Moves = Partial<Record<Character, Point>>
 
@@ -81,6 +81,7 @@ export class CombatEngine {
     const impacts: { bullet: Bullet; heart: Heart; time: number }[] = []
     const travel = this.config.bulletSpeed * seconds
     for (const bullet of this.bullets) {
+      if (options.activeShot !== undefined && options.activeShot !== bullet) continue
       const heading = bullet.friendly ? this.steer(bullet, travel) : { x: bullet.dx, y: bullet.dy }
       const x = bullet.x + heading.x * travel
       const y = bullet.y + heading.y * travel
@@ -122,6 +123,31 @@ export class CombatEngine {
       this.spawnWave(options)
       this.waveIndex++
     }
+  }
+
+  incomingAt(id: Character, seconds: number) {
+    const travel = this.config.bulletSpeed * seconds
+    let priority = Infinity
+    let target: Bullet | undefined
+    for (const bullet of this.bullets) {
+      if (bullet.friendly) continue
+      let first: Character | undefined
+      let earliest = Infinity
+      for (const heart of this.hearts) {
+        if (!heart.hp) continue
+        const start = { x: bullet.x - heart.x, y: bullet.y - heart.y }
+        const time = impact(start, { x: start.x + bullet.dx * travel, y: start.y + bullet.dy * travel })
+        if (time < earliest) {
+          first = heart.id
+          earliest = time
+        }
+      }
+      if (first === id && earliest < priority) {
+        target = bullet
+        priority = earliest
+      }
+    }
+    return target
   }
 
   fire(bullet: Bullet) {

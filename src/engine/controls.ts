@@ -1,18 +1,18 @@
 import Phaser from 'phaser'
 
-const names = 'UP,DOWN,LEFT,RIGHT,W,A,S,D,Z,ENTER'
-type Name = 'UP' | 'DOWN' | 'LEFT' | 'RIGHT' | 'W' | 'A' | 'S' | 'D' | 'Z' | 'ENTER'
+const names = 'UP,DOWN,LEFT,RIGHT,W,A,S,D,Z,ENTER,H'
+type Name = 'UP' | 'DOWN' | 'LEFT' | 'RIGHT' | 'W' | 'A' | 'S' | 'D' | 'Z' | 'ENTER' | 'H'
 export type Keys = Record<Name, Phaser.Input.Keyboard.Key>
 
 export function controls(scene: Phaser.Scene): Keys {
   return scene.input.keyboard!.addKeys(names) as Keys
 }
 
-function tapped(keys: Keys, first: Name, second: Name) {
+export function tapped(keys: Keys, first: Name, second?: Name) {
   const tap = (key: Phaser.Input.Keyboard.Key) =>
     Phaser.Input.Keyboard.JustDown(key) && !key.originalEvent?.repeat
   const a = tap(keys[first])
-  const b = tap(keys[second])
+  const b = second ? tap(keys[second]) : false
   return a || b
 }
 

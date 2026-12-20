@@ -1,6 +1,6 @@
 import { matches, type Character, type Conditions, type Flags, type StoryEvent } from './story'
 
-type Choice = { text: string; next: string; conditions?: Conditions }
+type Choice = { text: string; id?: string; next?: string; conditions?: Conditions }
 export type Speaker = Character | 'little monster'
 type Node = {
   speaker?: Speaker
@@ -24,11 +24,14 @@ export function chooseDialogue(variants: readonly Dialogue[], flags: Flags) {
 }
 
 export class Conversation {
+  lastChoice?: string
   private current: string | undefined
 
   constructor(readonly dialogue: Dialogue, private readonly flags: Flags) {
     this.current = dialogue.start
   }
+
+  get nodeId() { return this.current }
 
   get node() {
     return this.current === undefined ? undefined : this.dialogue.nodes[this.current]
@@ -42,6 +45,7 @@ export class Conversation {
     if (!this.node) return []
     const choices = this.choices
     if (choices.length && !choices[selected]) return []
+    if (choices.length) this.lastChoice = choices[selected].id
     this.current = choices.length ? choices[selected].next : this.node.next
     if (this.current !== undefined) return []
     Object.assign(this.flags, this.dialogue.flags)
