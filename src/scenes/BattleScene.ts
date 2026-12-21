@@ -43,7 +43,7 @@ export class BattleScene extends CombatSandboxScene {
       return
     }
     const friendly = this.encounter === 5 && story.monster.reconciled
-    this.session.select(trials[this.encounter - 1], friendly ? 'friendly' : 'manual')
+    this.session.select(trials[this.encounter - 1], friendly ? 'friendly' : this.encounter === 5 ? 'hostile' : 'manual')
     if (this.encounter >= 3) this.session.setHp('pink', pinkMaxHp())
     if (this.encounter === 5) {
       if (!friendly) this.session.duration = data?.short ? 6 : 12

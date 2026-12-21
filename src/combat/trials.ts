@@ -1,5 +1,5 @@
 import { arena, bulletHalf, defaultConfig, defaultHealth, heartHalf, maxHealth, party, type CombatConfig, type Edge } from './config'
-import { CombatEngine, type Moves, type Wave } from './engine'
+import { CombatEngine, type Moves } from './engine'
 import type { Character } from '../engine/story'
 
 export const trials = [
@@ -111,7 +111,7 @@ export class TrialSession {
     const staged = this.state === 'intervention' &&
       ['waiting', 'moving', 'fired'].includes(this.intervention)
     if (staged) this.stepIntervention(seconds)
-    else this.combat.step(seconds, moves, { wave: this.pattern, friendly: this.state === 'friendly' })
+    else this.combat.step(seconds, moves, { wave: (edge, index) => this.pattern(edge, index), friendly: this.state === 'friendly' })
     this.elapsed = Math.min(this.duration, this.elapsed + seconds)
 
     if (this.combat.hearts.some(heart => heart.hp === 0)) this.result = 'Defeat'
@@ -141,7 +141,7 @@ export class TrialSession {
     }
   }
 
-  protected pattern: Wave = (edge, index) => {
+  protected pattern(edge: Edge, index: number): readonly number[] | undefined {
     switch (this.trial?.id) {
       case 'B01':
         return [horizontal(edge) ? pick([72, 144, 92, 124], index) : pick([100, 180, 240, 360], index)]

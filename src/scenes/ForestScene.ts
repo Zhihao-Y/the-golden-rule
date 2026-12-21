@@ -4,7 +4,7 @@ import { forestHint } from '../../content/exploration-hints'
 import { sequence } from '../../content/script'
 import * as finale from '../../content/pink-finale'
 import * as script from '../../content/pink-chapter'
-import { drawChapterMap, drawOpenEast, eastCrossing, eastExit, type ChapterMap } from '../engine/chapter-map'
+import { drawChapterMap, drawOpenNorth, type ChapterMap } from '../engine/chapter-map'
 import { Conversation, type Dialogue } from '../engine/dialogue'
 import { DialogueBox } from '../engine/dialogue-box'
 import { controls, dialogueInput, tapped, walk, type Keys } from '../engine/controls'
@@ -89,7 +89,8 @@ export class ForestScene extends Phaser.Scene {
     if (hint) { this.requestHint(); return }
     const step = walk(this.keys, delta)
     const next = { x: this.position.x + step.x, y: this.position.y + step.y }
-    if ((step.x || step.y) && canWalk(next, chapterGround, this.obstacles)) {
+    if ((step.x || step.y) && (canWalk(next, chapterGround, this.obstacles) ||
+      (this.map === 'bramblewood' && story.monster.pathOpen && canWalk(next, bramblewood.northPassage, this.obstacles)))) {
       this.movePlayer(next)
       this.trail?.record(next)
       this.trail?.followers().forEach((point, index) =>
@@ -114,7 +115,7 @@ export class ForestScene extends Phaser.Scene {
       this.goTo(atCamp ? 'bramblewood' : 'camp')
       return true
     }
-    if (!atCamp && story.monster.pathOpen && inside(this.position, eastExit)) {
+    if (!atCamp && story.monster.pathOpen && inside(this.position, bramblewood.northExit)) {
       this.leaving = true
       this.cameras.main.fadeOut(400)
       this.time.delayedCall(400, () => this.scene.start('ChapterEnding'))
@@ -155,7 +156,7 @@ export class ForestScene extends Phaser.Scene {
     switch (data.aftermath) {
       case 'first':
         this.creature?.destroy()
-        this.openOnce(finale.firstWhimper, () => this.openOnce(script.firstVictory, () => this.goTo('camp')))
+        this.openOnce(finale.firstForestSound, () => this.openOnce(script.firstVictory, () => this.goTo('camp')))
         break
       case 'second':
         this.openOnce(script.secondVictory, () => {
@@ -189,7 +190,7 @@ export class ForestScene extends Phaser.Scene {
         }
         break
       case 'friendly':
-        this.openOnce(finale.monsterFarewell, () => this.openEast())
+        this.openOnce(finale.monsterFarewell, () => this.openNorth())
         break
     }
   }
@@ -247,13 +248,13 @@ export class ForestScene extends Phaser.Scene {
     })
   }
 
-  private openEast() {
+  private openNorth() {
     story.monster.pathOpen = true
     this.creature?.destroy()
     this.creature = undefined
-    this.obstacles = this.obstacles.filter(rect => rect !== eastCrossing)
-    drawOpenEast(this)
-    this.showPrompt('The path is open. Continue east.')
+    this.obstacles = this.obstacles.filter(rect => rect !== bramblewood.northGate)
+    drawOpenNorth(this)
+    this.showPrompt('The path is open. Head north.')
   }
 
   private goTo(map: ChapterMap) {

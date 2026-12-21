@@ -10,7 +10,8 @@ export class SelectionScene extends Phaser.Scene {
     super('Selection')
   }
 
-  create() {
+  create(data?: { completedPink?: boolean }) {
+    const showFinalDeclaration = data?.completedPink || pinkComplete()
     apple(this, 34)
     const start = () => {
       story.route = 'pink'
@@ -18,8 +19,11 @@ export class SelectionScene extends Phaser.Scene {
     }
     game.choices.forEach((choice, index) => {
       const y = 90 + index * 38
-      label(this, index === 0 && pinkComplete() ? finalDeclaration : choice.line, 24, y, false, 2)
-      if (!choice.enabled) return
+      label(this, index === 0 && showFinalDeclaration ? finalDeclaration : choice.line, 24, y, false, 2)
+      if (!choice.enabled) {
+        label(this, 'Coming Soon', 24, y + 19, false, 1, colors.apple)
+        return
+      }
 
       const arrow = this.add.graphics().fillStyle(colors.apple)
       arrow.fillRect(10, y + 6, 10, 2).fillRect(16, y + 4, 4, 2).fillRect(16, y + 8, 4, 2)

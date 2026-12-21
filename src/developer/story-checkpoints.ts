@@ -8,9 +8,12 @@ export const checkpoints = {
   'white-rescue': 'Story · Before WHITE interception',
   recovery: 'Story · Camp recovery and conversations',
   released: 'Story · B04 second-half preparation',
+  'monster-hostile': 'Story · B05 hostile encounter',
+  'monster-short': 'Story · B05 hostile short trial',
   'monster-choice': 'Story · B05 choice after three encounters',
   'monster-talk-four': 'Story · B05 fourth talk',
   'friendly-barrage': 'Story · Friendly barrage',
+  'north-exit': 'Story · North exit after reconciliation',
   'chapter-ending': 'Story · PINK chapter ending',
 } as const
 
@@ -49,7 +52,7 @@ export function storyCheckpoint(checkpoint: Checkpoint) {
   }
   if (story.victories === 3 && checkpoint !== 'b04') story.chapterEvents.add('monster-fourth')
   if (checkpoint === 'recovery' || checkpoint === 'released' || checkpoint.startsWith('monster-') ||
-    checkpoint === 'friendly-barrage' || checkpoint === 'chapter-ending') {
+    checkpoint === 'friendly-barrage' || checkpoint === 'north-exit' || checkpoint === 'chapter-ending') {
     story.recovery.rescueSeen = true
     if (checkpoint === 'recovery') return { scene: 'Forest', data: { map: 'camp', aftermath: 'retreat' } }
     story.recovery.returnedToCamp = true
@@ -60,16 +63,22 @@ export function storyCheckpoint(checkpoint: Checkpoint) {
     }
     if (checkpoint !== 'released') {
       story.victories = 4
+      if (checkpoint === 'monster-hostile') return { scene: 'Battle', data: {} }
       story.monster.attempts = 3
+      if (checkpoint === 'monster-short') {
+        story.monster.talks = 1
+        return { scene: 'Battle', data: { short: true } }
+      }
       if (checkpoint === 'monster-choice') return { scene: 'Forest', data: { map: 'bramblewood', chooseMonster: true } }
       story.monster.talks = 3
       if (checkpoint === 'monster-talk-four') return { scene: 'Forest', data: { map: 'bramblewood', fourthTalk: true } }
       story.monster.talks = 4
       story.monster.reconciled = true
-      if (checkpoint === 'chapter-ending') {
+      if (checkpoint === 'chapter-ending' || checkpoint === 'north-exit') {
         story.victories = 5
         story.monster.pathOpen = true
-        return { scene: 'ChapterEnding', data: {} }
+        return checkpoint === 'north-exit' ?
+          { scene: 'Forest', data: { map: 'bramblewood' } } : { scene: 'ChapterEnding', data: {} }
       }
     }
   }

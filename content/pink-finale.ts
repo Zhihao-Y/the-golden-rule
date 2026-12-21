@@ -66,15 +66,11 @@ export const recoveryTalks = {
   ]),
 }
 
-export const firstWhimper = sequence('monster-whimper', [
-  [undefined, 'A small whimper comes from the bushes.'],
-  ['pink', 'Wait... did you hear that?'],
-  ['violet', "He's gone. Come on."],
+export const firstForestSound = sequence('forest-crow', [
+  [undefined, 'A crow calls somewhere in the trees.'],
 ])
 export const shieldHesitation = sequence('monster-hesitation', [
-  ['little monster', 'I...'],
-  ['pink', 'Wait. I think he was trying to say something.'],
-  ['green', "He's already gone."],
+  ['little monster', '...', 400],
 ])
 export const fourthEncounter = sequence('monster-fourth', [['little monster', 'Why do you keep coming back?']])
 
@@ -106,7 +102,7 @@ export function monsterApology(hurt: boolean) {
   ])
 }
 
-export const encounterChoice = choice('monster-choice', 'The little monster is still here.', [
+export const encounterChoice = choice('monster-choice', 'Little Monster is still here.', [
   ['fight', 'Fight'],
   ['talk', 'Try talking to him'],
 ])
@@ -127,9 +123,14 @@ export const monsterTalks = [
   ]),
   sequence('monster-talk-4', [
     ['pink', "We can stop fighting. I just want to know why you're here."],
-    ['little monster', "...It's my job."],
-    ['pink', 'Your job?'],
-    ['little monster', "I'm supposed to guard this path. If no one gets through, I get a bonus."],
+    ['little monster', "It's my job to guard this road."],
+    ['pink', 'Who do you work for?'],
+    ['little monster', '...', 450],
+    ['little monster', "I can't tell you."],
+    ['pink', 'Why not?'],
+    ['little monster', "Please. Don't ask.", 250],
+    ['pink', 'Okay.'],
+    ['little monster', 'If no one gets through, I get a bonus.'],
     ['little monster', "I need it. There hasn't been much work lately."],
     ['pink', "Oh. I didn't know."],
     ['little monster', "I didn't want anyone to get hurt!"],
@@ -139,13 +140,27 @@ export const monsterTalks = [
     ['pink', 'We just want things to get better for everyone here.'],
     ['little monster', 'Even for me?'],
     ['pink', 'Even for you.'],
-    ['little monster', '...Alright. You can go.'],
+    ['little monster', "...Alright. I'll let you through."],
     ['little monster', 'There goes my bonus, though.'],
     ['pink', 'Wait. Here.'],
     [undefined, 'You give him a little bracelet you made out of grass.'],
     ['pink', "It's not worth much. But it's for you."],
     ['little monster', "...Well. I suppose that's something."],
-    ['little monster', "But I've got to make it look like I'm doing my job."],
+    ['pink', 'Little Monster... Is that your name?'],
+    ['little monster', "Yeah. Little's my first name. Monster's my last name."],
+    ['pink', 'Can I call you Little?'],
+    ['little monster', 'Whatever.'],
+    ['pink', 'Who gave you that name?'],
+    ['little monster', 'Dunno. Someone passing by, I think.'],
+    ['little monster', "They called me a little monster. I guess it stuck."],
+    ['pink', "That doesn't sound like they put much thought into it."],
+    ['little monster', "Oh, yeah? What's your name, then?"],
+    ['pink', 'Pink.'],
+    ['little monster', '...', 350],
+    ['pink', '...', 350],
+    ['little monster', 'Right.'],
+    ['little monster', 'You can go.'],
+    ['little monster', "But I've still got to make it look like I'm doing my job."],
     ['little monster', 'One last fight. Try to look frightened.'],
   ]),
 ]
@@ -155,6 +170,8 @@ export const monsterFarewell = sequence('monster-farewell', [
   ['violet', 'Very.'],
   ['green', 'Almost terrifying.'],
   ['little monster', 'Good.'],
-  ['little monster', "...Don't forget to come back."],
-  ['pink', "We won't."],
+  ['little monster', 'Well. Off you go, then.', 450],
+  ['little monster', 'Wait.'],
+  ['little monster', "You'll come back, right?"],
+  ['pink', 'Of course.'],
 ])

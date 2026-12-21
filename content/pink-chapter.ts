@@ -60,9 +60,11 @@ export const thanks = sequence('P01-S03', [
 
 export const secondEncounter = sequence('P01-S05', [
   ['little monster', "Don't come any closer!"],
-  ['pink', "I think he's hurt."],
-  ['violet', "Maybe. But he's still blocking our way."],
-  ['little monster', 'I said stay back!'],
+  ['pink', 'Wait. Did you hear that?'],
+  ['pink', 'It sounded like he was in pain.'],
+  ['violet', "He's still blocking our way."],
+  ['green', 'After what he just did to us?'],
+  ['white', "Let's keep moving."],
   ['violet', "There it is again."],
   ['pink', "Everyone, stay close to me."],
   ['green', "We've got this!"],

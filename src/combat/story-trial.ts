@@ -1,10 +1,11 @@
-import { arena, heartHalf, bulletHalf, party } from './config'
+import { arena, heartHalf, bulletHalf, party, type Edge } from './config'
 import type { Bullet, Moves } from './engine'
 import type { Point } from '../engine/world'
 import { TrialSession } from './trials'
 
 const still = { x: 0, y: 0 }
 const horizontalReach = heartHalf.x + bulletHalf
+const attackEdges = ['right', 'bottom', 'left', 'top'] as const
 
 export class StoryTrialSession extends TrialSession {
   rescued = false
@@ -20,13 +21,21 @@ export class StoryTrialSession extends TrialSession {
   override select(...args: Parameters<TrialSession['select']>) {
     this.resumed = false
     super.select(...args)
+    const { trial, combat } = this
+    if (trial?.id === 'B04') {
+      // The scripted rescue always starts with the original right-side barrage.
+      Object.assign(combat.config, { bulletSpeed: trial.speed, frequency: trial.frequency, direction: trial.direction })
+    }
+    if (trial?.id === 'B05' && this.state !== 'friendly') {
+      Object.assign(combat.config, { bulletSpeed: 163, frequency: 3.6, direction: 'all' })
+    }
   }
 
   resume(autonomous: boolean) {
     if (this.trial?.id !== 'B04') return
     this.resumed = true
     this.state = autonomous ? 'release' : 'manual'
-    this.combat.config.frequency = this.trial.frequency
+    Object.assign(this.combat.config, { bulletSpeed: 151, frequency: 2.2, direction: 'all' })
     this.combat.config.auto = { pink: false, white: autonomous, green: autonomous, violet: autonomous }
     this.retry()
   }
@@ -64,6 +73,21 @@ export class StoryTrialSession extends TrialSession {
     })
     this.elapsed += seconds
     if (this.combat.hearts.some(heart => !heart.hp)) this.result = 'Defeat'
+  }
+
+  protected override pattern(edge: Edge, index: number): readonly number[] | undefined {
+    const hostileMonster = this.trial?.id === 'B05' && this.state !== 'friendly'
+    if (!this.resumed && !hostileMonster) return super.pattern(edge, index)
+    if (edge !== attackEdges[index % attackEdges.length]) return []
+
+    // Commit to the lane at launch. The shot then travels straight and can
+    // be dodged or intercepted by any heart in that lane.
+    const axis = edge === 'left' || edge === 'right' ? 'y' : 'x'
+    const span = axis === 'y' ? arena.h : arena.w
+    const target = this.combat.hearts[Math.floor(index / 2) % party.length]
+    const pressureLane = (offset: number) => arena[axis] + 8 + (index * 53 + offset) % (span - 16)
+    const spread = hostileMonster ? [pressureLane(0), pressureLane(Math.floor(span / 2))] : [pressureLane(0)]
+    return [...new Set([Math.round(target[axis]), ...spread])]
   }
 
   private stepRescue(seconds: number, { bullet, position }: { bullet: Bullet; position: Point }) {

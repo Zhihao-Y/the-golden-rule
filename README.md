@@ -15,7 +15,7 @@ npm run dev
 
 点击 **NEW GAME**，选择第一句台词。WASD 或方向键移动，Z 或 Enter 调查、快显当前台词和推进对白。与庭院三名 NPC 交谈并结束集结对白后，从右侧出口进入营地。沿营地小径向右进入 Bramblewood，从 Bramblewood 左侧回营地。
 
-探索时点击 **HINT [H]** 或按 H 查看当前提示。碰到空地的小怪后进入 B01 **FIRST FIGHT**，可不限时练习四心移动，按 Enter 开始 15 秒战斗。战后使用 Continue，失败可用 Retry。B02 胜利后先与 WHITE 互动，小队分工后可在森林采集。营地对白中的关怀回应可为 PINK 提升最大 HP。B03 可提前挑战，失败可以重试或回营地。B03 战后可再次进入 Bramblewood 挑战 B04，B04 获救后先回营地与同伴交流。再次进入遭遇区，在出战前选择控制方式。B05 和解后，从 Bramblewood 东侧进入章末。画布为 480 × 270，按整数倍显示。
+探索时点击 **HINT [H]** 或按 H 查看当前提示。碰到空地的小怪后进入 B01 **FIRST FIGHT**，可不限时练习四心移动，按 Enter 开始 15 秒战斗。战后使用 Continue，失败可用 Retry。B02 胜利后先与 WHITE 互动，小队分工后可在森林采集。营地对白中的关怀回应可为 PINK 提升最大 HP。B03 可提前挑战，失败可以重试或回营地。B03 战后可再次进入 Bramblewood 挑战 B04，B04 获救后先回营地与同伴交流。再次进入遭遇区，在出战前选择控制方式。B05 和解后，从 Bramblewood 北侧进入章末。画布为 480 × 270，按整数倍显示。
 
 ## Phase 04B 开发者入口
 
@@ -35,9 +35,12 @@ npm run dev
 - [Story · Before WHITE interception](http://127.0.0.1:5173/?dev=1&checkpoint=white-rescue)（PINK 和 WHITE 各剩 1 HP）
 - [Story · Camp recovery and conversations](http://127.0.0.1:5173/?dev=1&checkpoint=recovery)
 - [Story · B04 second-half preparation](http://127.0.0.1:5173/?dev=1&checkpoint=released)
+- [Story · B05 hostile encounter](http://127.0.0.1:5173/?dev=1&checkpoint=monster-hostile)
+- [Story · B05 hostile short trial](http://127.0.0.1:5173/?dev=1&checkpoint=monster-short)
 - [Story · B05 choice after three encounters](http://127.0.0.1:5173/?dev=1&checkpoint=monster-choice)
 - [Story · B05 fourth talk](http://127.0.0.1:5173/?dev=1&checkpoint=monster-talk-four)
 - [Story · Friendly barrage](http://127.0.0.1:5173/?dev=1&checkpoint=friendly-barrage)
+- [Story · North exit after reconciliation](http://127.0.0.1:5173/?dev=1&checkpoint=north-exit)
 - [Story · PINK chapter ending](http://127.0.0.1:5173/?dev=1&checkpoint=chapter-ending)
 
 正式战斗侧栏提供 **Skip Fight / 跳过战斗**。B01–B03 走正常胜利分支。B04 前半段跳到挡弹，后半段可跳至战后剧情。开发版检查点使用本轮会话状态，试玩章末不会写入正式通关记录。

@@ -5,7 +5,7 @@ import type { Rect } from './world'
 
 export type ChapterMap = 'camp' | 'bramblewood'
 
-export function drawChapterMap(scene: Phaser.Scene, map: ChapterMap, fishVisible = false, eastOpen = false): Rect[] {
+export function drawChapterMap(scene: Phaser.Scene, map: ChapterMap, fishVisible = false, northOpen = false): Rect[] {
   const art = scene.add.graphics()
   const rect = (x: number, y: number, w: number, h: number, color: number) =>
     art.fillStyle(color).fillRect(x, y, w, h)
@@ -114,16 +114,23 @@ export function drawChapterMap(scene: Phaser.Scene, map: ChapterMap, fishVisible
   rect(8, bramblewood.exit.y, 6, bramblewood.exit.h, colors.path)
   exitArrow(scene, 29, 138, -1)
   label(scene, 'CAMP', 20, 106, false, 1)
-  if (eastOpen) drawOpenEast(scene)
-  return [...trunks, ...bramblewood.water.filter(water => !eastOpen || water !== eastCrossing), { x: nuts.x - 4, y: nuts.y - 16, w: 8, h: 16 }]
+  if (northOpen) drawOpenNorth(scene)
+  else {
+    block(bramblewood.northGate, colors.border)
+    rect(228, 16, 12, 8, colors.flowerbed)
+    rect(240, 20, 10, 8, colors.sage)
+    rect(250, 16, 10, 8, colors.flowerbed)
+  }
+  return [...trunks, ...bramblewood.water, ...(northOpen ? [] : [bramblewood.northGate]),
+    { x: nuts.x - 4, y: nuts.y - 16, w: 8, h: 16 }]
 }
 
-
-// The only removable river collider is the span under the east path.
-export const eastCrossing = bramblewood.water[4]
-export const eastExit = { x: 448, y: 124, w: 18, h: 30 }
-
-export function drawOpenEast(scene: Phaser.Scene) {
-  scene.add.graphics().fillStyle(colors.path).fillRect(348, 124, 124, 30)
-  exitArrow(scene, 446, 138, 1)
+export function drawOpenNorth(scene: Phaser.Scene) {
+  const { x, y, w, h } = bramblewood.northPassage
+  const center = x + w / 2
+  scene.add.graphics().fillStyle(colors.path).fillRect(x, y, w, h)
+    .fillStyle(colors.apple).fillRect(center - 2, 22, 4, 12)
+    .fillRect(center - 6, 22, 12, 2)
+    .fillRect(center - 4, 20, 8, 2)
+    .fillRect(center - 2, 18, 4, 2)
 }

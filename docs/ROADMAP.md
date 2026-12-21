@@ -17,3 +17,4 @@
 | 08 · R1 — Playtest Revision | 庭院导览、动态 H 提示、FIRST FIGHT、营地可读性和 Care 分支 | 已实现，构建与流程回归通过，待用户复玩 |
 | 09 — The Shield & WHITE Intervention | 剧情检查点、B03 摆阵与双倍弹幕、B04 挡弹与交还控制权 | 构建和流程回归通过，待本地浏览器试玩 |
 | 10 — A Way Through | 救援回营、B04 控制选择、B05 与 PINK 章末 | 构建与端到端逻辑回归通过，待浏览器验收 |
+| 11 — PINK Chapter Playtest Polish | 敌对弹幕压力、Little Monster 对白、北出口及金苹果树结尾 | 本地构建和逻辑回归通过，待浏览器试玩与部署确认 |

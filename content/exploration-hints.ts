@@ -12,11 +12,11 @@ export function gardenHint() {
 
 export function forestHint(atCamp: boolean) {
   const { chapterEvents: done, careRewards: earned, victories } = story
-  if (story.monster.pathOpen) return 'The path is open. Continue east.'
+  if (story.monster.pathOpen) return 'The path is open. Head north.'
   if (victories === 4) {
     if (story.monster.attempts >= 3) return story.monster.talks ?
       "Let's try talking to him again." : 'Maybe we can talk to him.'
-    return 'The little monster is still in Bramblewood.'
+    return 'Little Monster is still in Bramblewood.'
   }
   if (victories === 3) {
     if (!story.recovery.rescueSeen) return "Let's head further into Bramblewood."
